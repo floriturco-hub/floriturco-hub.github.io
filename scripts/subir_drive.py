@@ -10,6 +10,10 @@ cuota en "Mi unidad"). Variables de entorno (secretos de GitHub):
   GDRIVE_CLIENT_ID, GDRIVE_CLIENT_SECRET, GDRIVE_REFRESH_TOKEN
   GDRIVE_FOLDER_ID (opcional; por defecto la carpeta FrecuenciaCero)
 Uso: python scripts/subir_drive.py cobre-verde [otro-video ...]
+
+Recopilaciones largas (nombres que empiezan por «rec-»): sube ohm-video/recopilaciones/<id>.mp4,
+<id>-miniatura.jpg y <id>.txt a Recopilaciones/<id>, carpeta hermana de FrecuenciaCero (se crea si
+no existe). Nunca dentro de FrecuenciaCero: Make las publicaría como Shorts.
 """
 import json, os, sys, urllib.parse, urllib.request, uuid
 
@@ -47,13 +51,33 @@ def buscar(token, nombre, padre, carpeta=False):
     return peticion(url, token=token).get("files", [])
 
 
-def subcarpeta(token, nombre):
-    hay = buscar(token, nombre, CARPETA, carpeta=True)
+def subcarpeta(token, nombre, padre=CARPETA):
+    hay = buscar(token, nombre, padre, carpeta=True)
     if hay:
         return hay[0]["id"]
     meta = json.dumps({"name": nombre, "mimeType": "application/vnd.google-apps.folder",
-                       "parents": [CARPETA]}).encode()
+                       "parents": [padre]}).encode()
     return peticion(API, "POST", meta, {"Content-Type": "application/json"}, token)["id"]
+
+
+def carpeta_recopilaciones(token):
+    """«Recopilaciones», junto a FrecuenciaCero (mismo padre)."""
+    padres = peticion(f"{API}/{CARPETA}?fields=parents", token=token).get("parents") or ["root"]
+    return subcarpeta(token, "Recopilaciones", padres[0])
+
+
+def subir_recopilacion(token, n, raiz):
+    base = f"ohm-video/recopilaciones/{n}"
+    if not os.path.exists(f"{base}.mp4"):
+        print(f"[{n}] no existe {base}.mp4, se omite")
+        return
+    print(f"[{n}] (recopilación)")
+    padre = subcarpeta(token, n, raiz)
+    if os.path.exists(f"{base}.txt"):
+        subir(token, f"{base}.txt", padre, "text/plain")
+    if os.path.exists(f"{base}-miniatura.jpg"):
+        subir(token, f"{base}-miniatura.jpg", padre, "image/jpeg")
+    subir(token, f"{base}.mp4", padre, "video/mp4")
 
 
 def subir(token, ruta, padre, tipo):
@@ -76,7 +100,12 @@ def subir(token, ruta, padre, tipo):
 
 def main(nombres):
     token = token_acceso()
+    raiz_rec = None
     for n in nombres:
+        if n.startswith("rec-"):
+            raiz_rec = raiz_rec or carpeta_recopilaciones(token)
+            subir_recopilacion(token, n, raiz_rec)
+            continue
         mp4 = f"ohm-video/{n}.mp4"
         if not os.path.exists(mp4):
             print(f"[{n}] no existe {mp4}, se omite")

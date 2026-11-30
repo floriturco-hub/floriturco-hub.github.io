@@ -1,4 +1,5 @@
-# Sube a Google Drive (FrecuenciaCero/<nombre>/) los MP4 indicados. Solo manual (Run workflow):
+# Sube a Google Drive (FrecuenciaCero/<nombre>/) los MP4 indicados. Solo manual (Run workflow).
+# Las recopilaciones largas (rec-*) van a Recopilaciones/<id>/ (MP4, miniatura y TXT), fuera de FrecuenciaCero.
 # desde el 2026-11-12 el usuario sube los MP4 a mano y Claude solo sube el TXT.
 # Secretos necesarios: GDRIVE_CLIENT_ID, GDRIVE_CLIENT_SECRET, GDRIVE_REFRESH_TOKEN.
 name: Subir videos a Drive
@@ -7,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       nombres:
-        description: "Nombres de los videos separados por espacios (p. ej. cobre-verde como-imprime)"
+        description: "Nombres de los videos separados por espacios (p. ej. cobre-verde como-imprime; rec-cocina para una recopilación)"
         required: true
 
 jobs:
