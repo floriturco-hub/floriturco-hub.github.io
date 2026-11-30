@@ -1,0 +1,8 @@
+¿Cómo sabe la arrocera cuándo parar?
+Una arrocera sencilla, sin chips ni temporizador, se apaga sola justo cuando el arroz está listo. Al final verás el imán que la apaga.
+Mientras haya agua en la olla, la temperatura no pasa de cien grados: toda la energía extra se va en hervirla.
+Debajo, un imán pegado a una pieza de ferrita mantiene cerrado el interruptor.
+Cuando el arroz absorbe la última gota de agua, la olla se calienta por encima de cien grados.
+A unos ciento tres, la ferrita llega a su punto de Curie: pierde el magnetismo de golpe y el imán se suelta.
+Un resorte baja la palanca, corta la corriente y la arrocera pasa a mantener el calor.
+Así sabe la arrocera cuándo parar.

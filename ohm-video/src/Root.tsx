@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { AlertaSismica, DURACION_ALERTASISMICA_S } from "./alertasismica/AlertaSismica";
+import { Arrocera, DURACION_ARROCERA_S } from "./arrocera/Arrocera";
+import { PuntoCiego, DURACION_PUNTOCIEGO_S } from "./puntociego/PuntoCiego";
+import { KetchupSale, DURACION_KETCHUP_S } from "./ketchup/KetchupSale";
+import { Papel42, DURACION_PAPEL42_S } from "./papel42/Papel42";
+import { SinTraje, DURACION_SINTRAJE_S } from "./sintraje/SinTraje";
+import { ZanahoriaVista, DURACION_ZANAHORIA_S } from "./zanahoria/ZanahoriaVista";
+import { ModoAvion, DURACION_MODOAVION_S } from "./modoavion/ModoAvion";
+import { HuevosNevera, DURACION_HUEVOSNEVERA_S } from "./huevosnevera/HuevosNevera";
+import { BotonAscensor, DURACION_BOTONASCENSOR_S } from "./botonascensor/BotonAscensor";
 import { AguaBlanca, DURACION_AGUABLANCA_S } from "./aguablanca/AguaBlanca";
 import { VelaEspacio, DURACION_VELAESPACIO_S } from "./velaespacio/VelaEspacio";
 import { OllaSeguros, DURACION_OLLASEGUROS_S } from "./ollapresion/OllaSeguros";
@@ -2409,6 +2419,86 @@ export const RemotionRoot: React.FC = () => {
         id="AguaBlanca"
         component={AguaBlanca}
         durationInFrames={Math.round(DURACION_AGUABLANCA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BotonAscensor"
+        component={BotonAscensor}
+        durationInFrames={Math.round(DURACION_BOTONASCENSOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HuevosNevera"
+        component={HuevosNevera}
+        durationInFrames={Math.round(DURACION_HUEVOSNEVERA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ModoAvion"
+        component={ModoAvion}
+        durationInFrames={Math.round(DURACION_MODOAVION_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ZanahoriaVista"
+        component={ZanahoriaVista}
+        durationInFrames={Math.round(DURACION_ZANAHORIA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SinTraje"
+        component={SinTraje}
+        durationInFrames={Math.round(DURACION_SINTRAJE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Papel42"
+        component={Papel42}
+        durationInFrames={Math.round(DURACION_PAPEL42_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="KetchupSale"
+        component={KetchupSale}
+        durationInFrames={Math.round(DURACION_KETCHUP_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PuntoCiego"
+        component={PuntoCiego}
+        durationInFrames={Math.round(DURACION_PUNTOCIEGO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Arrocera"
+        component={Arrocera}
+        durationInFrames={Math.round(DURACION_ARROCERA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AlertaSismica"
+        component={AlertaSismica}
+        durationInFrames={Math.round(DURACION_ALERTASISMICA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
