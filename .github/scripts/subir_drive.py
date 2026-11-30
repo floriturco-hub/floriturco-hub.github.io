@@ -1,11 +1,17 @@
-"""Sube a Google Drive los videos que haya en la carpeta videos/.
+"""Sube a Google Drive lo que haya en la carpeta videos/ del repo.
 
-- archivo.mp4 (o .mov, .webm, ...)  -> se sube tal cual
-- archivo.txt / archivo.mp4.txt     -> se decodifica de base64 a video y se sube
+Cada subcarpeta de videos/ es un tema y se vuelve una carpeta dentro de la
+carpeta de Drive GDRIVE_FOLDER_ID (si ya existe, se reutiliza):
 
-Usa solo la libreria estandar de Python. Lee las credenciales de las
-variables de entorno GDRIVE_CLIENT_ID, GDRIVE_CLIENT_SECRET,
-GDRIVE_REFRESH_TOKEN y GDRIVE_FOLDER_ID (secretos del repo).
+  videos/gatos negros/gatos negros.mp4.txt  -> video en base64, se decodifica y sube como "gatos negros.mp4"
+  videos/gatos negros/gatos negros.txt      -> texto normal, se sube tal cual
+  videos/gatos negros/otro.mp4              -> video normal, se sube tal cual
+
+Un archivo suelto en videos/ (sin subcarpeta) usa su nombre como tema.
+
+Usa solo la libreria estandar de Python. Credenciales en las variables de
+entorno GDRIVE_CLIENT_ID, GDRIVE_CLIENT_SECRET, GDRIVE_REFRESH_TOKEN y
+GDRIVE_FOLDER_ID (secretos del repo).
 """
 import base64
 import json
@@ -15,16 +21,19 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import defaultdict
 from pathlib import Path
 
 CARPETA = Path("videos")
 EXT_VIDEO = {".mp4", ".mov", ".webm", ".mkv", ".avi", ".m4v"}
+TIPO_CARPETA = "application/vnd.google-apps.folder"
+API = "https://www.googleapis.com/drive/v3/files"
 
 
 def http(req):
     try:
         with urllib.request.urlopen(req) as r:
-            return r.status, dict(r.headers), r.read()
+            return dict(r.headers), r.read()
     except urllib.error.HTTPError as e:
         cuerpo = e.read().decode("utf-8", "replace")
         sys.exit(f"Error HTTP {e.code} en {req.full_url}:\n{cuerpo}")
@@ -37,71 +46,107 @@ def access_token():
         "refresh_token": os.environ["GDRIVE_REFRESH_TOKEN"],
         "grant_type": "refresh_token",
     }).encode()
-    req = urllib.request.Request("https://oauth2.googleapis.com/token", data=datos)
-    _, _, cuerpo = http(req)
+    _, cuerpo = http(urllib.request.Request("https://oauth2.googleapis.com/token", data=datos))
     return json.loads(cuerpo)["access_token"]
 
 
-def subir(token, ruta: Path):
-    mime = mimetypes.guess_type(ruta.name)[0] or "video/mp4"
-    meta = json.dumps({
-        "name": ruta.name,
-        "parents": [os.environ["GDRIVE_FOLDER_ID"]],
-    }).encode()
+def carpeta_tema(token, nombre, padre):
+    """Devuelve el id de la carpeta `nombre` dentro de `padre`; la crea si no existe."""
+    nombre_q = nombre.replace("\\", "\\\\").replace("'", "\\'")
+    q = (f"name = '{nombre_q}' and mimeType = '{TIPO_CARPETA}' "
+         f"and '{padre}' in parents and trashed = false")
+    url = API + "?" + urllib.parse.urlencode({
+        "q": q, "fields": "files(id,name)",
+        "supportsAllDrives": "true", "includeItemsFromAllDrives": "true",
+    })
+    _, cuerpo = http(urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"}))
+    encontradas = json.loads(cuerpo).get("files", [])
+    if encontradas:
+        print(f"Carpeta existente: {nombre}")
+        return encontradas[0]["id"]
+    meta = json.dumps({"name": nombre, "mimeType": TIPO_CARPETA, "parents": [padre]}).encode()
+    req = urllib.request.Request(
+        API + "?supportsAllDrives=true", data=meta, method="POST",
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+    )
+    _, cuerpo = http(req)
+    print(f"Carpeta creada: {nombre}")
+    return json.loads(cuerpo)["id"]
+
+
+def subir(token, nombre, contenido: bytes, padre):
+    mime = mimetypes.guess_type(nombre)[0] or "application/octet-stream"
+    if nombre.lower().endswith(".txt"):
+        mime = "text/plain"
+    meta = json.dumps({"name": nombre, "parents": [padre]}).encode()
     req = urllib.request.Request(
         "https://www.googleapis.com/upload/drive/v3/files"
         "?uploadType=resumable&supportsAllDrives=true",
-        data=meta,
-        method="POST",
+        data=meta, method="POST",
         headers={
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json; charset=UTF-8",
             "X-Upload-Content-Type": mime,
         },
     )
-    _, cab, _ = http(req)
+    cab, _ = http(req)
     url_subida = cab.get("Location") or cab.get("location")
-    contenido = ruta.read_bytes()
     req = urllib.request.Request(
-        url_subida,
-        data=contenido,
-        method="PUT",
+        url_subida, data=contenido, method="PUT",
         headers={"Content-Type": mime, "Content-Length": str(len(contenido))},
     )
-    _, _, cuerpo = http(req)
-    info = json.loads(cuerpo)
-    print(f"Subido: {ruta.name} ({len(contenido) / 1e6:.2f} MB) -> id {info['id']}")
+    _, cuerpo = http(req)
+    print(f"  Subido: {nombre} ({len(contenido) / 1e6:.2f} MB) -> id {json.loads(cuerpo)['id']}")
 
 
-def txt_a_video(txt: Path) -> Path:
-    texto = txt.read_text().strip()
+def es_video_base64(p: Path):
+    """'x.mp4.txt' es un video en base64; 'x.txt' es texto normal."""
+    return p.suffix.lower() == ".txt" and Path(p.stem).suffix.lower() in EXT_VIDEO
+
+
+def decodificar(p: Path) -> bytes:
+    texto = p.read_text().strip()
     if texto.startswith("data:") and "," in texto:
         texto = texto.split(",", 1)[1]
-    datos = base64.b64decode("".join(texto.split()))
-    nombre = txt.stem  # "clip.mp4.txt" -> "clip.mp4"; "clip.txt" -> "clip"
-    if Path(nombre).suffix.lower() not in EXT_VIDEO:
-        nombre += ".mp4"
-    salida = Path("/tmp/videos_decodificados") / nombre
-    salida.parent.mkdir(parents=True, exist_ok=True)
-    salida.write_bytes(datos)
-    print(f"Decodificado: {txt.name} -> {nombre}")
-    return salida
+    return base64.b64decode("".join(texto.split()))
+
+
+def preparar(p: Path):
+    """Devuelve (nombre_en_drive, bytes) o None si el archivo no se sube."""
+    ext = p.suffix.lower()
+    if es_video_base64(p):
+        return p.stem, decodificar(p)          # "gatos negros.mp4.txt" -> "gatos negros.mp4"
+    if ext == ".txt" or ext in EXT_VIDEO:
+        return p.name, p.read_bytes()
+    return None
 
 
 def main():
-    archivos = sorted(p for p in CARPETA.glob("*") if p.is_file() and p.name != ".gitkeep")
-    if not archivos:
-        print("No hay videos en videos/. Nada que subir.")
-        return
-    token = access_token()
-    for p in archivos:
-        ext = p.suffix.lower()
-        if ext == ".txt":
-            subir(token, txt_a_video(p))
-        elif ext in EXT_VIDEO:
-            subir(token, p)
+    temas = defaultdict(list)
+    for p in sorted(CARPETA.rglob("*")):
+        if not p.is_file() or p.name == ".gitkeep":
+            continue
+        rel = p.relative_to(CARPETA)
+        if len(rel.parts) > 1:
+            tema = rel.parts[0]
         else:
-            print(f"Ignorado (tipo no soportado): {p.name}")
+            tema = p.name.split(".")[0]        # suelto: "gatos negros.mp4.txt" -> "gatos negros"
+        temas[tema].append(p)
+
+    if not temas:
+        print("No hay nada en videos/. Nada que subir.")
+        return
+
+    token = access_token()
+    raiz = os.environ["GDRIVE_FOLDER_ID"]
+    for tema, archivos in temas.items():
+        id_carpeta = carpeta_tema(token, tema, raiz)
+        for p in archivos:
+            listo = preparar(p)
+            if listo is None:
+                print(f"  Ignorado (tipo no soportado): {p.name}")
+                continue
+            subir(token, *listo, id_carpeta)
 
 
 if __name__ == "__main__":
