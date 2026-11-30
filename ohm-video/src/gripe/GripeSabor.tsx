@@ -12,6 +12,7 @@ import { Fondo } from "../components/Fondo";
 import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Cierre, Cinco, Gancho, Gripe, Prueba, Ruta, T } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_GRIPE = T.fin + 0.5;
 export const DURACION_GRIPE_S = INICIO_LOGO_GRIPE + 6.5;
@@ -143,7 +144,7 @@ export const GripeSabor: React.FC = () => {
       <Audio src={staticFile("audio/gripe/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

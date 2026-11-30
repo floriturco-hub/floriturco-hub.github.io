@@ -21,6 +21,7 @@ import {
   Separa,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_EYECT = T.fin + 0.5;
 export const DURACION_EYECT_S = INICIO_LOGO_EYECT + 6.5;
@@ -149,7 +150,7 @@ export const AsientoEyectable: React.FC = () => {
       <Audio src={staticFile("audio/eyectable/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

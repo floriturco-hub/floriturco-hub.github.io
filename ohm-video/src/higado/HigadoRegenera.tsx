@@ -21,6 +21,7 @@ import {
   Prometeo,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_HIGADO = T.fin + 0.5;
 export const DURACION_HIGADO_S = INICIO_LOGO_HIGADO + 6.5;
@@ -194,7 +195,7 @@ export const HigadoRegenera: React.FC = () => {
       <Audio src={staticFile("audio/higado/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

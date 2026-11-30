@@ -7,6 +7,7 @@ import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Olla } from "./Olla";
 import { Rapidez } from "./Rapidez";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 // Tiempos en segundos de public/audio/olla/narracion.wav (voz ×1,1, termina a los 55,5 s)
 const INICIO_LOGO = 56.0;
@@ -57,7 +58,7 @@ export const OllaPresion: React.FC = () => {
       <Audio src={staticFile("audio/olla/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO - 0.3, INICIO_LOGO + 0.7, DURACION_OLLA_S - 1.5, DURACION_OLLA_S],

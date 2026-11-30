@@ -6,6 +6,7 @@ import { Fondo } from "../components/Fondo";
 import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Cierre, Gancho, MediaVuelta, MismoLado, Profundidad, Prueba, Retrovisor, T } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_ESPEJO = T.fin + 0.5;
 export const DURACION_ESPEJO_S = INICIO_LOGO_ESPEJO + 6.5;
@@ -62,7 +63,7 @@ export const EspejoMito: React.FC = () => {
       <Audio src={staticFile("audio/espejo/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO_ESPEJO - 0.3, INICIO_LOGO_ESPEJO + 0.7, DURACION_ESPEJO_S - 1.5, DURACION_ESPEJO_S],

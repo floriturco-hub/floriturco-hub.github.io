@@ -6,6 +6,7 @@ import { Fondo } from "../components/Fondo";
 import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Aire, Cierre, Clac, Gancho, Partes, T, Toquecitos } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_GAS = T.fin + 0.5;
 export const DURACION_GAS_S = INICIO_LOGO_GAS + 6.5;
@@ -48,7 +49,7 @@ export const GasolinaCorte: React.FC = () => {
       <Audio src={staticFile("audio/gasolina/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO_GAS - 0.3, INICIO_LOGO_GAS + 0.7, DURACION_GAS_S - 1.5, DURACION_GAS_S],

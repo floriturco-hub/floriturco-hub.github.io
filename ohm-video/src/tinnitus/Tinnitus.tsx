@@ -11,6 +11,7 @@ import { Dato } from "./Dato";
 import { Espectro } from "./Espectro";
 import { Ganancia } from "./Ganancia";
 import { T } from "./tiempos";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_TINNITUS = T.fin + 0.5;
 export const DURACION_TINNITUS_S = INICIO_LOGO_TINNITUS + 6.5;
@@ -68,7 +69,7 @@ export const Tinnitus: React.FC = () => {
       <Audio src={staticFile("audio/tinnitus/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO_TINNITUS - 0.3, INICIO_LOGO_TINNITUS + 0.7, DURACION_TINNITUS_S - 1.5, DURACION_TINNITUS_S],

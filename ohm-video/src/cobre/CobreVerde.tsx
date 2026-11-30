@@ -22,6 +22,7 @@ import {
   T,
 } from "./Escenas";
 import { PATINA } from "./Piezas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_COBRE = T.fin + 0.5;
 export const DURACION_COBRE_S = INICIO_LOGO_COBRE + 6.5;
@@ -186,7 +187,7 @@ export const CobreVerde: React.FC = () => {
       <Audio src={staticFile("audio/cobre/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

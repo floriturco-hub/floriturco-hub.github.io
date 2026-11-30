@@ -22,6 +22,7 @@ import {
   Respuesta,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_CONTACTLESS = T.fin + 0.5;
 export const DURACION_CONTACTLESS_S = INICIO_LOGO_CONTACTLESS + 6.5;
@@ -194,7 +195,7 @@ export const TarjetaContactless: React.FC = () => {
       <Audio src={staticFile("audio/contactless/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

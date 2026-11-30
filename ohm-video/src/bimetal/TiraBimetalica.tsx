@@ -23,6 +23,7 @@ import {
   TiraEscena,
 } from "./Escenas";
 import { LATON } from "./Piezas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_BIMETAL = T.fin + 0.5;
 export const DURACION_BIMETAL_S = INICIO_LOGO_BIMETAL + 6.5;
@@ -211,7 +212,7 @@ export const TiraBimetalica: React.FC = () => {
       <Audio src={staticFile("audio/bimetal/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

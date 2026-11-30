@@ -3,7 +3,8 @@
 
 Uso (desde ohm-video/):
   python3 recopilaciones/armar.py <paso> [ids...]
-Pasos: paneles, capitulos, tts, outro, intro, unir, miniatura, txt, todo
+Pasos: paneles, capitulos, remezclar, tts, outro, intro, unir, miniatura, txt, todo
+  - capitulos y remezclar usan el audio de out/rec/audio/ (node recopilaciones/audio_shorts.mjs: música a 0,4)
   - tts necesita la clave de ElevenLabs en el archivo que indique ELEVEN_KEY_FILE (nunca en el repo).
 Salida: recopilaciones/<id>.mp4, <id>.txt y <id>-miniatura.jpg. Intermedios en out/rec/<id>/.
 """
@@ -78,6 +79,35 @@ def paneles(rid):
     os.rmdir(tmp)
 
 
+def loudnorm_lineal(entrada, extra=""):
+    """Filtro loudnorm de dos pasadas (ganancia lineal, sin bombeo) a -14 LUFS."""
+    out = subprocess.run(["ffmpeg", "-hide_banner", "-i", entrada, "-vn", "-af",
+                          "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    m = json.loads(out[out.rindex("{"):out.rindex("}") + 1])
+    return (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+            f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:"
+            f"linear=true{extra}")
+
+
+def audio_capitulo(n):
+    """Audio del Short con la música a 0,4 (audio_shorts.mjs), recortado, normalizado y con fundidos."""
+    sal = f"out/rec/audio_norm/{n}.wav"
+    if os.path.exists(sal):
+        return sal
+    src = f"out/rec/audio/{n}.wav"
+    if not os.path.exists(src):
+        raise SystemExit(f"Falta {src}: ejecuta recopilaciones/audio_shorts.mjs")
+    os.makedirs("out/rec/audio_norm", exist_ok=True)
+    t = fin_util(n)
+    cortado = f"out/rec/audio_norm/{n}.cut.wav"
+    sh(["ffmpeg", "-v", "error", "-y", "-i", src, "-t", f"{t:.3f}", "-ar", "48000", cortado])
+    filtro = loudnorm_lineal(cortado) + f",aresample=48000,afade=t=in:d=0.05,afade=t=out:st={t - 0.25:.3f}:d=0.25"
+    sh(["ffmpeg", "-v", "error", "-y", "-i", cortado, "-af", filtro, "-ar", "48000", "-t", f"{t:.3f}", sal])
+    os.remove(cortado)
+    return sal
+
+
 def capitulos(rid):
     d = carpeta(rid)
     for i, n in enumerate(GRUPOS[rid]):
@@ -85,13 +115,30 @@ def capitulos(rid):
         if os.path.exists(sal):
             continue
         t = fin_util(n)
-        filtro = (f"[1:v]scale=608:1080:flags=lanczos,setsar=1[v];[0:v][v]overlay=656:0,format=yuv420p[o];"
-                  f"[1:a]afade=t=in:d=0.05,afade=t=out:st={t - 0.25:.3f}:d=0.25[a]")
+        wav = audio_capitulo(n)
+        filtro = "[1:v]scale=608:1080:flags=lanczos,setsar=1[v];[0:v][v]overlay=656:0,format=yuv420p[o]"
         sh(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", f"{t:.3f}",
-            "-i", f"{d}/panel_{i:02d}.jpeg", "-t", f"{t:.3f}", "-i", f"{n}.mp4", "-filter_complex", filtro,
-            "-map", "[o]", "-map", "[a]", *VCOD, *ACOD, "-t", f"{t:.3f}", f"{sal}.tmp.mp4"])
+            "-i", f"{d}/panel_{i:02d}.jpeg", "-t", f"{t:.3f}", "-i", f"{n}.mp4", "-i", wav, "-filter_complex", filtro,
+            "-map", "[o]", "-map", "2:a", *VCOD, *ACOD, "-t", f"{t:.3f}", f"{sal}.tmp.mp4"])
         os.replace(f"{sal}.tmp.mp4", sal)
+        open(f"{sal}.audio04", "w").close()
         print(rid, i, n, flush=True)
+
+
+def remezclar(rid):
+    """Cambia solo el audio de los capítulos ya codificados (el video se copia tal cual)."""
+    d = carpeta(rid)
+    for i, n in enumerate(GRUPOS[rid]):
+        cap = f"{d}/cap_{i:02d}.mp4"
+        marca = f"{cap}.audio04"
+        if os.path.exists(marca):
+            continue
+        wav = audio_capitulo(n)
+        sh(["ffmpeg", "-v", "error", "-y", "-i", cap, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+            *ACOD, "-t", f"{duracion(cap):.3f}", "-video_track_timescale", "15360", f"{cap}.tmp.mp4"])
+        os.replace(f"{cap}.tmp.mp4", cap)
+        open(marca, "w").close()
+        print(rid, "remezcla", i, n, flush=True)
 
 
 def voz(texto, wav):
@@ -117,7 +164,7 @@ def tts(rid):
 
 
 def normalizar(raw, sal):
-    sh(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", *VCOD, *ACOD,
+    sh(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", loudnorm_lineal(raw) + ",aresample=48000", *VCOD, *ACOD,
         f"{sal}.tmp.mp4"])
     os.replace(f"{sal}.tmp.mp4", sal)
     os.remove(raw)
@@ -248,7 +295,7 @@ def txt(rid):
     open(f"recopilaciones/{rid}.txt", "w").write(f"TITULO: {m['titulo']}\nDESCRIP:\n{desc}\n")
 
 
-PASOS = {"paneles": paneles, "capitulos": capitulos, "tts": tts, "intro": intro, "unir": unir,
+PASOS = {"paneles": paneles, "capitulos": capitulos, "remezclar": remezclar, "tts": tts, "intro": intro, "unir": unir,
          "miniatura": miniatura, "txt": txt}
 
 if __name__ == "__main__":

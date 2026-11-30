@@ -21,6 +21,7 @@ import {
   Suprime,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_SILEN = T.fin + 0.5;
 export const DURACION_SILEN_S = INICIO_LOGO_SILEN + 6.5;
@@ -132,7 +133,7 @@ export const Silenciador: React.FC = () => {
       <Audio src={staticFile("audio/silenciador/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

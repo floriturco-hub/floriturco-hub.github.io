@@ -9,6 +9,7 @@ import { Espacio } from "./Espacio";
 import { Generaciones, Poblacion } from "./Evolucion";
 import { Ganadora } from "./Ganadora";
 import { T } from "./tiempos";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_ANTENA = T.fin + 0.5;
 export const DURACION_ANTENA_S = INICIO_LOGO_ANTENA + 6.5;
@@ -65,7 +66,7 @@ export const AntenaNasa: React.FC = () => {
       <Audio src={staticFile("audio/antena/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO_ANTENA - 0.3, INICIO_LOGO_ANTENA + 0.7, DURACION_ANTENA_S - 1.5, DURACION_ANTENA_S],

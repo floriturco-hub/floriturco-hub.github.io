@@ -9,6 +9,7 @@ import { Celda } from "./Celda";
 import { ChipMide, MEDIDAS } from "./ChipMide";
 import { Curva } from "./Curva";
 import { Telefono } from "./Telefono";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 // Tiempos en segundos de public/audio/bateria/narracion.wav (voz ×1,1)
 export const DURACION_BATERIA_S = 68;
@@ -63,7 +64,7 @@ export const BateriaDescargada: React.FC = () => {
       <Audio src={staticFile("audio/bateria/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, 61.2, 62.2, 66.5, DURACION_BATERIA_S],

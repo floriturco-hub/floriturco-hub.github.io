@@ -12,6 +12,7 @@ import { Fondo } from "../components/Fondo";
 import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Cierre, Espia, Falla, Gancho, Luz, Normal, T } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_ESPIA = T.fin + 0.5;
 export const DURACION_ESPIA_S = INICIO_LOGO_ESPIA + 6.5;
@@ -165,7 +166,7 @@ export const EspejoEspia: React.FC = () => {
       <Audio src={staticFile("audio/espejo-espia/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

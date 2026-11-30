@@ -2,6 +2,7 @@ import { Audio } from "@remotion/media";
 import {
   AbsoluteFill,
   Easing,
+  getInputProps,
   interpolate,
   Sequence,
   staticFile,
@@ -120,6 +121,11 @@ export type EtiquetaDef = readonly [string, number, number, string, number?];
 export const COLA_CORTA = 4;
 // Sin logo (desde el 2026-11-12): el video acaba al terminar la narración y empalma con el inicio
 export const SIN_LOGO = 0;
+// Factor de la música de fondo. En los Shorts es 1 (el usuario la quiere así). Las recopilaciones largas
+// renderizan el audio con --props='{"volumenMusica":0.4}' (~12 dB por debajo de la voz en vez de ~4).
+export const VOLUMEN_MUSICA = Number(
+  (getInputProps() as { volumenMusica?: number }).volumenMusica ?? 1,
+);
 export const duracionShort = (fin: number, cola = 6.5) => fin + 0.5 + cola;
 
 // Palabras de Whisper (guion/<tema>/narracion.json -> segments[].words[])
@@ -277,7 +283,7 @@ export const Short: React.FC<{
               : [0, 1.5, inicio - 0.3, inicio + 0.7, dur - 1.5, dur],
             bucle ? [0.1, 0.1] : [0, 0.1, 0.1, 0.225, 0.225, 0],
             clamp,
-          )
+          ) * VOLUMEN_MUSICA
         }
       />
       {tics.map((tc) => (

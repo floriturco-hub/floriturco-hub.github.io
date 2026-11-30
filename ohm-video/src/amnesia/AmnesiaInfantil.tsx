@@ -22,6 +22,7 @@ import {
   SiRecuerdan,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_AMNESIA = T.fin + 0.5;
 export const DURACION_AMNESIA_S = INICIO_LOGO_AMNESIA + 6.5;
@@ -183,7 +184,7 @@ export const AmnesiaInfantil: React.FC = () => {
       <Audio src={staticFile("audio/amnesia/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

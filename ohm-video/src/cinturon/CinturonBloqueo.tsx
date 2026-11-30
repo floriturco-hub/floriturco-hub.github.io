@@ -20,6 +20,7 @@ import {
   Tiron,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_CINTURON = T.fin + 0.5;
 export const DURACION_CINTURON_S = INICIO_LOGO_CINTURON + 6.5;
@@ -154,7 +155,7 @@ export const CinturonBloqueo: React.FC = () => {
       <Audio src={staticFile("audio/cinturon/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

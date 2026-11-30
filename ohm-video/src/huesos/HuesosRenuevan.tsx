@@ -6,6 +6,7 @@ import { Fondo } from "../components/Fondo";
 import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Astronautas, Calcio, Cierre, Ciclo, Gancho, ParaQue, Renueva, T, Vivo } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_HUESOS = T.fin + 0.5;
 export const DURACION_HUESOS_S = INICIO_LOGO_HUESOS + 6.5;
@@ -51,7 +52,7 @@ export const HuesosRenuevan: React.FC = () => {
       <Audio src={staticFile("audio/huesos/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO_HUESOS - 0.3, INICIO_LOGO_HUESOS + 0.7, DURACION_HUESOS_S - 1.5, DURACION_HUESOS_S],

@@ -233,7 +233,7 @@ export const RecIntro: React.FC<RecIntroProps> = ({ tema, subtitulo, audio, dur,
   const entra = spring({ frame, fps, config: { damping: 14 } });
   const zoom = interpolate(t, [0, dur], [1, 1.06]);
   const salida = interpolate(t, [dur - 0.5, dur], [0, 1], clamp);
-  const musica = interpolate(t, [0, 0.5, dur - 1.2, dur], [0, 0.13, 0.13, 0], clamp);
+  const musica = interpolate(t, [0, 0.5, dur - 1.2, dur], [0, 0.05, 0.05, 0], clamp);
   return (
     <AbsoluteFill>
       <Fondo t={t} />
@@ -298,7 +298,7 @@ export const RecOutro: React.FC<{ readonly audio: string; readonly dur: number }
   const { fps } = useVideoConfig();
   const t = frame / fps;
   const entra = spring({ frame, fps, config: { damping: 14 } });
-  const musica = interpolate(t, [0, 0.5, dur - 2, dur], [0, 0.15, 0.15, 0], clamp);
+  const musica = interpolate(t, [0, 0.5, dur - 2, dur], [0, 0.06, 0.06, 0], clamp);
   return (
     <AbsoluteFill>
       <Fondo t={t} />

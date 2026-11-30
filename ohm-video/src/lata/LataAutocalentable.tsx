@@ -21,6 +21,7 @@ import {
   Sesenta,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_LATA = T.fin + 0.5;
 export const DURACION_LATA_S = INICIO_LOGO_LATA + 6.5;
@@ -140,7 +141,7 @@ export const LataAutocalentable: React.FC = () => {
       <Audio src={staticFile("audio/lata/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

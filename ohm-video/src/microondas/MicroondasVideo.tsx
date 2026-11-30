@@ -10,6 +10,7 @@ import { Penetracion, Plato, Rejilla } from "./Calentado";
 import { Corte } from "./Corte";
 import { Microondas } from "./Microondas";
 import { T } from "./tiempos";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 const INICIO_LOGO = 60.9;
 export const DURACION_MICROONDAS_S = INICIO_LOGO + 6.5;
@@ -69,7 +70,7 @@ export const MicroondasVideo: React.FC = () => {
       <Audio src={staticFile("audio/microondas/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO - 0.3, INICIO_LOGO + 0.7, DURACION_MICROONDAS_S - 1.5, DURACION_MICROONDAS_S],

@@ -23,6 +23,7 @@ import {
   Senal,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_MIMOSA = T.fin + 0.5;
 export const DURACION_MIMOSA_S = INICIO_LOGO_MIMOSA + 6.5;
@@ -202,7 +203,7 @@ export const MimosaPudica: React.FC = () => {
       <Audio src={staticFile("audio/mimosa/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

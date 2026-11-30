@@ -6,6 +6,7 @@ import { Fondo } from "../components/Fondo";
 import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Caida, Centro, Cierre, Cuerdas, Gancho, Gravedad, Oscila, Realidad, T } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_TUNEL = T.fin + 0.5;
 export const DURACION_TUNEL_S = INICIO_LOGO_TUNEL + 6.5;
@@ -71,7 +72,7 @@ export const TunelTierra: React.FC = () => {
       <Audio src={staticFile("audio/tunel/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO_TUNEL - 0.3, INICIO_LOGO_TUNEL + 0.7, DURACION_TUNEL_S - 1.5, DURACION_TUNEL_S],

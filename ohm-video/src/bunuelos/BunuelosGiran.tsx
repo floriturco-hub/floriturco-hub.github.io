@@ -21,6 +21,7 @@ import {
   OtraCara,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_BUNUELOS = T.fin + 0.5;
 export const DURACION_BUNUELOS_S = INICIO_LOGO_BUNUELOS + 6.5;
@@ -201,7 +202,7 @@ export const BunuelosGiran: React.FC = () => {
       <Audio src={staticFile("audio/bunuelos/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

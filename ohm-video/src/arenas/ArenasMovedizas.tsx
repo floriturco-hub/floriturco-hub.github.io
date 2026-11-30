@@ -12,6 +12,7 @@ import { Fondo } from "../components/Fondo";
 import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Atrapa, Cierre, Escape, Flota, Gancho, Licua, T } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_ARENAS = T.fin + 0.5;
 export const DURACION_ARENAS_S = INICIO_LOGO_ARENAS + 6.5;
@@ -138,7 +139,7 @@ export const ArenasMovedizas: React.FC = () => {
       <Audio src={staticFile("audio/arenas/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

@@ -22,6 +22,7 @@ import {
   Tamano,
   Tolera,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_CARPINTERO = T.fin + 0.5;
 export const DURACION_CARPINTERO_S = INICIO_LOGO_CARPINTERO + 6.5;
@@ -175,7 +176,7 @@ export const CarpinteroG: React.FC = () => {
       <Audio src={staticFile("audio/carpintero/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

@@ -8,6 +8,7 @@ import { C } from "../theme";
 import { Artesania, Automatico, Comparacion, Cuarzo, Diferencia } from "./Escenas";
 import { ORO } from "./Piezas";
 import { T } from "./tiempos";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_RELOJ = T.fin + 0.5;
 export const DURACION_RELOJ_S = INICIO_LOGO_RELOJ + 6.5;
@@ -62,7 +63,7 @@ export const RelojCuarzo: React.FC = () => {
       <Audio src={staticFile("audio/reloj/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO_RELOJ - 0.3, INICIO_LOGO_RELOJ + 0.7, DURACION_RELOJ_S - 1.5, DURACION_RELOJ_S],

@@ -21,6 +21,7 @@ import {
   Pulmon,
   T,
 } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_ALCOHOL = T.fin + 0.5;
 export const DURACION_ALCOHOL_S = INICIO_LOGO_ALCOHOL + 6.5;
@@ -143,7 +144,7 @@ export const Alcoholimetro: React.FC = () => {
       <Audio src={staticFile("audio/alcoholimetro/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

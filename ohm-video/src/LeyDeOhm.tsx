@@ -10,6 +10,7 @@ import { CHOQUES, Cobre } from "./scenes/Cobre";
 import { Logo } from "./scenes/Logo";
 import { Resistencia } from "./scenes/Resistencia";
 import { C } from "./theme";
+import { VOLUMEN_MUSICA } from "./components/Short";
 
 // Todos los tiempos en segundos de la narración (narracion.wav, voz acelerada ×1,1)
 export const DURACION_S = 68;
@@ -65,7 +66,7 @@ export const LeyDeOhm: React.FC = () => {
       <Audio src={staticFile("audio/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, 61.2, 62.2, 66.5, DURACION_S],

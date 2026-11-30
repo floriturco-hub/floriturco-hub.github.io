@@ -12,6 +12,7 @@ import { Fondo } from "../components/Fondo";
 import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Burbujas, Cierre, Fabrica, Gancho, Mito, Pop, T } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_PETA = T.fin + 0.5;
 export const DURACION_PETA_S = INICIO_LOGO_PETA + 6.5;
@@ -143,7 +144,7 @@ export const PetaZetas: React.FC = () => {
       <Audio src={staticFile("audio/petazetas/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [

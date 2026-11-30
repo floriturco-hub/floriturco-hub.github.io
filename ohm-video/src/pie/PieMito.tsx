@@ -6,6 +6,7 @@ import { Fondo } from "../components/Fondo";
 import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Cierre, Debil, Gancho, Hox, Manos, Media, Resultado, T } from "./Escenas";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_PIE = T.fin + 0.5;
 export const DURACION_PIE_S = INICIO_LOGO_PIE + 6.5;
@@ -45,7 +46,7 @@ export const PieMito: React.FC = () => {
       <Audio src={staticFile("audio/pie/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO_PIE - 0.3, INICIO_LOGO_PIE + 0.7, DURACION_PIE_S - 1.5, DURACION_PIE_S],

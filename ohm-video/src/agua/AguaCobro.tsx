@@ -7,6 +7,7 @@ import { Logo } from "../scenes/Logo";
 import { C } from "../theme";
 import { Casa, Cobro, Interior } from "./Escenas";
 import { T } from "./tiempos";
+import { VOLUMEN_MUSICA } from "../components/Short";
 
 export const INICIO_LOGO_AGUA = T.fin + 0.5;
 export const DURACION_AGUA_S = INICIO_LOGO_AGUA + 6.5;
@@ -56,7 +57,7 @@ export const AguaCobro: React.FC = () => {
       <Audio src={staticFile("audio/agua/narracion.wav")} />
       <Audio
         src={staticFile("audio/musica.mp3")}
-        volume={(f) =>
+        volume={(f) => VOLUMEN_MUSICA *
           interpolate(
             f / fps,
             [0, 1.5, INICIO_LOGO_AGUA - 0.3, INICIO_LOGO_AGUA + 0.7, DURACION_AGUA_S - 1.5, DURACION_AGUA_S],
