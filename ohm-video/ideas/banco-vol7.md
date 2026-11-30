@@ -1,6 +1,6 @@
 # Banco de ideas vol. 7 — Frecuencia Cero
 
-Generado el 30 de noviembre de 2026. **280 ideas nuevas**, ninguna hecha todavía en el repo ni en Drive. Las 30 marcadas con ⭐ son las primeras que haría. ✅ = ya hecho (11 al 30 de noviembre de 2026; `auroras-mexico` es el primero con calidad alta).
+Generado el 30 de noviembre de 2026. **280 ideas nuevas**, ninguna hecha todavía en el repo ni en Drive. Las 30 marcadas con ⭐ son las primeras que haría. ✅ = ya hecho (12 al 30 de noviembre de 2026; desde `auroras-mexico`, con calidad alta).
 
 ## 1. Qué dicen tus datos (YouTube Studio, 1–29 de noviembre)
 
@@ -255,7 +255,7 @@ _«¿Cómo sabe X…?» funciona cuando el objeto es cotidiano y la respuesta so
 _Fenómenos muy visuales y poco explicados en español. Varios son de Latinoamérica, la región de casi todo tu público._
 
 - **`cano-cristales`** — «¿Por qué este río es rojo?» · *Al final verás:* en qué meses se ve · Una planta acuática se pone roja de junio a noviembre; Meta, Colombia. · 🇨🇴 Colombia
-- **`catatumbo`** — «¿Dónde caen rayos todas las noches?» · *Al final verás:* el récord Guinness · Unas 260 noches al año sobre el lago de Maracaibo. · 🇻🇪 Venezuela
+- ✅ **`catatumbo`** — «¿Dónde caen rayos todas las noches?» · *Al final verás:* el récord Guinness · Unas 260 noches al año sobre el lago de Maracaibo. · 🇻🇪 Venezuela
 - **`uyuni-espejo`** — «¿Un salar que es espejo?» · *Al final verás:* los satélites que lo usan · Es tan plano que una capa de agua lo vuelve espejo; sirve para calibrar satélites. · 🇧🇴 Bolivia
 - **`pororoca`** — «¿Una ola que sube el río?» · *Al final verás:* los surfistas que la corren kilómetros · La marea entra en el Amazonas como una pared de agua. · 🇧🇷 Brasil
 - **`cenote-rio`** — «¿Un río dentro del agua?» · *Al final verás:* qué es esa «niebla» · Una capa de agua salada bajo la dulce y una nube de sulfuro. · 🇲🇽 México

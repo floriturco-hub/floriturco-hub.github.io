@@ -267,3 +267,72 @@ export const Destello: React.FC<{
     </g>
   );
 };
+
+// Intensidad de un rayo que cae en d (s): parpadeo de 2-3 descargas y apagado (0..1)
+export const parpadeoRayo = (t: number, d: number, dur = 0.55) => {
+  const p = t - d;
+  if (p < 0 || p > dur) {
+    return 0;
+  }
+  if (p < 0.05) return 1;
+  if (p < 0.09) return 0.25;
+  if (p < 0.16) return 1;
+  if (p < 0.24) return 0.45;
+  if (p < 0.3) return 0.9;
+  return 0.9 * (1 - (p - 0.3) / (dur - 0.3));
+};
+
+type Punto = readonly [number, number];
+// Trayectoria quebrada entre dos puntos (desplazamiento del punto medio, determinista)
+const quebrar = (a: Punto, b: Punto, sem: string, nivel: number, amp: number): Punto[] => {
+  if (nivel === 0) {
+    return [a, b];
+  }
+  const mx = (a[0] + b[0]) / 2;
+  const my = (a[1] + b[1]) / 2;
+  const dx = b[0] - a[0];
+  const dy = b[1] - a[1];
+  const largo = Math.hypot(dx, dy) || 1;
+  const off = (random(`${sem}${nivel}`) - 0.5) * amp;
+  const m: Punto = [mx + (-dy / largo) * off, my + (dx / largo) * off];
+  return [
+    ...quebrar(a, m, `${sem}a`, nivel - 1, amp * 0.55),
+    ...quebrar(m, b, `${sem}b`, nivel - 1, amp * 0.55).slice(1),
+  ];
+};
+const trazo = (pts: Punto[]) => `M ${pts.map((p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" L ")}`;
+
+// Rayo con ramas: cae de (x1, y1) a (x2, y2) en d y parpadea durante dur
+export const Rayo: React.FC<{
+  readonly t: number; readonly d: number; readonly x1: number; readonly y1: number;
+  readonly x2: number; readonly y2: number; readonly semilla?: string; readonly ramas?: number;
+  readonly color?: string; readonly dur?: number; readonly grosor?: number;
+}> = ({ t, d, x1, y1, x2, y2, semilla = "r", ramas = 4, color = "#9FE3FF", dur = 0.55, grosor = 6 }) => {
+  const k = parpadeoRayo(t, d, dur);
+  if (k <= 0) {
+    return null;
+  }
+  const largo = Math.hypot(x2 - x1, y2 - y1);
+  const tronco = quebrar([x1, y1], [x2, y2], semilla, 6, largo * 0.35);
+  const brazos = new Array(ramas).fill(0).map((_, i) => {
+    const idx = Math.floor((0.15 + 0.6 * random(`${semilla}ri${i}`)) * (tronco.length - 1));
+    const o = tronco[idx];
+    const ang = Math.atan2(y2 - y1, x2 - x1) + (random(`${semilla}ra${i}`) > 0.5 ? 1 : -1) * (0.4 + 0.5 * random(`${semilla}rb${i}`));
+    const l = largo * (0.18 + 0.2 * random(`${semilla}rl${i}`));
+    return quebrar(o, [o[0] + Math.cos(ang) * l, o[1] + Math.sin(ang) * l], `${semilla}r${i}`, 4, l * 0.4);
+  });
+  return (
+    <g opacity={k}>
+      <g filter="url(#brillo-fuerte)">
+        <path d={trazo(tronco)} fill="none" stroke={color} strokeWidth={grosor * 3} strokeLinejoin="round" opacity={0.45} />
+        {brazos.map((b, i) => (
+          <path key={i} d={trazo(b)} fill="none" stroke={color} strokeWidth={grosor * 1.5} opacity={0.35} />
+        ))}
+      </g>
+      <path d={trazo(tronco)} fill="none" stroke="#FFFFFF" strokeWidth={grosor} strokeLinejoin="round" />
+      {brazos.map((b, i) => (
+        <path key={i} d={trazo(b)} fill="none" stroke="#FFFFFF" strokeWidth={grosor * 0.5} strokeLinejoin="round" />
+      ))}
+    </g>
+  );
+};
