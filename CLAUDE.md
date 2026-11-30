@@ -66,6 +66,15 @@ El escenario **«FrecuenciaCero»** (id `6864241`) publica el MP4 y el TXT de **
 - TXT en `ohm-video/campanas/<nombre>.txt`. Respeta al pie de la letra el brief (palabras, colores y marcas prohibidas, hashtags y cuentas obligatorias).
 - Hechas: `tigo-velocidad` (fondo `fondo="azul"`, sin morado ni rojo; falta el hashtag oficial de Tigo: `#HASHTAG_OFICIAL_TIGO` en el TXT) y `coffee-delight` (empaque ilustrado; #CoffeeDelightLover, @mi_colombina).
 
+## Recopilaciones largas 16:9 (no son Shorts)
+
+- Para sumar horas de formato largo. 14 recopilaciones temáticas (2026-11-30) con los 269 Shorts del repo, cada Short en una sola: `ohm-video/recopilaciones/<id>.mp4`, `<id>.txt` (TITULO/DESCRIP con capítulos) y `<id>-miniatura.jpg`.
+- Agrupación en `recopilaciones/grupos.py`; tema, título, texto de miniatura (`|` = salto de línea), narración de la intro y hashtags en `meta.py`; títulos de capítulo en `titulos.json`; recorte del logo final de los Shorts antiguos en `recortes.json`.
+- Montaje: `python3 recopilaciones/armar.py <paso> [ids]` (pasos: paneles, capitulos, tts, outro, intro, unir, miniatura, txt). `tts` lee la clave de ElevenLabs del archivo de `ELEVEN_KEY_FILE`, nunca del repo. Código Remotion en `src/recopilacion/` (`RecPaneles`, `RecIntro`, `RecOutro`, `RecMiniatura`).
+- Formato: intro narrada (~22 s), el Short vertical en el centro con paneles (capítulo, título, progreso, «siguiente») y cierre de ~13 s para la pantalla final de YouTube. Todos los segmentos van con los mismos parámetros de x264 (GOP 300) y se unen sin recodificar; ~560 kbps, así que hasta ~25 min caben en el límite de 100 MB de GitHub.
+- Fuera: campañas pagadas, lo-fi y `pina-mito` y `pie-mito` (temas sexuales que limitan los anuncios).
+- No van a la carpeta FrecuenciaCero de Drive (Make los publicaría como Shorts). Si el usuario los quiere en Drive, en una carpeta aparte.
+
 ## Videos lo-fi horizontales (no son Shorts)
 
 - 1920×1080, en bucle perfecto, para dormir/estudiar. Código en `ohm-video/src/lofi/` (base común en `Base.tsx`) y `src/lluvia/`; MP4 en `ohm-video/lofi/` y `ohm-video/lluvia-lofi.mp4`.

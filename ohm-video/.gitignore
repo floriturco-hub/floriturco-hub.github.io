@@ -9,3 +9,6 @@ out
 # Tomas descartadas y renders intermedios
 public/audio/raw/
 out/*-raw.mp4
+
+# Recortes derivados para intros y miniaturas de las recopilaciones
+public/rec/
