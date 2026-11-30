@@ -12,3 +12,4 @@ out/*-raw.mp4
 
 # Recortes derivados para intros y miniaturas de las recopilaciones
 public/rec/
+__pycache__/
