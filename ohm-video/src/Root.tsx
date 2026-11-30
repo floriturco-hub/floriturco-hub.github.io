@@ -43,6 +43,7 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { AguaBlanca, DURACION_AGUABLANCA_S } from "./aguablanca/AguaBlanca";
 import { VelaEspacio, DURACION_VELAESPACIO_S } from "./velaespacio/VelaEspacio";
 import { OllaSeguros, DURACION_OLLASEGUROS_S } from "./ollapresion/OllaSeguros";
 import { BurbujasRedondas, DURACION_BURBUJAS_S } from "./burbujas/BurbujasRedondas";
@@ -2400,6 +2401,14 @@ export const RemotionRoot: React.FC = () => {
         id="VelaEspacio"
         component={VelaEspacio}
         durationInFrames={Math.round(DURACION_VELAESPACIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AguaBlanca"
+        component={AguaBlanca}
+        durationInFrames={Math.round(DURACION_AGUABLANCA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
