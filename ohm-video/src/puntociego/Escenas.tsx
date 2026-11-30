@@ -183,11 +183,11 @@ export const Prueba: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <Lienzo zoom={interpolate(t, [T.haz, T.porEso], [1, 1])}>
       <rect x={60} y={680} width={960} height={680} rx={30} fill="#F4F4F4" />
-      <g transform="translate(260 1020)">
+      <g transform="translate(150 1020)">
         <rect x={-50} y={-10} width={100} height={20} fill="#0A0A10" />
         <rect x={-10} y={-50} width={20} height={100} fill="#0A0A10" />
       </g>
-      <circle cx={830} cy={1020} r={46} fill="#0A0A10" />
+      <circle cx={930} cy={1020} r={40} fill="#0A0A10" />
       <Texto x={540} y={600} size={40} color={C.yellow} op={aparece(t, T.tapate)}>
         tapa tu ojo izquierdo
       </Texto>

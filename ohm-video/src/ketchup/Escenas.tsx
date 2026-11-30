@@ -39,14 +39,14 @@ const ROJO = "#C8202A";
 const VIDRIO = "#DDEEFF";
 
 // Botella de ketchup (r: giro en grados); llena 0..1; tapon: el ketchup atascado en el cuello
-const Botella: React.FC<{ readonly x: number; readonly y: number; readonly r?: number; readonly s?: number; readonly llena?: number; readonly marca?: boolean }> = ({ x, y, r = 180, s = 1, llena = 0.8, marca = false }) => (
+const Botella: React.FC<{ readonly x: number; readonly y: number; readonly r?: number; readonly s?: number; readonly llena?: number; readonly marca?: boolean }> = ({ x, y, r = 0, s = 1, llena = 0.8, marca = false }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
     <path d="M -110 -260 Q -120 -320 -60 -330 L 60 -330 Q 120 -320 110 -260 L 110 180 Q 110 220 70 220 L -70 220 Q -110 220 -110 180 Z" fill={VIDRIO} opacity={0.25} stroke={VIDRIO} strokeWidth={6} />
     <path d={`M -100 ${210 - 420 * llena} L 100 ${210 - 420 * llena} L 100 180 Q 100 210 70 210 L -70 210 Q -100 210 -100 180 Z`} fill={ROJO} />
     <rect x={-40} y={220} width={80} height={110} fill={VIDRIO} opacity={0.25} stroke={VIDRIO} strokeWidth={6} />
     <rect x={-46} y={320} width={92} height={50} rx={10} fill="#E8E6F0" />
     {marca ? (
-      <g transform="translate(0 270) rotate(180)">
+      <g transform="translate(0 270)">
         <rect x={-36} y={-22} width={72} height={44} rx={8} fill="#F4F0E6" />
         <Texto x={0} y={12} size={30} color={ROJO}>
           57
@@ -66,7 +66,7 @@ const Plato: React.FC<{ readonly charco: number }> = ({ charco }) => (
 
 const Inicio: React.FC<{ readonly t: number; readonly q: number }> = ({ t, q }) => (
   <>
-    <Botella x={540} y={820} r={180 + 6 * Math.sin(t * 8)} />
+    <Botella x={540} y={760} r={6 * Math.sin(t * 8)} />
     <Plato charco={0} />
     <Texto x={880} y={600} size={130} color={C.yellow} op={q}>
       ?
@@ -96,8 +96,8 @@ export const Bucle: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.volteas, T.reposo], [1, 1.04])}>
-        <Botella x={540} y={820} r={180 + sac} llena={0.8 - 0.4 * (charco / 1.3)} />
-        {t > T.golpe && t < T.golpe + 0.4 ? <rect x={520} y={1100} width={40} height={260} fill={ROJO} /> : null}
+        <Botella x={540} y={760} r={sac} llena={0.8 - 0.4 * (charco / 1.3)} />
+        {t > T.golpe && t < T.golpe + 0.4 ? <rect x={522} y={1120} width={36} height={250} fill={ROJO} /> : null}
         <Plato charco={charco} />
         <Texto x={540} y={1520} size={40} color={C.orange} op={aparece(t, T.golpe)}>
           ¡todo de golpe!
@@ -122,7 +122,7 @@ export const Red: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   const pts = new Array(20).fill(0).map((_, k) => {
     const gx = 240 + (k % 5) * 150;
     const gy = 760 + Math.floor(k / 5) * 160;
-    const dx = rota * (80 * Math.sin(t * 2 + k) + ((t * 120 + k * 50) % 300) - 150);
+    const dx = rota * (40 * Math.sin(t * 2 + k) + ((t * 120 + k * 50) % 120) - 60);
     return [gx + dx, gy + rota * 30 * Math.cos(t * 3 + k)];
   });
   return (
@@ -181,17 +181,17 @@ export const Cae: React.FC<{ readonly t0: number }> = ({ t0 }) => {
 // E. El truco: golpear con suavidad; en las de vidrio, en el 57 del cuello, con la botella inclinada
 export const Truco: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   const t = useT(t0);
-  const incl = interpolate(t, [T.inclinada, T.inclinada + 0.6], [180, 135], clamp);
+  const incl = interpolate(t, [T.inclinada, T.inclinada + 0.6], [0, -35], clamp);
   const toque = Math.max(0, Math.sin(t * 7)) * aparece(t, T.suavidad);
   const fluye = aparece(t, T.inclinada);
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.truco, T.porEso], [1, 1.04])}>
-        <Botella x={560} y={860} r={incl} marca={t >= T.cuello} />
-        <g transform={`translate(${380 - 20 * toque} ${1010})`} opacity={aparece(t, T.suavidad)}>
-          <rect x={-140} y={-24} width={140} height={48} rx={24} fill="#E8B48A" />
+        <Botella x={540} y={800} r={incl} marca={t >= T.cuello} />
+        <g transform={`translate(${780 + 20 * toque} ${1060})`} opacity={aparece(t, T.suavidad)}>
+          <rect x={0} y={-24} width={150} height={48} rx={24} fill="#E8B48A" />
         </g>
-        {fluye > 0 ? <path d={`M 700 1110 Q 690 ${1250} 640 1370`} stroke={ROJO} strokeWidth={22} fill="none" opacity={fluye} /> : null}
+        {fluye > 0 ? <path d="M 730 1090 Q 720 1260 640 1375" stroke={ROJO} strokeWidth={22} fill="none" opacity={fluye} /> : null}
         <Plato charco={fluye * 0.7} />
         <Texto x={540} y={620} size={40} color={C.white} op={aparece(t, T.truco)}>
           el truco: golpes suaves

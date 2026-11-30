@@ -154,10 +154,10 @@ export const Costa: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           </g>
         ))}
         {aparece(t, T.ondas) > 0 ? <circle cx={EPI[0]} cy={EPI[1] - 20} r={40 + 260 * p} fill="none" stroke={C.cyan} strokeWidth={4} strokeDasharray="10 10" opacity={0.8} /> : null}
-        <Texto x={540} y={600} size={38} color={C.white} op={aparece(t, T.lejos)}>
+        <Texto x={540} y={600} size={38} color={C.white} op={aparece(t, T.lejos) * (1 - aparece(t, T.rapidas))}>
           nacen lejos, en la costa
         </Texto>
-        <Texto x={760} y={1060} size={32} color={C.cyan} op={aparece(t, T.rapidas)}>
+        <Texto x={540} y={600} size={36} color={C.cyan} op={aparece(t, T.rapidas)}>
           primeras ondas: rápidas y débiles
         </Texto>
       </Lienzo>
