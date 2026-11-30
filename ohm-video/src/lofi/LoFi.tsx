@@ -1,4 +1,5 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
+import { EstacionEspacial, EstacionEspacialMiniatura } from "./EscenasEspacio";
 import {
   JazzCafe,
   JazzClub,
@@ -85,6 +86,13 @@ const LOFI = [
     componente: NatureLago,
     frames: 3315,
   },
+  // 97,5 s = 30 compases de su música (73,8 BPM); calidad alta
+  {
+    id: "LofiEspacio",
+    nombre: "space-station",
+    componente: EstacionEspacial,
+    frames: 2925,
+  },
 ] as const;
 
 export const ComposicionesLoFi: React.FC = () => (
@@ -100,5 +108,6 @@ export const ComposicionesLoFi: React.FC = () => (
         height={1080}
       />
     ))}
+    <Still id="LofiEspacioMiniatura" component={EstacionEspacialMiniatura} width={1280} height={720} />
   </>
 );

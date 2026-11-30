@@ -85,6 +85,7 @@ El escenario **«FrecuenciaCero»** (id `6864241`) publica el MP4 y el TXT de **
 - Regla del bucle: todo movimiento hace un número entero de ciclos por bucle; las capas que se envuelven (nubes) se dibujan en 4 copias (−W, 0, W, 2W) para que no aparezcan de golpe en el borde.
 - Audio: música de ElevenLabs (`/v1/music`, `music_v1`, ~130 s) + ambiente en bucle (`/v1/sound-generation` con `loop: true`). La duración del bucle es un número entero de compases (tempo con librosa) con fundido cruzado de 2 compases; volumen −18 LUFS.
 - No se suben a la carpeta FrecuenciaCero de Drive: el escenario de publicación los tomaría como Short. Si el usuario los quiere en Drive, van en una carpeta aparte.
+- `space-station` (2026-11-30, calidad alta): estudiante con gorro flotando ante una cúpula con la Tierra de noche (ciudades, rayos en las nubes, aurora, amanecer orbital). Código en `src/lofi/EscenasEspacio.tsx` (`LofiEspacio`, 2925 fotogramas, y la miniatura `LofiEspacioMiniatura`); MP4, miniatura y TXT en `ohm-video/lofi/space-station*`. Música de ElevenLabs guardada en `lofi/audio/space-station-musica.mp3` (110 s, ~1.375 créditos: ~12,5 créditos/s); bucle de 30 compases (97,5 s, 73,8 BPM) con fundido cruzado de 2 compases. El zumbido de la nave se sintetiza con ffmpeg (ruido marrón + rosa filtrados + hum de 57 Hz), sin gastar créditos.
 
 ## Prohibido en Make
 
