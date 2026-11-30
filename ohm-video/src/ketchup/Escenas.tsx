@@ -66,7 +66,7 @@ const Plato: React.FC<{ readonly charco: number }> = ({ charco }) => (
 
 const Inicio: React.FC<{ readonly t: number; readonly q: number }> = ({ t, q }) => (
   <>
-    <Botella x={540} y={760} r={6 * Math.sin(t * 8)} />
+    <Botella x={540} y={880} r={6 * Math.sin(t * 8)} />
     <Plato charco={0} />
     <Texto x={880} y={600} size={130} color={C.yellow} op={q}>
       ?
@@ -96,8 +96,8 @@ export const Bucle: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.volteas, T.reposo], [1, 1.04])}>
-        <Botella x={540} y={760} r={sac} llena={0.8 - 0.4 * (charco / 1.3)} />
-        {t > T.golpe && t < T.golpe + 0.4 ? <rect x={522} y={1120} width={36} height={250} fill={ROJO} /> : null}
+        <Botella x={540} y={880} r={sac} llena={0.8 - 0.4 * (charco / 1.3)} />
+        {t > T.golpe && t < T.golpe + 0.4 ? <rect x={522} y={1250} width={36} height={135} fill={ROJO} /> : null}
         <Plato charco={charco} />
         <Texto x={540} y={1520} size={40} color={C.orange} op={aparece(t, T.golpe)}>
           ¡todo de golpe!
@@ -160,13 +160,13 @@ export const Cae: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.moverse, T.truco], [1, 1.04])}>
-        <g transform="translate(540 800)">
+        <g transform="translate(540 860)">
           <rect x={-60} y={-260} width={120} height={360} fill={VIDRIO} opacity={0.25} stroke={VIDRIO} strokeWidth={6} />
           <rect x={-54} y={-250 + 300 * cae} width={108} height={300 - 200 * cae} fill={ROJO} />
         </g>
         {cae > 0 ? <ellipse cx={540} cy={1385} rx={60 + 200 * cae} ry={14 + 34 * cae} fill={ROJO} /> : null}
         <ellipse cx={540} cy={1400} rx={330} ry={70} fill="#E8E6F0" opacity={0.6} />
-        <Texto x={540} y={620} size={40} color={C.white} op={aparece(t, T.moverse)}>
+        <Texto x={540} y={480} size={40} color={C.white} op={aparece(t, T.moverse)}>
           empieza a moverse...
         </Texto>
         <Texto x={540} y={1500} size={42} color={C.orange} op={aparece(t, T.repente)}>
@@ -187,16 +187,16 @@ export const Truco: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.truco, T.porEso], [1, 1.04])}>
-        <Botella x={540} y={800} r={incl} marca={t >= T.cuello} />
-        <g transform={`translate(${780 + 20 * toque} ${1060})`} opacity={aparece(t, T.suavidad)}>
+        <Botella x={540} y={880} r={incl} marca={t >= T.cuello} />
+        <g transform={`translate(${780 + 20 * toque} ${1150})`} opacity={aparece(t, T.suavidad)}>
           <rect x={0} y={-24} width={150} height={48} rx={24} fill="#E8B48A" />
         </g>
-        {fluye > 0 ? <path d="M 730 1090 Q 720 1260 640 1375" stroke={ROJO} strokeWidth={22} fill="none" opacity={fluye} /> : null}
+        {fluye > 0 ? <path d="M 745 1175 Q 735 1290 640 1375" stroke={ROJO} strokeWidth={22} fill="none" opacity={fluye} /> : null}
         <Plato charco={fluye * 0.7} />
-        <Texto x={540} y={620} size={40} color={C.white} op={aparece(t, T.truco)}>
+        <Texto x={540} y={440} size={40} color={C.white} op={aparece(t, T.truco)}>
           el truco: golpes suaves
         </Texto>
-        <Texto x={540} y={700} size={38} color={C.yellow} op={aparece(t, T.cuello)}>
+        <Texto x={540} y={500} size={38} color={C.yellow} op={aparece(t, T.cuello)}>
           en el «57» del cuello
         </Texto>
       </Lienzo>
