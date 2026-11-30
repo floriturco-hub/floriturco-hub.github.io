@@ -1,6 +1,6 @@
 # Banco de ideas vol. 7 — Frecuencia Cero
 
-Generado el 30 de noviembre de 2026. **280 ideas nuevas**, ninguna hecha todavía en el repo ni en Drive. Las 30 marcadas con ⭐ son las primeras que haría.
+Generado el 30 de noviembre de 2026. **280 ideas nuevas**, ninguna hecha todavía en el repo ni en Drive. Las 30 marcadas con ⭐ son las primeras que haría. ✅ = ya hecho (10 el 30 de noviembre de 2026).
 
 ## 1. Qué dicen tus datos (YouTube Studio, 1–29 de noviembre)
 
@@ -26,33 +26,33 @@ Algunas ideas tocan un objeto que ya salió en otro video, pero con otra pregunt
 
 | # | Video | Gancho | Al final verás… | Origen |
 |---|---|---|---|---|
-| 1 | `boton-ascensor` | ¿Este botón del ascensor funciona? | en qué países sí cierra la puerta | 🇺🇸 EE. UU. |
-| 2 | `huevos-nevera` | ¿Por qué Europa no refrigera huevos? | qué le pasa a un huevo cuando lo lavas | 🇺🇸🇪🇺 EE. UU. vs. Europa |
+| 1 | ✅ `boton-ascensor` | ¿Este botón del ascensor funciona? | en qué países sí cierra la puerta | 🇺🇸 EE. UU. |
+| 2 | ✅ `huevos-nevera` | ¿Por qué Europa no refrigera huevos? | qué le pasa a un huevo cuando lo lavas | 🇺🇸🇪🇺 EE. UU. vs. Europa |
 | 3 | `coca-mcdonalds` | ¿Por qué esta Coca sabe distinto? | el popote más ancho | 🇺🇸 EE. UU. |
 | 4 | `wasabi-falso` | ¿Has comido wasabi de verdad? | por qué pica en la nariz y el chile no | 🇯🇵 Japón |
-| 5 | `modo-avion` | ¿Por qué te piden modo avión? | el zumbido que oyen los pilotos | ✈️ aviación |
-| 6 | `zanahoria-vista` | ¿La zanahoria mejora la vista? | el arma secreta que escondía el mito | 🇬🇧 Reino Unido |
+| 5 | ✅ `modo-avion` | ¿Por qué te piden modo avión? | el zumbido que oyen los pilotos | ✈️ aviación |
+| 6 | ✅ `zanahoria-vista` | ¿La zanahoria mejora la vista? | el arma secreta que escondía el mito | 🇬🇧 Reino Unido |
 | 7 | `inodoro-aerosol` | ¿Bajar la tapa importa? | el video con láser verde | 🇺🇸 EE. UU. |
 | 8 | `coriolis-ecuador` | ¿Gira al revés en el sur? | el truco de la «Mitad del Mundo» en Ecuador | 🇪🇨 Ecuador |
-| 9 | `sin-traje` | ¿Explotarías sin traje espacial? | cuántos segundos aguantas consciente | 🇺🇸 EE. UU. |
-| 10 | `papel-42` | ¿Doblar un papel 42 veces? | el récord real (12 dobleces) | 🇺🇸 EE. UU. |
+| 9 | ✅ `sin-traje` | ¿Explotarías sin traje espacial? | cuántos segundos aguantas consciente | 🇺🇸 EE. UU. |
+| 10 | ✅ `papel-42` | ¿Doblar un papel 42 veces? | el récord real (12 dobleces) | 🇺🇸 EE. UU. |
 | 11 | `bala-aire` | ¿Adónde va una bala al aire? | por qué en Año Nuevo es peligroso | 🇲🇽 México · 🇵🇷 Puerto Rico |
 | 12 | `basura-sol` | ¿Por qué no lanzarla al Sol? | es más fácil salir del sistema solar | 🌍 |
 | 13 | `huevo-gira` | ¿Crudo o cocido sin romperlo? | el truco del dedo | 🌍 |
-| 14 | `ketchup-sale` | ¿Por qué el ketchup no sale? | dónde golpear la botella (el «57») | 🇺🇸 EE. UU. |
+| 14 | ✅ `ketchup-sale` | ¿Por qué el ketchup no sale? | dónde golpear la botella (el «57») | 🇺🇸 EE. UU. |
 | 15 | `hojas-te` | ¿Por qué van al centro? | lo que explicó Einstein con esto | 🇩🇪 Alemania |
 | 16 | `tortilla-cal` | ¿Por qué la tortilla lleva cal? | la enfermedad que sufrió Europa por no hacerlo | 🇲🇽 México |
 | 17 | `ciclo-nasal` | ¿Por qué se tapa un lado? | cada cuántas horas cambia de lado | 🌍 |
 | 18 | `puerta-olvido` | ¿Por qué olvidas tras una puerta? | el truco para recordar | 🇺🇸 EE. UU. |
-| 19 | `punto-ciego` | ¿Tienes un agujero en la vista? | la prueba en pantalla | 🌍 |
+| 19 | ✅ `punto-ciego` | ¿Tienes un agujero en la vista? | la prueba en pantalla | 🌍 |
 | 20 | `pasta-jugo` | ¿Por qué el jugo sabe horrible? | la pasta de dientes que no lo hace | 🌍 |
 | 21 | `maps-trafico` | ¿Cómo sabe Maps que hay tráfico? | el artista que creó un atasco con 99 celulares | 🇩🇪 Alemania |
-| 22 | `arrocera` | ¿Cómo sabe la arrocera cuándo parar? | el imán que se apaga a 103 °C | 🇯🇵 Japón |
+| 22 | ✅ `arrocera` | ¿Cómo sabe la arrocera cuándo parar? | el imán que se apaga a 103 °C | 🇯🇵 Japón |
 | 23 | `tomate-avion` | ¿El avión cambia los sabores? | el jugo que sí mejora | 🇩🇪 Alemania |
 | 24 | `piedras-navegantes` | ¿Quién mueve estas piedras? | cómo lo resolvieron en 2014 | 🇺🇸 EE. UU. |
 | 25 | `estaciones-colombia` | ¿Por qué Colombia no tiene estaciones? | los pisos térmicos | 🇨🇴 Colombia |
 | 26 | `rana-cristal` | ¿Cómo se vuelve invisible esta rana? | dónde esconde su sangre | 🇨🇷 Costa Rica |
-| 27 | `alerta-sismica` | ¿Cómo suena antes del sismo? | cuántos segundos te da | 🇲🇽 México · 🇯🇵 Japón |
+| 27 | ✅ `alerta-sismica` | ¿Cómo suena antes del sismo? | cuántos segundos te da | 🇲🇽 México · 🇯🇵 Japón |
 | 28 | `moneda-51` | ¿Una moneda al aire es justa? | cómo usarla a tu favor | 🇳🇱 Países Bajos |
 | 29 | `wombat-cubos` | ¿Por qué hace caca cuadrada? | para qué los apila | 🇦🇺 Australia |
 | 30 | `vacas-cebra` | ¿Por qué pintan vacas de cebra? | cuántas picaduras se ahorran | 🇯🇵 Japón |
@@ -65,9 +65,9 @@ Formato: **`nombre-del-mp4`** — gancho · *Al final verás:* … · dato clave
 
 _Tu mejor formato: los mitos sobre objetos y productos cotidianos tuvieron 47 % de retención media (gasolina premium 55 %, piña 53 %, botón del semáforo 47 %, vino caro 42 % y el video más visto del mes). El espectador quiere saber si lo están engañando a él._
 
-- ⭐ **`boton-ascensor`** — «¿Este botón del ascensor funciona?» · *Al final verás:* en qué países sí cierra la puerta · En EE. UU., desde la ley de accesibilidad de 1990, muchos botones de «cerrar puerta» solo funcionan con la llave de los bomberos. Primo del botón del semáforo (47 %). · 🇺🇸 EE. UU.
+- ✅ ⭐ **`boton-ascensor`** — «¿Este botón del ascensor funciona?» · *Al final verás:* en qué países sí cierra la puerta · En EE. UU., desde la ley de accesibilidad de 1990, muchos botones de «cerrar puerta» solo funcionan con la llave de los bomberos. Primo del botón del semáforo (47 %). · 🇺🇸 EE. UU.
 - **`termostato-falso`** — «¿Este termostato es de adorno?» · *Al final verás:* por qué la gente deja de quejarse igual (placebo) · Algunos técnicos de climatización en EE. UU. instalan termostatos falsos en oficinas para reducir quejas. · 🇺🇸 EE. UU.
-- ⭐ **`huevos-nevera`** — «¿Por qué Europa no refrigera huevos?» · *Al final verás:* qué le pasa a un huevo cuando lo lavas · EE. UU. lava los huevos y les quita la cutícula protectora, así que obliga a refrigerarlos; en la Unión Europea lavarlos está prohibido. · 🇺🇸🇪🇺 EE. UU. vs. Europa
+- ✅ ⭐ **`huevos-nevera`** — «¿Por qué Europa no refrigera huevos?» · *Al final verás:* qué le pasa a un huevo cuando lo lavas · EE. UU. lava los huevos y les quita la cutícula protectora, así que obliga a refrigerarlos; en la Unión Europea lavarlos está prohibido. · 🇺🇸🇪🇺 EE. UU. vs. Europa
 - **`huevos-marrones`** — «¿Los huevos marrones son mejores?» · *Al final verás:* la pista que da la oreja de la gallina · El color de la cáscara depende de la raza de la gallina; por dentro son iguales. · 🌍
 - **`sal-rosa`** — «¿La sal rosa es más sana?» · *Al final verás:* de dónde sale de verdad (no del Himalaya) · El rosa es óxido de hierro; se extrae en la mina de Khewra, en Pakistán, y sus minerales están en cantidades mínimas. · 🇵🇰 Pakistán
 - **`platano-dulces`** — «¿Por qué no sabe a plátano?» · *Al final verás:* el plátano desaparecido que sí sabía así · El sabor artificial se parece más al Gros Michel, la variedad que dominaba hasta que un hongo la arrasó en los años 50; hoy comemos Cavendish. · 🇭🇳🇨🇷 Centroamérica
@@ -81,7 +81,7 @@ _Tu mejor formato: los mitos sobre objetos y productos cotidianos tuvieron 47 % 
 - **`queso-celulosa`** — «¿Tu queso rallado lleva madera?» · *Al final verás:* si es peligroso · Lleva celulosa como antiaglomerante, segura: evita que se apelmace. · 🇺🇸 EE. UU.
 - **`descafeinado`** — «¿El descafeinado no tiene cafeína?» · *Al final verás:* cómo se la quitan hoy (con CO₂) · Le quitan alrededor del 97 %; el primer método, en Alemania en 1906, usaba benceno. · 🇩🇪 Alemania
 - **`cerrar-apps`** — «¿Cerrar apps ahorra batería?» · *Al final verás:* lo que respondió Apple · Apple y Google dicen que no: reabrirlas desde cero gasta más. · 🇺🇸 EE. UU.
-- ⭐ **`modo-avion`** — «¿Por qué te piden modo avión?» · *Al final verás:* el zumbido que oyen los pilotos · No derriba aviones: puede meter interferencia en los auriculares de cabina. · ✈️ aviación
+- ✅ ⭐ **`modo-avion`** — «¿Por qué te piden modo avión?» · *Al final verás:* el zumbido que oyen los pilotos · No derriba aviones: puede meter interferencia en los auriculares de cabina. · ✈️ aviación
 - **`glutamato`** — «¿El glutamato te hace daño?» · *Al final verás:* la carta de 1968 que creó el mito · Los estudios a ciegas no lo confirman; lo descubrió un químico japonés en 1908, junto con el sabor umami. · 🇯🇵 Japón · 🇺🇸 EE. UU.
 - **`salmon-tenido`** — «¿El salmón de granja es gris?» · *Al final verás:* el catálogo de colores que eligen los productores · Sin astaxantina en el pienso su carne sería grisácea. Chile es el segundo productor del mundo. · 🇨🇱 Chile · 🇳🇴 Noruega
 - **`precio-999`** — «¿Por qué todo cuesta 9,99?» · *Al final verás:* el experimento que lo demuestra · El cerebro lee primero el dígito de la izquierda: 9,99 «parece» 9. · 🌍
@@ -89,7 +89,7 @@ _Tu mejor formato: los mitos sobre objetos y productos cotidianos tuvieron 47 % 
 - **`carne-roja`** — «¿Por qué esta carne es roja?» · *Al final verás:* por qué por dentro está morada · La mioglobina se pone roja con el oxígeno; algunos empaques usan atmósfera modificada. · 🌍
 - **`apio-calorias`** — «¿El apio tiene calorías negativas?» · *Al final verás:* cuánto gastas al masticarlo · No: digerirlo gasta menos energía de la que aporta. · 🌍
 - **`espinaca-hierro`** — «¿La espinaca te da fuerza?» · *Al final verás:* el mito del mito (la coma decimal) · Tiene hierro, pero se absorbe poco; la famosa historia de la coma mal puesta también es falsa. · 🇩🇪 Alemania · 🇺🇸 EE. UU.
-- ⭐ **`zanahoria-vista`** — «¿La zanahoria mejora la vista?» · *Al final verás:* el arma secreta que escondía el mito · Reino Unido difundió el mito en la Segunda Guerra Mundial para ocultar que sus pilotos usaban radar. · 🇬🇧 Reino Unido
+- ✅ ⭐ **`zanahoria-vista`** — «¿La zanahoria mejora la vista?» · *Al final verás:* el arma secreta que escondía el mito · Reino Unido difundió el mito en la Segunda Guerra Mundial para ocultar que sus pilotos usaban radar. · 🇬🇧 Reino Unido
 - **`chicle-tragado`** — «¿Tragar chicle dura siete años?» · *Al final verás:* cuánto tarda de verdad · La goma no se digiere, pero sale en pocos días. · 🌍
 - **`aranas-dormir`** — «¿Te tragas arañas dormido?» · *Al final verás:* de dónde salió el dato falso · Tu respiración y tus vibraciones las alejan. · 🌍
 - **`cerebro-diez`** — «¿Solo usas el 10 %?» · *Al final verás:* qué parte trabaja mientras duermes · Los escáneres muestran actividad en todo el cerebro. · 🌍
@@ -116,10 +116,10 @@ _Tu mejor formato: los mitos sobre objetos y productos cotidianos tuvieron 47 % 
 
 _El único experimento mental publicado (el agujero que atraviesa la Tierra) retuvo 44 % y fue el tercero más visto. La pregunta obliga a imaginar el desenlace._
 
-- ⭐ **`sin-traje`** — «¿Explotarías sin traje espacial?» · *Al final verás:* cuántos segundos aguantas consciente · No explotas; en 1966 un técnico de la NASA se desmayó en unos 14 segundos dentro de una cámara de vacío y recordaba la saliva hirviendo. · 🇺🇸 EE. UU.
+- ✅ ⭐ **`sin-traje`** — «¿Explotarías sin traje espacial?» · *Al final verás:* cuántos segundos aguantas consciente · No explotas; en 1966 un técnico de la NASA se desmayó en unos 14 segundos dentro de una cámara de vacío y recordaba la saliva hirviendo. · 🇺🇸 EE. UU.
 - **`luna-desaparece`** — «¿Y si desaparece la Luna?» · *Al final verás:* qué les pasaría a tus noches · Mareas mucho menores y un eje terrestre menos estable a largo plazo. · 🌍
 - **`tierra-se-detiene`** — «¿Y si la Tierra se detiene?» · *Al final verás:* el viento a 1.670 km/h · El aire y los mares seguirían moviéndose a la velocidad del ecuador. · 🌍
-- ⭐ **`papel-42`** — «¿Doblar un papel 42 veces?» · *Al final verás:* el récord real (12 dobleces) · Su grosor llegaría más allá de la Luna; Britney Gallivan lo dobló 12 veces en 2002. · 🇺🇸 EE. UU.
+- ✅ ⭐ **`papel-42`** — «¿Doblar un papel 42 veces?» · *Al final verás:* el récord real (12 dobleces) · Su grosor llegaría más allá de la Luna; Britney Gallivan lo dobló 12 veces en 2002. · 🇺🇸 EE. UU.
 - **`agujero-negro`** — «¿Qué pasa en un agujero negro?» · *Al final verás:* lo que ve tu amigo desde fuera · Te estira como un espagueti; desde fuera parece que te congelas y enrojeces. · 🌍
 - **`cucharada-estrella`** — «¿Cuánto pesa esta cucharada?» · *Al final verás:* con qué la podrías comparar · Una cucharadita de estrella de neutrones pesaría miles de millones de toneladas. · 🌍
 - **`sol-apaga`** — «¿Y si el Sol se apaga?» · *Al final verás:* cuánto tardarías en enterarte · 8 minutos y 20 segundos sin notar nada. · 🌍
@@ -138,7 +138,7 @@ _El único experimento mental publicado (el agujero que atraviesa la Tierra) ret
 _Los fenómenos que el espectador puede comprobar en su cocina retuvieron bien: buñuelos 46 %, Peta Zetas 43 %, rayas de la pasta de dientes 42 %._
 
 - ⭐ **`huevo-gira`** — «¿Crudo o cocido sin romperlo?» · *Al final verás:* el truco del dedo · El cocido gira firme; el crudo se tambalea y, si lo frenas un instante, vuelve a girar solo. · 🌍
-- ⭐ **`ketchup-sale`** — «¿Por qué el ketchup no sale?» · *Al final verás:* dónde golpear la botella (el «57») · Se vuelve más líquido cuando lo sacudes: es un fluido no newtoniano. · 🇺🇸 EE. UU.
+- ✅ ⭐ **`ketchup-sale`** — «¿Por qué el ketchup no sale?» · *Al final verás:* dónde golpear la botella (el «57») · Se vuelve más líquido cuando lo sacudes: es un fluido no newtoniano. · 🇺🇸 EE. UU.
 - **`maicena-solida`** — «¿Líquido o sólido?» · *Al final verás:* gente corriendo sobre una piscina de maicena · Se endurece al golpearla y se derrite si la tocas despacio. · 🌍
 - **`coca-light-flota`** — «¿Por qué esta lata flota?» · *Al final verás:* cuánta azúcar tiene la normal · La normal lleva casi 40 gramos de azúcar y se hunde; la light flota. · 🌍
 - **`mancha-cafe`** — «¿Por qué el café deja anillo?» · *Al final verás:* cómo evitarlo · El borde se evapora antes y arrastra las partículas hacia allí. · 🌍
@@ -178,7 +178,7 @@ _Experiencias que todos han vivido: tu voz en los audios 41 %, ganas de orinar a
 - **`bostezo-contagio`** — «¿Por qué te contagian el bostezo?» · *Al final verás:* los perros también · Se relaciona con la empatía: los perros bostezan al ver bostezar a sus dueños. · 🇯🇵 tema clásico del «zatsugaku» japonés
 - **`deja-vu`** — «¿Ya viviste este momento?» · *Al final verás:* cómo lo provocan en laboratorio · La memoria «reconoce» algo sin saber de dónde. · 🇬🇧 Reino Unido
 - **`olor-casa`** — «¿Por qué no hueles tu casa?» · *Al final verás:* cómo «resetear» la nariz · El olfato deja de avisar de lo que no cambia. · 🌍
-- ⭐ **`punto-ciego`** — «¿Tienes un agujero en la vista?» · *Al final verás:* la prueba en pantalla · Donde sale el nervio óptico no hay sensores de luz; el cerebro rellena el hueco. · 🌍
+- ✅ ⭐ **`punto-ciego`** — «¿Tienes un agujero en la vista?» · *Al final verás:* la prueba en pantalla · Donde sale el nervio óptico no hay sensores de luz; el cerebro rellena el hueco. · 🌍
 - **`cancion-pegada`** — «¿Por qué no sale esta canción?» · *Al final verás:* el truco del chicle · Masticar chicle reduce las canciones pegadas (Universidad de Reading, 2015). · 🇬🇧 Reino Unido
 - **`tiempo-vuela`** — «¿Por qué el tiempo vuela?» · *Al final verás:* cómo hacer que dure más · Con la edad hay menos novedades que recordar. · 🌍
 - ⭐ **`pasta-jugo`** — «¿Por qué el jugo sabe horrible?» · *Al final verás:* la pasta de dientes que no lo hace · El laurilsulfato de la pasta apaga el sabor dulce y realza el amargo. · 🌍
@@ -229,7 +229,7 @@ _«¿Cómo sabe X…?» funciona cuando el objeto es cotidiano y la respuesta so
 - **`tinta-electronica`** — «¿Por qué esta pantalla no cansa?» · *Al final verás:* por qué no tiene luz propia · Microcápsulas con partículas blancas y negras. · 🇺🇸 EE. UU.
 - **`reloj-arena`** — «¿Por qué la arena no acelera?» · *Al final verás:* los silos que explotan · La arena cae igual sin importar cuánta haya encima. · 🌍
 - **`dron-gira`** — «¿Cómo gira un dron sin timón?» · *Al final verás:* las hélices que giran al revés · Dos hélices giran en un sentido y dos en el otro. · 🌍
-- ⭐ **`arrocera`** — «¿Cómo sabe la arrocera cuándo parar?» · *Al final verás:* el imán que se apaga a 103 °C · Cuando se acaba el agua la olla pasa de 100 °C y un imán pierde su fuerza; Toshiba, 1955. Mismo tipo que la plancha (42 %). · 🇯🇵 Japón
+- ✅ ⭐ **`arrocera`** — «¿Cómo sabe la arrocera cuándo parar?» · *Al final verás:* el imán que se apaga a 103 °C · Cuando se acaba el agua la olla pasa de 100 °C y un imán pierde su fuerza; Toshiba, 1955. Mismo tipo que la plancha (42 %). · 🇯🇵 Japón
 - **`caja-negra`** — «¿La caja negra es naranja?» · *Al final verás:* lo que aguanta · Resiste 3.400 G y 1.100 °C. · ✈️ aviación
 - **`ventanas-avion`** — «¿Por qué no hay ventanas cuadradas?» · *Al final verás:* el agujerito de la ventana · El avión británico Comet (1954) se rompía por las esquinas. · 🇬🇧 Reino Unido
 - **`estela-avion`** — «¿Qué son estas rayas blancas?» · *Al final verás:* por qué unas duran horas · Vapor del motor que se congela; duran si el aire está húmedo. · ✈️ aviación
@@ -361,7 +361,7 @@ _Preguntas que todo el mundo se hizo de niño, con un dato final que da la vuelt
 
 _Ingeniería con historia y país: cada idea tiene un escenario concreto que se puede dibujar._
 
-- ⭐ **`alerta-sismica`** — «¿Cómo suena antes del sismo?» · *Al final verás:* cuántos segundos te da · La señal de radio viaja más rápido que las ondas sísmicas; México la usa desde 1991. · 🇲🇽 México · 🇯🇵 Japón
+- ✅ ⭐ **`alerta-sismica`** — «¿Cómo suena antes del sismo?» · *Al final verás:* cuántos segundos te da · La señal de radio viaja más rápido que las ondas sísmicas; México la usa desde 1991. · 🇲🇽 México · 🇯🇵 Japón
 - **`cdmx-hunde`** — «¿Por qué se hunde esta ciudad?» · *Al final verás:* los escalones del Ángel · Hasta unos 50 cm al año en algunas zonas, por sacar agua del subsuelo. · 🇲🇽 México
 - **`venecia-pilotes`** — «¿Por qué Venecia no se pudre?» · *Al final verás:* la madera de 1.000 años · Los troncos bajo el barro no tienen oxígeno. · 🇮🇹 Italia
 - **`holanda-mar`** — «¿Por qué Holanda no se inunda?» · *Al final verás:* la compuerta más grande del mundo · Un cuarto del país está bajo el nivel del mar. · 🇳🇱 Países Bajos
