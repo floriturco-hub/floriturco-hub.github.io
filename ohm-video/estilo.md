@@ -117,3 +117,18 @@ El usuario pidió subir la retención: la gente no ve los videos completos. Regl
 - **Subtítulos palabra a palabra** (se deja atrás la regla de §9 «sin subtítulos»): `palabras={palabrasDe(narracion)}` en `<Short>`, con `import narracion from "../../guion/<tema>/narracion.json"`. Van en la franja superior (y 230-330): las escenas nuevas no ponen nada en esa franja.
 - **Sin logo (corrección del usuario, 2026-11-12):** el video termina al acabar la narración y empalma con el inicio. Usa `cola={SIN_LOGO}` y `duracionShort(T.fin, SIN_LOGO)`: no hay logo ni voz «Frecuencia Cero», la primera escena entra sin fundido, la última sale sin fundido y la música va a volumen constante. Diseña la última escena para que se parezca a la primera (bucle visual) y que la última frase empalme con la primera. Aparece además la barra de progreso amarilla arriba. (`COLA_CORTA` queda solo para `luminol-sangre`.)
 - Los videos ya hechos no se re-renderizan.
+
+## 11. Calidad alta (desde el 2026-11-30, para todos los videos nuevos)
+
+El usuario pidió videos más bonitos y detallados, con más efectos, sin gastar más créditos (los efectos son código: no tocan ElevenLabs). Primer video: `auroras-mexico` (`src/aurora/`).
+- **En la composición:** `<Short calidad="alta" …>`. Pone fondo con nebulosas que derivan y estrellas en 3 capas con destellos, polvo de luz en primer plano, viñeta, grano de película y desenfoque de movimiento en las transiciones (`src/components/Efectos.tsx`). Sin `calidad` todo queda como antes.
+- **En las escenas** (`import { … } from "../components/Efectos"`):
+  - Fuentes de luz (sol, láser, pantalla, chispa) con `filter="url(#brillo)"` o `url(#brillo-fuerte)`; halos y nubes con `url(#neblina)`.
+  - Explosiones e impactos: `Particulas` + `Onda` + `Destello` + `sacudida()` en el `Lienzo` (`dx`/`dy`) + `Flash` del color del momento.
+  - Objetos luminosos grandes con `Rayos` girando detrás.
+  - Esferas y volúmenes con degradado radial (luz arriba a la izquierda), atmósfera o borde con brillo, y textura animada (granulado, nubes, continentes).
+  - Flujos (corriente, partículas, viento) como muchas partículas con estela, no como una sola flecha.
+  - Lo que se repite en bucle hace un número entero de ciclos por video para que empalme.
+- Sigue vigente todo lo demás (paleta, etiquetas, subtítulos en y 230-330, etiquetas en y 1560 y nada debajo de y 1510 mientras se ven, gancho, bucle).
+- Render: ~3-4 veces más lento que un Short normal (filtros de desenfoque). La hoja de contacto en baja resolución (`--scale=0.25`) sigue sirviendo para revisar.
+

@@ -1,6 +1,6 @@
 # Banco de ideas vol. 7 — Frecuencia Cero
 
-Generado el 30 de noviembre de 2026. **280 ideas nuevas**, ninguna hecha todavía en el repo ni en Drive. Las 30 marcadas con ⭐ son las primeras que haría. ✅ = ya hecho (10 el 30 de noviembre de 2026).
+Generado el 30 de noviembre de 2026. **280 ideas nuevas**, ninguna hecha todavía en el repo ni en Drive. Las 30 marcadas con ⭐ son las primeras que haría. ✅ = ya hecho (11 al 30 de noviembre de 2026; `auroras-mexico` es el primero con calidad alta).
 
 ## 1. Qué dicen tus datos (YouTube Studio, 1–29 de noviembre)
 
@@ -350,7 +350,7 @@ _Preguntas que todo el mundo se hizo de niño, con un dato final que da la vuelt
 - **`cohete-ecuador`** — «¿Por qué despegan cerca del ecuador?» · *Al final verás:* el puerto espacial europeo en Sudamérica · Ahí la Tierra gira a 1.670 km/h y da impulso gratis; Kurú, Guayana Francesa. · 🇬🇫 Guayana Francesa
 - **`basura-espacial`** — «¿Cuánta basura hay arriba?» · *Al final verás:* el síndrome de Kessler · Decenas de miles de objetos rastreados. · 🌍
 - **`meteorito-frio`** — «¿Los meteoritos llegan ardiendo?» · *Al final verás:* el que apareció con escarcha · El interior sigue helado; solo la capa de fuera se funde unos segundos. · 🌍
-- **`auroras-mexico`** — «¿Auroras en México?» · *Al final verás:* por qué unas son rojas · En mayo de 2024 una tormenta solar las hizo visibles en México; el verde es oxígeno. · 🇲🇽 México
+- ✅ **`auroras-mexico`** — «¿Auroras en México?» · *Al final verás:* por qué unas son rojas · En mayo de 2024 una tormenta solar las hizo visibles en México; el verde es oxígeno. · 🇲🇽 México
 - **`luna-sangre`** — «¿Por qué la Luna enrojece?» · *Al final verás:* todos los atardeceres de la Tierra · La atmósfera dobla luz roja hacia la Luna. · 🌍
 - **`granizo-gigante`** — «¿Cómo crece un granizo gigante?» · *Al final verás:* el récord de 20 cm · Sube y baja dentro de la tormenta, sumando capas. · 🇺🇸 EE. UU.
 - **`arcoiris-circulo`** — «¿El arcoíris es un círculo?» · *Al final verás:* desde dónde se ve entero · Siempre se forma a 42°; desde un avión se ve completo. · 🌍

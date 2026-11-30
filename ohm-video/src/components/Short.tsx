@@ -11,6 +11,7 @@ import {
 } from "remotion";
 import { Logo } from "../scenes/Logo";
 import { C, clamp, H, mono, W } from "../theme";
+import { Acabado, DefsEfectos, FondoPro, Polvo } from "./Efectos";
 import { Escena } from "./Escena";
 import { Etiqueta } from "./Etiqueta";
 import { Fondo, FONDOS } from "./Fondo";
@@ -27,10 +28,12 @@ export const Lienzo: React.FC<{
   readonly children: React.ReactNode;
   readonly zoom?: number;
   readonly cy?: number;
-}> = ({ children, zoom = 1, cy = 960 }) => (
+  readonly dx?: number; // desplazamiento extra (p. ej. sacudida() de Efectos)
+  readonly dy?: number;
+}> = ({ children, zoom = 1, cy = 960, dx = 0, dy = 0 }) => (
   <svg width={W} height={H} style={{ position: "absolute" }}>
     <g
-      transform={`translate(${540 - 540 * zoom} ${cy - cy * zoom}) scale(${zoom})`}
+      transform={`translate(${540 - 540 * zoom + dx} ${cy - cy * zoom + dy}) scale(${zoom})`}
     >
       {children}
     </g>
@@ -221,6 +224,7 @@ export const Short: React.FC<{
   readonly cola?: number;
   readonly palabras?: readonly Palabra[];
   readonly fondo?: keyof typeof FONDOS;
+  readonly calidad?: "normal" | "alta"; // alta: Efectos.tsx (nebulosas, polvo, viñeta, grano, desenfoque)
 }> = ({
   carpeta,
   fin,
@@ -231,15 +235,18 @@ export const Short: React.FC<{
   cola = 6.5,
   palabras,
   fondo = "noche",
+  calidad = "normal",
 }) => {
   const { fps } = useVideoConfig();
+  const alta = calidad === "alta";
   const inicio = fin + 0.5;
   const dur = duracionShort(fin, cola);
   const bucle = cola === SIN_LOGO;
   const D = inicio - 61.5;
   return (
     <AbsoluteFill style={{ backgroundColor: FONDOS[fondo][1] }}>
-      <Fondo tono={fondo} />
+      {alta ? <DefsEfectos /> : null}
+      {alta ? <FondoPro colores={FONDOS[fondo]} /> : <Fondo tono={fondo} />}
       {escenas.map((e, k) => (
         <Escena
           key={e.nombre}
@@ -248,6 +255,7 @@ export const Short: React.FC<{
           hasta={k === escenas.length - 1 ? inicio : e.hasta}
           entrada={!(bucle && k === 0)}
           salida={!(bucle && k === escenas.length - 1)}
+          desenfoque={alta}
         >
           {e.render}
         </Escena>
@@ -258,6 +266,8 @@ export const Short: React.FC<{
         </Escena>
       )}
 
+      {alta ? <Polvo /> : null}
+      {alta ? <Acabado /> : null}
       {palabras ? <Subtitulos palabras={palabras} fin={fin} /> : null}
       {cola < 6.5 ? <Progreso fin={fin} /> : null}
       {etiquetas.map(([texto, desde, hasta, color, tamano]) => (

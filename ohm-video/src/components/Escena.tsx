@@ -15,7 +15,8 @@ const Paso: React.FC<{
   readonly children: React.ReactNode;
   readonly entrada: boolean;
   readonly salida: boolean;
-}> = ({ children, entrada, salida }) => {
+  readonly desenfoque: boolean;
+}> = ({ children, entrada, salida, desenfoque }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const a = entrada ? 0 : 1; // opacidad/escala inicial (1 = sin transición de entrada)
@@ -36,6 +37,15 @@ const Paso: React.FC<{
           [entrada ? 0.85 : 1, 1, 1, salida ? 1.35 : 1],
           { ...clamp, easing: Easing.inOut(Easing.cubic) },
         ),
+        // Calidad alta: desenfoque de movimiento en las transiciones
+        filter: desenfoque
+          ? `blur(${interpolate(
+              frame,
+              [0, T_TRANS, durationInFrames - T_TRANS, durationInFrames],
+              [entrada ? 14 : 0, 0, 0, salida ? 18 : 0],
+              clamp,
+            )}px)`
+          : undefined,
       }}
     >
       {children}
@@ -50,6 +60,7 @@ type Props = {
   readonly children: (t0: number) => React.ReactNode;
   readonly entrada?: boolean; // false: sin fundido de entrada (primera escena de un bucle)
   readonly salida?: boolean; // false: sin fundido de salida (última escena de un bucle)
+  readonly desenfoque?: boolean; // calidad alta: desenfoque en las transiciones
 };
 
 // Una escena ocupa un tramo de la narración (en segundos absolutos).
@@ -61,6 +72,7 @@ export const Escena: React.FC<Props> = ({
   children,
   entrada = true,
   salida = true,
+  desenfoque = false,
 }) => {
   const { fps } = useVideoConfig();
   const t0 = Math.max(0, desde - SOLAPE);
@@ -70,7 +82,7 @@ export const Escena: React.FC<Props> = ({
       from={Math.round(t0 * fps)}
       durationInFrames={Math.round((hasta + SOLAPE - t0) * fps)}
     >
-      <Paso entrada={entrada} salida={salida}>
+      <Paso entrada={entrada} salida={salida} desenfoque={desenfoque}>
         {children(t0)}
       </Paso>
     </Sequence>

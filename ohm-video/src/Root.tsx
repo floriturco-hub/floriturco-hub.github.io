@@ -266,6 +266,7 @@ import {
 import { DURACION_RADIOLOFI_S, RadioLofi } from "./radiolofi/RadioLofi";
 import { ComposicionesLoFi } from "./lofi/LoFi";
 import { ComposicionesRec } from "./recopilacion/Recopilacion";
+import { AuroraMexico, DURACION_AURORA_S } from "./aurora/AuroraMexico";
 import { LluviaLoFi, LOOP_FRAMES } from "./lluvia/LluviaLoFi";
 import { DURACION_JETFLORIDA_S, JetFlorida } from "./jetflorida/JetFlorida";
 import {
@@ -2516,6 +2517,14 @@ export const RemotionRoot: React.FC = () => {
         id="CabezaPerfil"
         component={CabezaPerfilPreview}
         durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AuroraMexico"
+        component={AuroraMexico}
+        durationInFrames={Math.round(DURACION_AURORA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
