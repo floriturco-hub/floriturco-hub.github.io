@@ -113,7 +113,7 @@ export const Encuesta: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <Texto x={540} y={620} size={44} color={C.white} op={aparece(t, T.encuesta)}>
           encuesta de 2003
         </Texto>
-        <g opacity={aparece(t, T.tecnicos - 0.3)}>
+        <g opacity={aparece(t, T.encuesta + 0.3)}>
           <circle cx={540} cy={980} r={250} fill="#3A3458" />
           <path d={`M 540 980 L 540 730 A 250 250 0 ${a > Math.PI ? 1 : 0} 1 ${540 + 250 * Math.sin(a)} ${980 - 250 * Math.cos(a)} Z`} fill={C.yellow} />
           <Texto x={540} y={1010} size={96} color="#2A2010">

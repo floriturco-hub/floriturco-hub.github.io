@@ -66,51 +66,51 @@ Formato: **`nombre-del-mp4`** — gancho · *Al final verás:* … · dato clave
 _Tu mejor formato: los mitos sobre objetos y productos cotidianos tuvieron 47 % de retención media (gasolina premium 55 %, piña 53 %, botón del semáforo 47 %, vino caro 42 % y el video más visto del mes). El espectador quiere saber si lo están engañando a él._
 
 - ✅ ⭐ **`boton-ascensor`** — «¿Este botón del ascensor funciona?» · *Al final verás:* en qué países sí cierra la puerta · En EE. UU., desde la ley de accesibilidad de 1990, muchos botones de «cerrar puerta» solo funcionan con la llave de los bomberos. Primo del botón del semáforo (47 %). · 🇺🇸 EE. UU.
-- **`termostato-falso`** — «¿Este termostato es de adorno?» · *Al final verás:* por qué la gente deja de quejarse igual (placebo) · Algunos técnicos de climatización en EE. UU. instalan termostatos falsos en oficinas para reducir quejas. · 🇺🇸 EE. UU.
+- ✅ **`termostato-falso`** — «¿Este termostato es de adorno?» · *Al final verás:* por qué la gente deja de quejarse igual (placebo) · Algunos técnicos de climatización en EE. UU. instalan termostatos falsos en oficinas para reducir quejas. · 🇺🇸 EE. UU.
 - ✅ ⭐ **`huevos-nevera`** — «¿Por qué Europa no refrigera huevos?» · *Al final verás:* qué le pasa a un huevo cuando lo lavas · EE. UU. lava los huevos y les quita la cutícula protectora, así que obliga a refrigerarlos; en la Unión Europea lavarlos está prohibido. · 🇺🇸🇪🇺 EE. UU. vs. Europa
 - **`huevos-marrones`** — «¿Los huevos marrones son mejores?» · *Al final verás:* la pista que da la oreja de la gallina · El color de la cáscara depende de la raza de la gallina; por dentro son iguales. · 🌍
-- **`sal-rosa`** — «¿La sal rosa es más sana?» · *Al final verás:* de dónde sale de verdad (no del Himalaya) · El rosa es óxido de hierro; se extrae en la mina de Khewra, en Pakistán, y sus minerales están en cantidades mínimas. · 🇵🇰 Pakistán
-- **`platano-dulces`** — «¿Por qué no sabe a plátano?» · *Al final verás:* el plátano desaparecido que sí sabía así · El sabor artificial se parece más al Gros Michel, la variedad que dominaba hasta que un hongo la arrasó en los años 50; hoy comemos Cavendish. · 🇭🇳🇨🇷 Centroamérica
+- ✅ **`sal-rosa`** — «¿La sal rosa es más sana?» · *Al final verás:* de dónde sale de verdad (no del Himalaya) · El rosa es óxido de hierro; se extrae en la mina de Khewra, en Pakistán, y sus minerales están en cantidades mínimas. · 🇵🇰 Pakistán
+- ✅ **`platano-dulces`** — «¿Por qué no sabe a plátano?» · *Al final verás:* el plátano desaparecido que sí sabía así · El sabor artificial se parece más al Gros Michel, la variedad que dominaba hasta que un hongo la arrasó en los años 50; hoy comemos Cavendish. · 🇭🇳🇨🇷 Centroamérica
 - **`tomate-sin-sabor`** — «¿Por qué este tomate no sabe?» · *Al final verás:* el gen que lo volvió bonito y soso · Una mutación elegida para que madure parejo le quita azúcar (estudio en Science, 2012). · 🇺🇸 EE. UU.
 - **`coca-vidrio`** — «¿La Coca de vidrio sabe mejor?» · *Al final verás:* qué tiene de especial la de México · El vidrio no deja escapar el gas ni tiene el recubrimiento plástico de la lata; en México se endulza con azúcar de caña. · 🇲🇽 México
 - ✅ ⭐ **`coca-mcdonalds`** — «¿Por qué esta Coca sabe distinto?» · *Al final verás:* el popote más ancho · McDonald's recibe el jarabe en tanques de acero, enfría jarabe y agua antes de mezclar y usa un popote más ancho. · 🇺🇸 EE. UU.
 - ✅ ⭐ **`wasabi-falso`** — «¿Has comido wasabi de verdad?» · *Al final verás:* por qué pica en la nariz y el chile no · Casi todo el «wasabi» es rábano picante con mostaza y colorante; el real pierde el picor unos 15 minutos después de rallarlo. · 🇯🇵 Japón
-- **`surimi-cangrejo`** — «¿Este cangrejo es de verdad?» · *Al final verás:* el país que lo inventó en 1974 · Es pasta de pescado blanco moldeada y pintada: el kanikama japonés. · 🇯🇵 Japón
-- **`vainilla-cara`** — «¿Por qué la vainilla cuesta tanto?» · *Al final verás:* el niño de 12 años que cambió su historia · Es una orquídea de México; fuera de allí no tenía quién la polinizara hasta que Edmond Albius inventó la polinización a mano (isla Reunión, 1841). · 🇲🇽 México · 🇷🇪 Reunión
+- ✅ **`surimi-cangrejo`** — «¿Este cangrejo es de verdad?» · *Al final verás:* el país que lo inventó en 1974 · Es pasta de pescado blanco moldeada y pintada: el kanikama japonés. · 🇯🇵 Japón
+- ✅ **`vainilla-cara`** — «¿Por qué la vainilla cuesta tanto?» · *Al final verás:* el niño de 12 años que cambió su historia · Es una orquídea de México; fuera de allí no tenía quién la polinizara hasta que Edmond Albius inventó la polinización a mano (isla Reunión, 1841). · 🇲🇽 México · 🇷🇪 Reunión
 - **`castor-fresa`** — «¿Tu helado viene de un castor?» · *Al final verás:* si es verdad o mito (casi nunca) · El castóreo existe como saborizante, pero es carísimo y su uso es mínimo. Mito viral en inglés. · 🇺🇸 viral en EE. UU.
-- **`queso-celulosa`** — «¿Tu queso rallado lleva madera?» · *Al final verás:* si es peligroso · Lleva celulosa como antiaglomerante, segura: evita que se apelmace. · 🇺🇸 EE. UU.
-- **`descafeinado`** — «¿El descafeinado no tiene cafeína?» · *Al final verás:* cómo se la quitan hoy (con CO₂) · Le quitan alrededor del 97 %; el primer método, en Alemania en 1906, usaba benceno. · 🇩🇪 Alemania
-- **`cerrar-apps`** — «¿Cerrar apps ahorra batería?» · *Al final verás:* lo que respondió Apple · Apple y Google dicen que no: reabrirlas desde cero gasta más. · 🇺🇸 EE. UU.
+- ✅ **`queso-celulosa`** — «¿Tu queso rallado lleva madera?» · *Al final verás:* si es peligroso · Lleva celulosa como antiaglomerante, segura: evita que se apelmace. · 🇺🇸 EE. UU.
+- ✅ **`descafeinado`** — «¿El descafeinado no tiene cafeína?» · *Al final verás:* cómo se la quitan hoy (con CO₂) · Le quitan alrededor del 97 %; el primer método, en Alemania en 1906, usaba benceno. · 🇩🇪 Alemania
+- ✅ **`cerrar-apps`** — «¿Cerrar apps ahorra batería?» · *Al final verás:* lo que respondió Apple · Apple y Google dicen que no: reabrirlas desde cero gasta más. · 🇺🇸 EE. UU.
 - ✅ ⭐ **`modo-avion`** — «¿Por qué te piden modo avión?» · *Al final verás:* el zumbido que oyen los pilotos · No derriba aviones: puede meter interferencia en los auriculares de cabina. · ✈️ aviación
-- **`glutamato`** — «¿El glutamato te hace daño?» · *Al final verás:* la carta de 1968 que creó el mito · Los estudios a ciegas no lo confirman; lo descubrió un químico japonés en 1908, junto con el sabor umami. · 🇯🇵 Japón · 🇺🇸 EE. UU.
-- **`salmon-tenido`** — «¿El salmón de granja es gris?» · *Al final verás:* el catálogo de colores que eligen los productores · Sin astaxantina en el pienso su carne sería grisácea. Chile es el segundo productor del mundo. · 🇨🇱 Chile · 🇳🇴 Noruega
-- **`precio-999`** — «¿Por qué todo cuesta 9,99?» · *Al final verás:* el experimento que lo demuestra · El cerebro lee primero el dígito de la izquierda: 9,99 «parece» 9. · 🌍
-- **`casino-reloj`** — «¿Dónde están los relojes del casino?» · *Al final verás:* el truco de la alfombra · Sin relojes ni ventanas se pierde la noción del tiempo. · 🇺🇸 Las Vegas
+- ✅ **`glutamato`** — «¿El glutamato te hace daño?» · *Al final verás:* la carta de 1968 que creó el mito · Los estudios a ciegas no lo confirman; lo descubrió un químico japonés en 1908, junto con el sabor umami. · 🇯🇵 Japón · 🇺🇸 EE. UU.
+- ✅ **`salmon-tenido`** — «¿El salmón de granja es gris?» · *Al final verás:* el catálogo de colores que eligen los productores · Sin astaxantina en el pienso su carne sería grisácea. Chile es el segundo productor del mundo. · 🇨🇱 Chile · 🇳🇴 Noruega
+- ✅ **`precio-999`** — «¿Por qué todo cuesta 9,99?» · *Al final verás:* el experimento que lo demuestra · El cerebro lee primero el dígito de la izquierda: 9,99 «parece» 9. · 🌍
+- ✅ **`casino-reloj`** — «¿Dónde están los relojes del casino?» · *Al final verás:* el truco de la alfombra · Sin relojes ni ventanas se pierde la noción del tiempo. · 🇺🇸 Las Vegas
 - **`carne-roja`** — «¿Por qué esta carne es roja?» · *Al final verás:* por qué por dentro está morada · La mioglobina se pone roja con el oxígeno; algunos empaques usan atmósfera modificada. · 🌍
 - **`apio-calorias`** — «¿El apio tiene calorías negativas?» · *Al final verás:* cuánto gastas al masticarlo · No: digerirlo gasta menos energía de la que aporta. · 🌍
-- **`espinaca-hierro`** — «¿La espinaca te da fuerza?» · *Al final verás:* el mito del mito (la coma decimal) · Tiene hierro, pero se absorbe poco; la famosa historia de la coma mal puesta también es falsa. · 🇩🇪 Alemania · 🇺🇸 EE. UU.
+- ✅ **`espinaca-hierro`** — «¿La espinaca te da fuerza?» · *Al final verás:* el mito del mito (la coma decimal) · Tiene hierro, pero se absorbe poco; la famosa historia de la coma mal puesta también es falsa. · 🇩🇪 Alemania · 🇺🇸 EE. UU.
 - ✅ ⭐ **`zanahoria-vista`** — «¿La zanahoria mejora la vista?» · *Al final verás:* el arma secreta que escondía el mito · Reino Unido difundió el mito en la Segunda Guerra Mundial para ocultar que sus pilotos usaban radar. · 🇬🇧 Reino Unido
-- **`chicle-tragado`** — «¿Tragar chicle dura siete años?» · *Al final verás:* cuánto tarda de verdad · La goma no se digiere, pero sale en pocos días. · 🌍
+- ✅ **`chicle-tragado`** — «¿Tragar chicle dura siete años?» · *Al final verás:* cuánto tarda de verdad · La goma no se digiere, pero sale en pocos días. · 🌍
 - **`aranas-dormir`** — «¿Te tragas arañas dormido?» · *Al final verás:* de dónde salió el dato falso · Tu respiración y tus vibraciones las alejan. · 🌍
 - **`cerebro-diez`** — «¿Solo usas el 10 %?» · *Al final verás:* qué parte trabaja mientras duermes · Los escáneres muestran actividad en todo el cerebro. · 🌍
 - **`afeitar-pelo`** — «¿Afeitarte hace crecer más pelo?» · *Al final verás:* por qué se siente más grueso · La punta cortada queda roma, no más gruesa. · 🌍
 - **`leer-oscuras`** — «¿Leer a oscuras daña tus ojos?» · *Al final verás:* qué pasa de verdad · Cansa la vista, pero no la daña. · 🌍
 - **`pez-memoria`** — «¿Un pez olvida en 3 segundos?» · *Al final verás:* el pez que aprendió un truco · Los peces dorados recuerdan durante meses. · 🌍
-- **`toro-rojo`** — «¿Al toro le enfurece el rojo?» · *Al final verás:* qué ve el toro de verdad · Casi no distingue el rojo: ataca el movimiento de la muleta. · 🇪🇸 España · 🇲🇽 México
-- **`rayo-dos-veces`** — «¿Un rayo nunca cae dos veces?» · *Al final verás:* el hombre al que le cayeron siete · El Empire State recibe unos 20 rayos al año; Roy Sullivan sobrevivió a siete. · 🇺🇸 EE. UU.
+- ✅ **`toro-rojo`** — «¿Al toro le enfurece el rojo?» · *Al final verás:* qué ve el toro de verdad · Casi no distingue el rojo: ataca el movimiento de la muleta. · 🇪🇸 España · 🇲🇽 México
+- ✅ **`rayo-dos-veces`** — «¿Un rayo nunca cae dos veces?» · *Al final verás:* el hombre al que le cayeron siete · El Empire State recibe unos 20 rayos al año; Roy Sullivan sobrevivió a siete. · 🇺🇸 EE. UU.
 - **`unas-muerto`** — «¿Las uñas crecen tras morir?» · *Al final verás:* qué pasa realmente · La piel se seca y se retrae, y las uñas parecen más largas. · 🌍
-- **`moneda-rascacielos`** — «¿Una moneda desde lo alto mata?» · *Al final verás:* a qué velocidad llega al suelo · El aire la frena: llega a unas decenas de km/h. · 🇺🇸 EE. UU.
+- ✅ **`moneda-rascacielos`** — «¿Una moneda desde lo alto mata?» · *Al final verás:* a qué velocidad llega al suelo · El aire la frena: llega a unas decenas de km/h. · 🇺🇸 EE. UU.
 - **`sonambulo`** — «¿Despertar a un sonámbulo es peligroso?» · *Al final verás:* qué hacer si te encuentras uno · El mito no es cierto, pero se desorienta: mejor guiarlo a la cama. · 🌍
 - ✅ ⭐ **`inodoro-aerosol`** — «¿Bajar la tapa importa?» · *Al final verás:* el video con láser verde · Al jalar la cadena sube una nube de gotitas hasta 1,5 m en 8 segundos (Universidad de Colorado, 2022). · 🇺🇸 EE. UU.
 - **`perros-color`** — «¿Tu perro ve en gris?» · *Al final verás:* el color que confunden con el pasto · Ven azules y amarillos. · 🌍
 - **`murcielagos-ciegos`** — «¿Los murciélagos son ciegos?» · *Al final verás:* el murciélago que ve mejor que tú de noche · Todos ven; muchos además usan el eco. · 🌍
-- **`camello-joroba`** — «¿La joroba guarda agua?» · *Al final verás:* cuánta agua bebe de un trago · La joroba es grasa. · 🌍
+- ✅ **`camello-joroba`** — «¿La joroba guarda agua?» · *Al final verás:* cuánta agua bebe de un trago · La joroba es grasa. · 🌍
 - **`avestruz-cabeza`** — «¿El avestruz esconde la cabeza?» · *Al final verás:* qué hace en realidad · Baja la cabeza para voltear sus huevos en el nido. · 🌍
 - **`cucaracha-bomba`** — «¿Sobrevive a una bomba nuclear?» · *Al final verás:* el insecto que resiste más que la cucaracha · Resiste más radiación que tú, pero no tanta como dice el mito. · 🇺🇸 EE. UU.
-- **`muralla-espacio`** — «¿La Muralla se ve desde órbita?» · *Al final verás:* lo que dijo el primer astronauta chino · Es muy larga pero estrecha; Yang Liwei (2003) dijo que no la vio. · 🇨🇳 China
+- ✅ **`muralla-espacio`** — «¿La Muralla se ve desde órbita?» · *Al final verás:* lo que dijo el primer astronauta chino · Es muy larga pero estrecha; Yang Liwei (2003) dijo que no la vio. · 🇨🇳 China
 - ✅ ⭐ **`coriolis-ecuador`** — «¿Gira al revés en el sur?» · *Al final verás:* el truco de la «Mitad del Mundo» en Ecuador · El efecto Coriolis es demasiado débil para un lavamanos: manda la forma del recipiente. · 🇪🇨 Ecuador
 - **`huevo-equinoccio`** — «¿Este huevo se para solo?» · *Al final verás:* la tradición china detrás · Con paciencia se para cualquier día del año. · 🇨🇳 China
-- **`girasol-sol`** — «¿El girasol sigue al Sol?» · *Al final verás:* por qué los adultos miran al este · Solo los jóvenes; los adultos se quedan mirando al amanecer para atraer más abejas. · 🌍
+- ✅ **`girasol-sol`** — «¿El girasol sigue al Sol?» · *Al final verás:* por qué los adultos miran al este · Solo los jóvenes; los adultos se quedan mirando al amanecer para atraer más abejas. · 🌍
 
 ### B. ¿Qué pasaría si…? (16)
 
@@ -118,15 +118,15 @@ _El único experimento mental publicado (el agujero que atraviesa la Tierra) ret
 
 - ✅ ⭐ **`sin-traje`** — «¿Explotarías sin traje espacial?» · *Al final verás:* cuántos segundos aguantas consciente · No explotas; en 1966 un técnico de la NASA se desmayó en unos 14 segundos dentro de una cámara de vacío y recordaba la saliva hirviendo. · 🇺🇸 EE. UU.
 - **`luna-desaparece`** — «¿Y si desaparece la Luna?» · *Al final verás:* qué les pasaría a tus noches · Mareas mucho menores y un eje terrestre menos estable a largo plazo. · 🌍
-- **`tierra-se-detiene`** — «¿Y si la Tierra se detiene?» · *Al final verás:* el viento a 1.670 km/h · El aire y los mares seguirían moviéndose a la velocidad del ecuador. · 🌍
+- ✅ **`tierra-se-detiene`** — «¿Y si la Tierra se detiene?» · *Al final verás:* el viento a 1.670 km/h · El aire y los mares seguirían moviéndose a la velocidad del ecuador. · 🌍
 - ✅ ⭐ **`papel-42`** — «¿Doblar un papel 42 veces?» · *Al final verás:* el récord real (12 dobleces) · Su grosor llegaría más allá de la Luna; Britney Gallivan lo dobló 12 veces en 2002. · 🇺🇸 EE. UU.
 - **`agujero-negro`** — «¿Qué pasa en un agujero negro?» · *Al final verás:* lo que ve tu amigo desde fuera · Te estira como un espagueti; desde fuera parece que te congelas y enrojeces. · 🌍
 - **`cucharada-estrella`** — «¿Cuánto pesa esta cucharada?» · *Al final verás:* con qué la podrías comparar · Una cucharadita de estrella de neutrones pesaría miles de millones de toneladas. · 🌍
-- **`sol-apaga`** — «¿Y si el Sol se apaga?» · *Al final verás:* cuánto tardarías en enterarte · 8 minutos y 20 segundos sin notar nada. · 🌍
-- **`todos-saltan`** — «¿Y si saltamos todos juntos?» · *Al final verás:* el verdadero problema: volver a casa · La Tierra ni lo notaría. Inspirado en «What If?» de xkcd. · 🌍 xkcd (inglés)
-- **`ascensor-cae`** — «¿Saltar te salva del ascensor?» · *Al final verás:* lo que sí funcionaría · Saltar no sirve; los ascensores tienen frenos de emergencia desde 1854 (Otis). · 🇺🇸 EE. UU.
+- ✅ **`sol-apaga`** — «¿Y si el Sol se apaga?» · *Al final verás:* cuánto tardarías en enterarte · 8 minutos y 20 segundos sin notar nada. · 🌍
+- ✅ **`todos-saltan`** — «¿Y si saltamos todos juntos?» · *Al final verás:* el verdadero problema: volver a casa · La Tierra ni lo notaría. Inspirado en «What If?» de xkcd. · 🌍 xkcd (inglés)
+- ✅ **`ascensor-cae`** — «¿Saltar te salva del ascensor?» · *Al final verás:* lo que sí funcionaría · Saltar no sirve; los ascensores tienen frenos de emergencia desde 1854 (Otis). · 🇺🇸 EE. UU.
 - **`reactor-nadar`** — «¿Puedes nadar en un reactor?» · *Al final verás:* por qué brilla azul · El agua de la piscina frena la radiación; el brillo es radiación de Cherenkov. Inspirado en xkcd. · 🌍 xkcd (inglés)
-- **`mosquitos-extintos`** — «¿Y si acabamos con los mosquitos?» · *Al final verás:* lo que hicieron en Medellín · En vez de matarlos, sueltan mosquitos con la bacteria Wolbachia, que frena el dengue. · 🇨🇴 Colombia
+- ✅ **`mosquitos-extintos`** — «¿Y si acabamos con los mosquitos?» · *Al final verás:* lo que hicieron en Medellín · En vez de matarlos, sueltan mosquitos con la bacteria Wolbachia, que frena el dengue. · 🇨🇴 Colombia
 - **`sin-dormir`** — «¿Cuánto aguantas sin dormir?» · *Al final verás:* el récord de 11 días · Randy Gardner estuvo 264 horas despierto en 1964. · 🇺🇸 EE. UU.
 - ✅ ⭐ **`bala-aire`** — «¿Adónde va una bala al aire?» · *Al final verás:* por qué en Año Nuevo es peligroso · Cae a velocidades que pueden matar, sobre todo si se disparó inclinada. · 🇲🇽 México · 🇵🇷 Puerto Rico
 - **`huracan-bomba`** — «¿Por qué no bombardean un huracán?» · *Al final verás:* cuánta energía libera un huracán · Libera la energía de una gran bomba nuclear cada 20 minutos, según la NOAA. · 🇺🇸 EE. UU.
@@ -139,26 +139,26 @@ _Los fenómenos que el espectador puede comprobar en su cocina retuvieron bien: 
 
 - ✅ ⭐ **`huevo-gira`** — «¿Crudo o cocido sin romperlo?» · *Al final verás:* el truco del dedo · El cocido gira firme; el crudo se tambalea y, si lo frenas un instante, vuelve a girar solo. · 🌍
 - ✅ ⭐ **`ketchup-sale`** — «¿Por qué el ketchup no sale?» · *Al final verás:* dónde golpear la botella (el «57») · Se vuelve más líquido cuando lo sacudes: es un fluido no newtoniano. · 🇺🇸 EE. UU.
-- **`maicena-solida`** — «¿Líquido o sólido?» · *Al final verás:* gente corriendo sobre una piscina de maicena · Se endurece al golpearla y se derrite si la tocas despacio. · 🌍
-- **`coca-light-flota`** — «¿Por qué esta lata flota?» · *Al final verás:* cuánta azúcar tiene la normal · La normal lleva casi 40 gramos de azúcar y se hunde; la light flota. · 🌍
-- **`mancha-cafe`** — «¿Por qué el café deja anillo?» · *Al final verás:* cómo evitarlo · El borde se evapora antes y arrastra las partículas hacia allí. · 🌍
-- **`cereal-junta`** — «¿Por qué el cereal se junta?» · *Al final verás:* por qué se pega al borde del tazón · El «efecto Cheerios»: la tensión superficial los atrae entre sí. · 🇺🇸 EE. UU.
-- **`agua-mpemba`** — «¿El agua caliente congela antes?» · *Al final verás:* el estudiante de Tanzania que lo descubrió · Erasto Mpemba lo notó haciendo helado en 1963; aún se discute cuándo pasa. · 🇹🇿 Tanzania
+- ✅ **`maicena-solida`** — «¿Líquido o sólido?» · *Al final verás:* gente corriendo sobre una piscina de maicena · Se endurece al golpearla y se derrite si la tocas despacio. · 🌍
+- ✅ **`coca-light-flota`** — «¿Por qué esta lata flota?» · *Al final verás:* cuánta azúcar tiene la normal · La normal lleva casi 40 gramos de azúcar y se hunde; la light flota. · 🌍
+- ✅ **`mancha-cafe`** — «¿Por qué el café deja anillo?» · *Al final verás:* cómo evitarlo · El borde se evapora antes y arrastra las partículas hacia allí. · 🌍
+- ✅ **`cereal-junta`** — «¿Por qué el cereal se junta?» · *Al final verás:* por qué se pega al borde del tazón · El «efecto Cheerios»: la tensión superficial los atrae entre sí. · 🇺🇸 EE. UU.
+- ✅ **`agua-mpemba`** — «¿El agua caliente congela antes?» · *Al final verás:* el estudiante de Tanzania que lo descubrió · Erasto Mpemba lo notó haciendo helado en 1963; aún se discute cuándo pasa. · 🇹🇿 Tanzania
 - **`arroz-recalentado`** — «¿Este arroz te puede enfermar?» · *Al final verás:* la regla de la hora · Las esporas de Bacillus cereus sobreviven a la cocción: enfríalo y guárdalo pronto en la nevera. · 🌍
-- **`mayonesa-corta`** — «¿Por qué se corta la mayonesa?» · *Al final verás:* cómo salvarla · Es una emulsión: si echas el aceite muy rápido, se rompe. · 🇪🇸 España (Mahón)
+- ✅ **`mayonesa-corta`** — «¿Por qué se corta la mayonesa?» · *Al final verás:* cómo salvarla · Es una emulsión: si echas el aceite muy rápido, se rompe. · 🇪🇸 España (Mahón)
 - **`parmesano-cristales`** — «¿Qué son estos cristales del queso?» · *Al final verás:* por qué son buena señal · Tirosina, un aminoácido que cristaliza cuando el queso madura. · 🇮🇹 Italia
-- **`globo-fuego`** — «¿Por qué este globo no revienta?» · *Al final verás:* hervir agua en un vaso de papel · El agua de dentro absorbe el calor de la llama. · 🌍
+- ✅ **`globo-fuego`** — «¿Por qué este globo no revienta?» · *Al final verás:* hervir agua en un vaso de papel · El agua de dentro absorbe el calor de la llama. · 🌍
 - ✅ ⭐ **`hojas-te`** — «¿Por qué van al centro?» · *Al final verás:* lo que explicó Einstein con esto · Al remover, el roce del fondo crea una corriente hacia el centro; Einstein lo usó para explicar los meandros de los ríos (1926). · 🇩🇪 Alemania
-- **`guinness-burbujas`** — «¿Por qué estas burbujas bajan?» · *Al final verás:* la bolita escondida en la lata · Suben por el centro y bajan junto al vaso; la lata lleva un «widget» con nitrógeno. · 🇮🇪 Irlanda
+- ✅ **`guinness-burbujas`** — «¿Por qué estas burbujas bajan?» · *Al final verás:* la bolita escondida en la lata · Suben por el centro y bajan junto al vaso; la lata lleva un «widget» con nitrógeno. · 🇮🇪 Irlanda
 - **`te-cambia-color`** — «¿Por qué este té cambia?» · *Al final verás:* el ingrediente que lo vuelve rosa · La flor de guisante azul tiene antocianinas que cambian de color con el ácido. · 🇹🇭 Tailandia
-- **`tostada-cae`** — «¿Por qué cae boca abajo?» · *Al final verás:* la altura de mesa que lo cambiaría · Con mesas de 75 cm solo le da tiempo de media vuelta (premio Ig Nobel 1996). · 🇬🇧 Reino Unido
+- ✅ **`tostada-cae`** — «¿Por qué cae boca abajo?» · *Al final verás:* la altura de mesa que lo cambiaría · Con mesas de 75 cm solo le da tiempo de media vuelta (premio Ig Nobel 1996). · 🇬🇧 Reino Unido
 - **`cacio-pepe`** — «¿Por qué esta salsa se agrumó?» · *Al final verás:* la receta «científica» · El queso se apelmaza si se calienta de más; una pizca de almidón lo evita (Ig Nobel de Física 2025). · 🇮🇹 Italia
 - **`hielo-seco`** — «¿Por qué este hielo humea?» · *Al final verás:* por qué nunca se vuelve líquido · Es CO₂ sólido a −78 °C que pasa directo a gas. · 🌍
 - **`mentos-coca`** — «¿Por qué explota con Mentos?» · *Al final verás:* por qué la light funciona mejor · Su superficie llena de poros crea millones de burbujas a la vez. · 🇺🇸 EE. UU.
 - **`papa-verde`** — «¿Por qué esta papa está verde?» · *Al final verás:* cuánto hay que pelar · El verde avisa de que subió la solanina. · 🌍
 - ✅ ⭐ **`tortilla-cal`** — «¿Por qué la tortilla lleva cal?» · *Al final verás:* la enfermedad que sufrió Europa por no hacerlo · La nixtamalización libera niacina; donde se comía maíz sin cal apareció la pelagra. · 🇲🇽 México
-- **`pina-gelatina`** — «¿Por qué no cuaja con piña?» · *Al final verás:* por qué la de lata sí funciona · La bromelina rompe la gelatina; la piña de lata está cocida. · 🌍
-- **`caramelo-chispas`** — «¿Por qué este caramelo hace chispas?» · *Al final verás:* cómo verlo en casa · Triboluminiscencia: al romper cristales de azúcar sale luz. · 🇺🇸 EE. UU.
+- ✅ **`pina-gelatina`** — «¿Por qué no cuaja con piña?» · *Al final verás:* por qué la de lata sí funciona · La bromelina rompe la gelatina; la piña de lata está cocida. · 🌍
+- ✅ **`caramelo-chispas`** — «¿Por qué este caramelo hace chispas?» · *Al final verás:* cómo verlo en casa · Triboluminiscencia: al romper cristales de azúcar sale luz. · 🇺🇸 EE. UU.
 - **`aluminio-lado`** — «¿Importa el lado brillante?» · *Al final verás:* por qué tiene dos caras · Es por cómo se fabrica; casi no cambia nada. · 🌍
 - **`teflon-pegado`** — «¿Cómo se pega el teflón?» · *Al final verás:* el descubrimiento por accidente · Se raspa el metal y se ponen capas de base; se descubrió por error en 1938. · 🇺🇸 EE. UU.
 - **`sal-hervir`** — «¿La sal hace hervir antes?» · *Al final verás:* por qué burbujea al echarla · Sube el punto de ebullición, pero casi nada. · 🌍
@@ -218,27 +218,27 @@ _El espejo que invierte izquierda y derecha retuvo 41 %. Las ilusiones invitan a
 
 _«¿Cómo sabe X…?» funciona cuando el objeto es cotidiano y la respuesta sorprende: plancha vieja 42 %, planta carnívora 44 %, máquina expendedora 37 %._
 
-- **`cremallera`** — «¿Cómo cierra un cierre?» · *Al final verás:* la empresa japonesa que fabrica casi la mitad · Los dientes encajan como un rompecabezas guiados por la corredera; YKK. · 🇯🇵 Japón
+- ✅ **`cremallera`** — «¿Cómo cierra un cierre?» · *Al final verás:* la empresa japonesa que fabrica casi la mitad · Los dientes encajan como un rompecabezas guiados por la corredera; YKK. · 🇯🇵 Japón
 - **`velcro`** — «¿Cómo se pega el velcro?» · *Al final verás:* el paseo con perro que lo inspiró · Ganchos y lazos; George de Mestral copió a los cardos (Suiza, 1941). · 🇨🇭 Suiza
 - **`termo-calor`** — «¿Cómo guarda el calor un termo?» · *Al final verás:* el mismo truco que una nave espacial · Vacío y paredes de espejo; James Dewar, 1892. · 🏴 Escocia
 - **`face-id`** — «¿Cómo te reconoce a oscuras?» · *Al final verás:* los puntos que ve tu cámara · Proyecta más de 30.000 puntos infrarrojos sobre tu cara. · 🇺🇸 EE. UU.
 - **`acelerometro`** — «¿Cómo sabe tu celular cuándo giras?» · *Al final verás:* un peine microscópico · Piezas de silicio que se mueven y cambian la carga eléctrica. · 🌍
 - ✅ ⭐ **`maps-trafico`** — «¿Cómo sabe Maps que hay tráfico?» · *Al final verás:* el artista que creó un atasco con 99 celulares · Usa la velocidad de los celulares en la vía; Simon Weckert lo engañó en Berlín en 2020. · 🇩🇪 Alemania
-- **`semaforo-sensor`** — «¿Cómo sabe el semáforo que llegaste?» · *Al final verás:* por qué a veces las motos no lo activan · Una espira de cable bajo el asfalto detecta el metal del auto. · 🇺🇸 EE. UU.
+- ✅ **`semaforo-sensor`** — «¿Cómo sabe el semáforo que llegaste?» · *Al final verás:* por qué a veces las motos no lo activan · Una espira de cable bajo el asfalto detecta el metal del auto. · 🇺🇸 EE. UU.
 - **`codigo-barras`** — «¿Qué dicen estas rayas?» · *Al final verás:* el primer producto escaneado (un chicle) · Su inventor se inspiró en el código Morse dibujado en la arena; primer escaneo: Ohio, 1974. · 🇺🇸 EE. UU.
 - **`tinta-electronica`** — «¿Por qué esta pantalla no cansa?» · *Al final verás:* por qué no tiene luz propia · Microcápsulas con partículas blancas y negras. · 🇺🇸 EE. UU.
 - **`reloj-arena`** — «¿Por qué la arena no acelera?» · *Al final verás:* los silos que explotan · La arena cae igual sin importar cuánta haya encima. · 🌍
 - **`dron-gira`** — «¿Cómo gira un dron sin timón?» · *Al final verás:* las hélices que giran al revés · Dos hélices giran en un sentido y dos en el otro. · 🌍
 - ✅ ⭐ **`arrocera`** — «¿Cómo sabe la arrocera cuándo parar?» · *Al final verás:* el imán que se apaga a 103 °C · Cuando se acaba el agua la olla pasa de 100 °C y un imán pierde su fuerza; Toshiba, 1955. Mismo tipo que la plancha (42 %). · 🇯🇵 Japón
 - **`caja-negra`** — «¿La caja negra es naranja?» · *Al final verás:* lo que aguanta · Resiste 3.400 G y 1.100 °C. · ✈️ aviación
-- **`ventanas-avion`** — «¿Por qué no hay ventanas cuadradas?» · *Al final verás:* el agujerito de la ventana · El avión británico Comet (1954) se rompía por las esquinas. · 🇬🇧 Reino Unido
+- ✅ **`ventanas-avion`** — «¿Por qué no hay ventanas cuadradas?» · *Al final verás:* el agujerito de la ventana · El avión británico Comet (1954) se rompía por las esquinas. · 🇬🇧 Reino Unido
 - **`estela-avion`** — «¿Qué son estas rayas blancas?» · *Al final verás:* por qué unas duran horas · Vapor del motor que se congela; duran si el aire está húmedo. · ✈️ aviación
 - ✅ ⭐ **`tomate-avion`** — «¿El avión cambia los sabores?» · *Al final verás:* el jugo que sí mejora · El aire seco y la baja presión apagan la sal y el dulce un 30 %; el ruido realza el umami (estudio para Lufthansa). · 🇩🇪 Alemania
 - **`bulbo-barco`** — «¿Para qué es esta bola?» · *Al final verás:* cuánto combustible ahorra · Crea una ola que cancela la ola de la proa. · 🌍
 - **`balasto-vias`** — «¿Por qué las vías tienen piedras?» · *Al final verás:* las vías que no las llevan · Reparten el peso, drenan el agua y fijan las traviesas. · 🌍
 - **`globo-aerostatico`** — «¿Cómo vuela un globo sin motor?» · *Al final verás:* sus primeros pasajeros: una oveja, un pato y un gallo · Aire caliente, menos denso; para girar cambian de altura. · 🇫🇷 Francia
 - **`luces-avion`** — «¿Por qué apagan las luces?» · *Al final verás:* lo que ganan tus ojos · Para que tus ojos estén listos si hay que evacuar. · ✈️ aviación
-- **`lata-concava`** — «¿Por qué la lata es cóncava?» · *Al final verás:* cuánto aluminio ahorra · Aguanta la presión con menos metal. · 🌍
+- ✅ **`lata-concava`** — «¿Por qué la lata es cóncava?» · *Al final verás:* cuánto aluminio ahorra · Aguanta la presión con menos metal. · 🌍
 - **`candado-agujero`** — «¿Para qué es este agujerito?» · *Al final verás:* qué pasa en invierno sin él · Drena el agua y deja lubricar el candado. · 🌍
 - **`ventilador-dormir`** — «¿Dormir con ventilador es peligroso?» · *Al final verás:* el mito de Corea del Sur · No enfría el aire, te enfría a ti; en Corea circula el mito de la «muerte por ventilador». · 🇰🇷 Corea del Sur
 - **`cables-enredan`** — «¿Por qué se enredan los cables?» · *Al final verás:* a partir de qué largo siempre pasa · Un experimento de 2007 hizo nudos en segundos dentro de una caja giratoria. · 🇺🇸 EE. UU.
