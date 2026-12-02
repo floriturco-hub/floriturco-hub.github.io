@@ -288,7 +288,7 @@ def txt(rid):
     lineas.append(f"{mmss(t)} Final")
     gancho = m["intro"].split("?")[0] + "?"
     desc = (f"{gancho} En esta recopilación de Frecuencia Cero reunimos {len(caps)} explicaciones cortas sobre "
-            f"{m['tema'].lower()}, una detrás de otra, para verlas de corrido.\n\n"
+            f"{m.get('sobre', m['tema'].lower())}, una detrás de otra, para verlas de corrido.\n\n"
             "⏱️ Capítulos\n" + "\n".join(lineas) + "\n\n"
             "⚡ En Frecuencia Cero explicamos la ciencia que hay detrás de lo cotidiano. Suscríbete para no perderte la próxima.\n\n"
             f"{m['hashtags']}")

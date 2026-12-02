@@ -10,6 +10,10 @@ on:
       nombres:
         description: "Nombres de los videos separados por espacios (p. ej. cobre-verde como-imprime; rec-cocina para una recopilación)"
         required: true
+      accion:
+        description: "subir (MP4 y TXT) o publicados (mover las subcarpetas a Publicados)"
+        required: false
+        default: subir
 
 jobs:
   subir:
@@ -44,4 +48,8 @@ jobs:
             echo "::warning::Faltan los secretos GDRIVE_* del repositorio; no se sube nada."
             exit 0
           fi
-          python3 scripts/subir_drive.py ${{ steps.lista.outputs.nombres }}
+          if [ "${{ github.event.inputs.accion }}" = "publicados" ]; then
+            python3 scripts/subir_drive.py --publicados ${{ steps.lista.outputs.nombres }}
+          else
+            python3 scripts/subir_drive.py ${{ steps.lista.outputs.nombres }}
+          fi

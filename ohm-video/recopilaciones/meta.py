@@ -3,6 +3,7 @@
 META = {
     "rec-cerebro": dict(
         tema="Tu cerebro te engaña",
+        sobre="los trucos de tu cerebro",
         titulo="Tu cerebro te engaña: 24 ilusiones y misterios de tu mente explicados 🧠",
         miniatura="TU CEREBRO|TE ENGAÑA", acento="#F8C848",
         intro="¿Y si tu cerebro te estuviera engañando ahora mismo? Tienes un agujero en cada ojo y no lo notas. "
@@ -53,6 +54,7 @@ META = {
     ),
     "rec-espacio": dict(
         tema="Del espacio a la Tierra",
+        sobre="el espacio y nuestro planeta",
         titulo="Del espacio a la Tierra: 18 preguntas sobre el universo y nuestro planeta 🌙",
         miniatura="DEL ESPACIO|A LA TIERRA", acento="#08D8E8",
         intro="¿Por qué la Luna se aleja de nosotros cada año? Los astronautas regresan más altos, "

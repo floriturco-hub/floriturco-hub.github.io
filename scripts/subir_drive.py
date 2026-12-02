@@ -10,6 +10,8 @@ cuota en "Mi unidad"). Variables de entorno (secretos de GitHub):
   GDRIVE_CLIENT_ID, GDRIVE_CLIENT_SECRET, GDRIVE_REFRESH_TOKEN
   GDRIVE_FOLDER_ID (opcional; por defecto la carpeta FrecuenciaCero)
 Uso: python scripts/subir_drive.py cobre-verde [otro-video ...]
+     python scripts/subir_drive.py --publicados cobre-verde rec-cocina ...
+       (mueve la subcarpeta a FrecuenciaCero/Publicados, o a Recopilaciones/Publicados si es rec-*)
 
 Recopilaciones largas (nombres que empiezan por «rec-»): sube ohm-video/recopilaciones/<id>.mp4,
 <id>-miniatura.jpg y <id>.txt a Recopilaciones/<id>, carpeta hermana de FrecuenciaCero (se crea si
@@ -18,6 +20,7 @@ no existe). Nunca dentro de FrecuenciaCero: Make las publicaría como Shorts.
 import json, os, sys, urllib.parse, urllib.request, uuid
 
 CARPETA = os.environ.get("GDRIVE_FOLDER_ID") or "1GQM8y3XHjGsG35J5BAyWlHWJF4J3lYM4"
+PUBLICADOS = "14sEl-T8PGei3jpmDlWfhlC-kq9_ML5Hk"  # FrecuenciaCero/Publicados
 API = "https://www.googleapis.com/drive/v3/files"
 SUBIDA = "https://www.googleapis.com/upload/drive/v3/files"
 
@@ -98,6 +101,24 @@ def subir(token, ruta, padre, tipo):
     print(f"  subido {nombre} ({len(datos)} bytes) -> {res.get('id')}")
 
 
+def mover_a_publicados(nombres):
+    token = token_acceso()
+    raiz_rec = None
+    for n in nombres:
+        if n.startswith("rec-"):
+            raiz_rec = raiz_rec or carpeta_recopilaciones(token)
+            padre, destino = raiz_rec, subcarpeta(token, "Publicados", raiz_rec)
+        else:
+            padre, destino = CARPETA, PUBLICADOS
+        hay = buscar(token, n, padre, carpeta=True)
+        if not hay:
+            print(f"[{n}] no está en la carpeta de origen (¿ya movida?), se omite")
+            continue
+        q = urllib.parse.urlencode({"addParents": destino, "removeParents": padre, "fields": "id,parents"})
+        peticion(f"{API}/{hay[0]['id']}?{q}", "PATCH", b"{}", {"Content-Type": "application/json"}, token)
+        print(f"  movido {n} a Publicados")
+
+
 def main(nombres):
     token = token_acceso()
     raiz_rec = None
@@ -123,4 +144,7 @@ def main(nombres):
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    main(sys.argv[1:])
+    if sys.argv[1] == "--publicados":
+        mover_a_publicados(sys.argv[2:])
+    else:
+        main(sys.argv[1:])
