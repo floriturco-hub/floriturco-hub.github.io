@@ -8,10 +8,10 @@ Estado por video: guion → narración → Whisper → escenas → MP4 → Drive
 
 | # | Carpeta | MP4 | Composición | Estado |
 |---|---|---|---|---|
-| 1 | `huevosmarrones` | `huevos-marrones` | `HuevosMarrones` | MP4 |
+| 1 | `huevosmarrones` | `huevos-marrones` | `HuevosMarrones` | MP4 + Drive (2026-12-02) |
 | 2 | `tomatesabor` | `tomate-sin-sabor` | `TomateSinSabor` | narración + escenas |
-| 3 | `cocavidrio` | `coca-vidrio` | `CocaVidrio` | MP4 |
-| 4 | `apio` | `apio-calorias` | `ApioCalorias` | MP4 |
+| 3 | `cocavidrio` | `coca-vidrio` | `CocaVidrio` | MP4 + Drive (2026-12-02) |
+| 4 | `apio` | `apio-calorias` | `ApioCalorias` | MP4 + Drive (2026-12-02) |
 | 5 | `aranas` | `aranas-dormir` | `AranasDormir` | narración + escenas |
 | 6 | `afeitar` | `afeitar-pelo` | `AfeitarPelo` | narración + escenas |
 | 7 | `pezmemoria` | `pez-memoria` | `PezMemoria` | narración + escenas |
