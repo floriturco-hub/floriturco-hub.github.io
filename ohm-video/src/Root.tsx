@@ -43,6 +43,14 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { AbejasHexagono, DURACION_ABEJAS_HEXAGONO_S } from "./abejashex/AbejasHexagono";
+import { MedusaInmortal, DURACION_MEDUSA_INMORTAL_S } from "./medusa/MedusaInmortal";
+import { Tardigrado, DURACION_TARDIGRADO_S } from "./tardigrado/Tardigrado";
+import { Basilisco, DURACION_BASILISCO_S } from "./basilisco/Basilisco";
+import { JirafaMareo, DURACION_JIRAFA_MAREO_S } from "./jirafa/JirafaMareo";
+import { PulpoCorazones, DURACION_PULPO_CORAZONES_S } from "./pulpo/PulpoCorazones";
+import { LuciernagasSincronia, DURACION_LUCIERNAGAS_SINCRONIA_S } from "./luciernagas/LuciernagasSincronia";
+import { Cigarras17, DURACION_CIGARRAS_17_S } from "./cigarras/Cigarras17";
 import { Yakhchal, DURACION_YAKHCHAL_S } from "./yakhchal/Yakhchal";
 import { TunelAzul, DURACION_TUNEL_AZUL_S } from "./tunelazul/TunelAzul";
 import { Oymyakon, DURACION_OYMYAKON_S } from "./oymyakon/Oymyakon";
@@ -3969,6 +3977,70 @@ export const RemotionRoot: React.FC = () => {
         id="Yakhchal"
         component={Yakhchal}
         durationInFrames={Math.round(DURACION_YAKHCHAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Cigarras17"
+        component={Cigarras17}
+        durationInFrames={Math.round(DURACION_CIGARRAS_17_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LuciernagasSincronia"
+        component={LuciernagasSincronia}
+        durationInFrames={Math.round(DURACION_LUCIERNAGAS_SINCRONIA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PulpoCorazones"
+        component={PulpoCorazones}
+        durationInFrames={Math.round(DURACION_PULPO_CORAZONES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="JirafaMareo"
+        component={JirafaMareo}
+        durationInFrames={Math.round(DURACION_JIRAFA_MAREO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Basilisco"
+        component={Basilisco}
+        durationInFrames={Math.round(DURACION_BASILISCO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Tardigrado"
+        component={Tardigrado}
+        durationInFrames={Math.round(DURACION_TARDIGRADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MedusaInmortal"
+        component={MedusaInmortal}
+        durationInFrames={Math.round(DURACION_MEDUSA_INMORTAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AbejasHexagono"
+        component={AbejasHexagono}
+        durationInFrames={Math.round(DURACION_ABEJAS_HEXAGONO_S * 30)}
         fps={30}
         width={1080}
         height={1920}

@@ -7,13 +7,13 @@ import {
 } from "../components/Short";
 import { C } from "../theme";
 import {
+  Bodega,
   Bucle,
   Canales,
   Cierre,
   Gancho,
   Pozo,
   Radia,
-  Yakhchal,
   T,
 } from "./Escenas";
 
@@ -32,7 +32,7 @@ export const Yakhchal: React.FC = () => (
       { nombre: "Bucle", desde: T.persas, hasta: T.noches, render: (t0) => <Bucle t0={t0} /> },
       { nombre: "Canales", desde: T.noches, hasta: T.cero, render: (t0) => <Canales t0={t0} /> },
       { nombre: "Radia", desde: T.cero, hasta: T.guardaban2, render: (t0) => <Radia t0={t0} /> },
-      { nombre: "Yakhchal", desde: T.guardaban2, hasta: T.pozo, render: (t0) => <Yakhchal t0={t0} /> },
+      { nombre: "Bodega", desde: T.guardaban2, hasta: T.pozo, render: (t0) => <Bodega t0={t0} /> },
       { nombre: "Pozo", desde: T.pozo, hasta: T.asi, render: (t0) => <Pozo t0={t0} /> },
       { nombre: "Cierre", desde: T.asi, hasta: T.fin, render: (t0) => <Cierre t0={t0} /> },
     ]}

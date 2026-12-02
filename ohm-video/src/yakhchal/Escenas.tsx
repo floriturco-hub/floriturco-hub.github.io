@@ -149,7 +149,7 @@ export const Radia: React.FC<{ readonly t0: number }> = ({ t0 }) => {
 };
 
 // E. El yakhchal: domo de barro con paredes de hasta 2 m, de arena, arcilla, cal y pelo de cabra, que aislaba
-export const Yakhchal: React.FC<{ readonly t0: number }> = ({ t0 }) => {
+export const Bodega: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   const t = useT(t0);
   return (
     <>
