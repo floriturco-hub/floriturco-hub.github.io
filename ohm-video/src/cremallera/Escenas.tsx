@@ -116,10 +116,10 @@ export const Diente: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           <rect x={-150} y={-90} width={300} height={180} rx={30} fill={DIENTE} />
           <ellipse cx={0} cy={-90} rx={60} ry={34} fill="#E9EEF5" opacity={aparece(t, T.saliente)} />
           <ellipse cx={0} cy={90} rx={60} ry={34} fill="#5A6070" opacity={aparece(t, T.hueco)} />
-          <Texto x={240} y={-80} size={30} color={C.white} op={aparece(t, T.saliente)} anchor="start">
+          <Texto x={200} y={-76} size={44} color={C.white} op={aparece(t, T.saliente)} anchor="start">
             saliente
           </Texto>
-          <Texto x={240} y={110} size={30} color={C.white} op={aparece(t, T.hueco)} anchor="start">
+          <Texto x={200} y={114} size={44} color={C.white} op={aparece(t, T.hueco)} anchor="start">
             hueco
           </Texto>
         </g>
@@ -193,7 +193,7 @@ export const Ykk: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.empresa2, T.asi], [1, 1.06])}>
-        <g transform="translate(-200 0)">
+        <g transform="translate(-200 160)">
           <Cierre_ sy={900} s={0.6} />
           <Corredera y={900} letras={aparece(t, T.ykk)} />
         </g>
@@ -206,7 +206,7 @@ export const Ykk: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         </g>
         <Cifra x={540} y={680} texto="YKK" sub="empresa japonesa" op={aparece(t, T.ykk - 0.2)} color={C.yellow} w={420} />
       </Lienzo>
-      <Destello t={t} d={T.ykk} x={340} y={890} tam={80} color={C.yellow} />
+      <Destello t={t} d={T.ykk} x={340} y={1050} tam={80} color={C.yellow} />
       <Particulas t={t} d={T.mitad2} x={760} y={1000} n={24} semilla="yk" velocidad={260} gravedad={300} vida={0.8} duracion={0.2} colores={[C.yellow]} />
     </>
   );
