@@ -43,6 +43,19 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { AgujeroNegro, DURACION_AGUJERO_NEGRO_S } from "./agujeronegro/AgujeroNegro";
+import { LunaDesaparece, DURACION_LUNA_DESAPARECE_S } from "./lunadesaparece/LunaDesaparece";
+import { CucarachaBomba, DURACION_CUCARACHA_BOMBA_S } from "./cucaracha/CucarachaBomba";
+import { AvestruzCabeza, DURACION_AVESTRUZ_CABEZA_S } from "./avestruz/AvestruzCabeza";
+import { MurcielagosCiegos, DURACION_MURCIELAGOS_CIEGOS_S } from "./murcielagos/MurcielagosCiegos";
+import { PezMemoria, DURACION_PEZ_MEMORIA_S } from "./pezmemoria/PezMemoria";
+import { AfeitarPelo, DURACION_AFEITAR_PELO_S } from "./afeitar/AfeitarPelo";
+import { AranasDormir, DURACION_ARANAS_DORMIR_S } from "./aranas/AranasDormir";
+import { ApioCalorias, DURACION_APIO_CALORIAS_S } from "./apio/ApioCalorias";
+import { CocaVidrio, DURACION_COCA_VIDRIO_S } from "./cocavidrio/CocaVidrio";
+import { TomateSinSabor, DURACION_TOMATE_SIN_SABOR_S } from "./tomatesabor/TomateSinSabor";
+import { HuevosMarrones, DURACION_HUEVOS_MARRONES_S } from "./huevosmarrones/HuevosMarrones";
+import { PastaJugo, DURACION_PASTA_JUGO_S } from "./pastajugo/PastaJugo";
 import { LataConcava, DURACION_LATA_CONCAVA_S } from "./latacava/LataConcava";
 import { VentanasAvion, DURACION_VENTANAS_AVION_S } from "./ventanasavion/VentanasAvion";
 import { SemaforoSensor, DURACION_SEMAFORO_S } from "./semaforoespira/SemaforoSensor";
@@ -3042,6 +3055,110 @@ export const RemotionRoot: React.FC = () => {
         id="LataConcava"
         component={LataConcava}
         durationInFrames={Math.round(DURACION_LATA_CONCAVA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PastaJugo"
+        component={PastaJugo}
+        durationInFrames={Math.round(DURACION_PASTA_JUGO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HuevosMarrones"
+        component={HuevosMarrones}
+        durationInFrames={Math.round(DURACION_HUEVOS_MARRONES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TomateSinSabor"
+        component={TomateSinSabor}
+        durationInFrames={Math.round(DURACION_TOMATE_SIN_SABOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CocaVidrio"
+        component={CocaVidrio}
+        durationInFrames={Math.round(DURACION_COCA_VIDRIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ApioCalorias"
+        component={ApioCalorias}
+        durationInFrames={Math.round(DURACION_APIO_CALORIAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AranasDormir"
+        component={AranasDormir}
+        durationInFrames={Math.round(DURACION_ARANAS_DORMIR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AfeitarPelo"
+        component={AfeitarPelo}
+        durationInFrames={Math.round(DURACION_AFEITAR_PELO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PezMemoria"
+        component={PezMemoria}
+        durationInFrames={Math.round(DURACION_PEZ_MEMORIA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MurcielagosCiegos"
+        component={MurcielagosCiegos}
+        durationInFrames={Math.round(DURACION_MURCIELAGOS_CIEGOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AvestruzCabeza"
+        component={AvestruzCabeza}
+        durationInFrames={Math.round(DURACION_AVESTRUZ_CABEZA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CucarachaBomba"
+        component={CucarachaBomba}
+        durationInFrames={Math.round(DURACION_CUCARACHA_BOMBA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LunaDesaparece"
+        component={LunaDesaparece}
+        durationInFrames={Math.round(DURACION_LUNA_DESAPARECE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AgujeroNegro"
+        component={AgujeroNegro}
+        durationInFrames={Math.round(DURACION_AGUJERO_NEGRO_S * 30)}
         fps={30}
         width={1080}
         height={1920}
