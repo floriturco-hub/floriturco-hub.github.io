@@ -28,34 +28,34 @@ Algunas ideas tocan un objeto que ya salió en otro video, pero con otra pregunt
 |---|---|---|---|---|
 | 1 | ✅ `boton-ascensor` | ¿Este botón del ascensor funciona? | en qué países sí cierra la puerta | 🇺🇸 EE. UU. |
 | 2 | ✅ `huevos-nevera` | ¿Por qué Europa no refrigera huevos? | qué le pasa a un huevo cuando lo lavas | 🇺🇸🇪🇺 EE. UU. vs. Europa |
-| 3 | `coca-mcdonalds` | ¿Por qué esta Coca sabe distinto? | el popote más ancho | 🇺🇸 EE. UU. |
-| 4 | `wasabi-falso` | ¿Has comido wasabi de verdad? | por qué pica en la nariz y el chile no | 🇯🇵 Japón |
+| 3 | ✅ `coca-mcdonalds` | ¿Por qué esta Coca sabe distinto? | el popote más ancho | 🇺🇸 EE. UU. |
+| 4 | ✅ `wasabi-falso` | ¿Has comido wasabi de verdad? | por qué pica en la nariz y el chile no | 🇯🇵 Japón |
 | 5 | ✅ `modo-avion` | ¿Por qué te piden modo avión? | el zumbido que oyen los pilotos | ✈️ aviación |
 | 6 | ✅ `zanahoria-vista` | ¿La zanahoria mejora la vista? | el arma secreta que escondía el mito | 🇬🇧 Reino Unido |
-| 7 | `inodoro-aerosol` | ¿Bajar la tapa importa? | el video con láser verde | 🇺🇸 EE. UU. |
-| 8 | `coriolis-ecuador` | ¿Gira al revés en el sur? | el truco de la «Mitad del Mundo» en Ecuador | 🇪🇨 Ecuador |
+| 7 | ✅ `inodoro-aerosol` | ¿Bajar la tapa importa? | el video con láser verde | 🇺🇸 EE. UU. |
+| 8 | ✅ `coriolis-ecuador` | ¿Gira al revés en el sur? | el truco de la «Mitad del Mundo» en Ecuador | 🇪🇨 Ecuador |
 | 9 | ✅ `sin-traje` | ¿Explotarías sin traje espacial? | cuántos segundos aguantas consciente | 🇺🇸 EE. UU. |
 | 10 | ✅ `papel-42` | ¿Doblar un papel 42 veces? | el récord real (12 dobleces) | 🇺🇸 EE. UU. |
-| 11 | `bala-aire` | ¿Adónde va una bala al aire? | por qué en Año Nuevo es peligroso | 🇲🇽 México · 🇵🇷 Puerto Rico |
-| 12 | `basura-sol` | ¿Por qué no lanzarla al Sol? | es más fácil salir del sistema solar | 🌍 |
-| 13 | `huevo-gira` | ¿Crudo o cocido sin romperlo? | el truco del dedo | 🌍 |
+| 11 | ✅ `bala-aire` | ¿Adónde va una bala al aire? | por qué en Año Nuevo es peligroso | 🇲🇽 México · 🇵🇷 Puerto Rico |
+| 12 | ✅ `basura-sol` | ¿Por qué no lanzarla al Sol? | es más fácil salir del sistema solar | 🌍 |
+| 13 | ✅ `huevo-gira` | ¿Crudo o cocido sin romperlo? | el truco del dedo | 🌍 |
 | 14 | ✅ `ketchup-sale` | ¿Por qué el ketchup no sale? | dónde golpear la botella (el «57») | 🇺🇸 EE. UU. |
-| 15 | `hojas-te` | ¿Por qué van al centro? | lo que explicó Einstein con esto | 🇩🇪 Alemania |
-| 16 | `tortilla-cal` | ¿Por qué la tortilla lleva cal? | la enfermedad que sufrió Europa por no hacerlo | 🇲🇽 México |
-| 17 | `ciclo-nasal` | ¿Por qué se tapa un lado? | cada cuántas horas cambia de lado | 🌍 |
-| 18 | `puerta-olvido` | ¿Por qué olvidas tras una puerta? | el truco para recordar | 🇺🇸 EE. UU. |
+| 15 | ✅ `hojas-te` | ¿Por qué van al centro? | lo que explicó Einstein con esto | 🇩🇪 Alemania |
+| 16 | ✅ `tortilla-cal` | ¿Por qué la tortilla lleva cal? | la enfermedad que sufrió Europa por no hacerlo | 🇲🇽 México |
+| 17 | ✅ `ciclo-nasal` | ¿Por qué se tapa un lado? | cada cuántas horas cambia de lado | 🌍 |
+| 18 | ✅ `puerta-olvido` | ¿Por qué olvidas tras una puerta? | el truco para recordar | 🇺🇸 EE. UU. |
 | 19 | ✅ `punto-ciego` | ¿Tienes un agujero en la vista? | la prueba en pantalla | 🌍 |
 | 20 | `pasta-jugo` | ¿Por qué el jugo sabe horrible? | la pasta de dientes que no lo hace | 🌍 |
-| 21 | `maps-trafico` | ¿Cómo sabe Maps que hay tráfico? | el artista que creó un atasco con 99 celulares | 🇩🇪 Alemania |
+| 21 | ✅ `maps-trafico` | ¿Cómo sabe Maps que hay tráfico? | el artista que creó un atasco con 99 celulares | 🇩🇪 Alemania |
 | 22 | ✅ `arrocera` | ¿Cómo sabe la arrocera cuándo parar? | el imán que se apaga a 103 °C | 🇯🇵 Japón |
-| 23 | `tomate-avion` | ¿El avión cambia los sabores? | el jugo que sí mejora | 🇩🇪 Alemania |
-| 24 | `piedras-navegantes` | ¿Quién mueve estas piedras? | cómo lo resolvieron en 2014 | 🇺🇸 EE. UU. |
-| 25 | `estaciones-colombia` | ¿Por qué Colombia no tiene estaciones? | los pisos térmicos | 🇨🇴 Colombia |
-| 26 | `rana-cristal` | ¿Cómo se vuelve invisible esta rana? | dónde esconde su sangre | 🇨🇷 Costa Rica |
+| 23 | ✅ `tomate-avion` | ¿El avión cambia los sabores? | el jugo que sí mejora | 🇩🇪 Alemania |
+| 24 | ✅ `piedras-navegantes` | ¿Quién mueve estas piedras? | cómo lo resolvieron en 2014 | 🇺🇸 EE. UU. |
+| 25 | ✅ `estaciones-colombia` | ¿Por qué Colombia no tiene estaciones? | los pisos térmicos | 🇨🇴 Colombia |
+| 26 | ✅ `rana-cristal` | ¿Cómo se vuelve invisible esta rana? | dónde esconde su sangre | 🇨🇷 Costa Rica |
 | 27 | ✅ `alerta-sismica` | ¿Cómo suena antes del sismo? | cuántos segundos te da | 🇲🇽 México · 🇯🇵 Japón |
-| 28 | `moneda-51` | ¿Una moneda al aire es justa? | cómo usarla a tu favor | 🇳🇱 Países Bajos |
-| 29 | `wombat-cubos` | ¿Por qué hace caca cuadrada? | para qué los apila | 🇦🇺 Australia |
-| 30 | `vacas-cebra` | ¿Por qué pintan vacas de cebra? | cuántas picaduras se ahorran | 🇯🇵 Japón |
+| 28 | ✅ `moneda-51` | ¿Una moneda al aire es justa? | cómo usarla a tu favor | 🇳🇱 Países Bajos |
+| 29 | ✅ `wombat-cubos` | ¿Por qué hace caca cuadrada? | para qué los apila | 🇦🇺 Australia |
+| 30 | ✅ `vacas-cebra` | ¿Por qué pintan vacas de cebra? | cuántas picaduras se ahorran | 🇯🇵 Japón |
 
 ## 4. Lista completa por categoría
 
@@ -73,8 +73,8 @@ _Tu mejor formato: los mitos sobre objetos y productos cotidianos tuvieron 47 % 
 - **`platano-dulces`** — «¿Por qué no sabe a plátano?» · *Al final verás:* el plátano desaparecido que sí sabía así · El sabor artificial se parece más al Gros Michel, la variedad que dominaba hasta que un hongo la arrasó en los años 50; hoy comemos Cavendish. · 🇭🇳🇨🇷 Centroamérica
 - **`tomate-sin-sabor`** — «¿Por qué este tomate no sabe?» · *Al final verás:* el gen que lo volvió bonito y soso · Una mutación elegida para que madure parejo le quita azúcar (estudio en Science, 2012). · 🇺🇸 EE. UU.
 - **`coca-vidrio`** — «¿La Coca de vidrio sabe mejor?» · *Al final verás:* qué tiene de especial la de México · El vidrio no deja escapar el gas ni tiene el recubrimiento plástico de la lata; en México se endulza con azúcar de caña. · 🇲🇽 México
-- ⭐ **`coca-mcdonalds`** — «¿Por qué esta Coca sabe distinto?» · *Al final verás:* el popote más ancho · McDonald's recibe el jarabe en tanques de acero, enfría jarabe y agua antes de mezclar y usa un popote más ancho. · 🇺🇸 EE. UU.
-- ⭐ **`wasabi-falso`** — «¿Has comido wasabi de verdad?» · *Al final verás:* por qué pica en la nariz y el chile no · Casi todo el «wasabi» es rábano picante con mostaza y colorante; el real pierde el picor unos 15 minutos después de rallarlo. · 🇯🇵 Japón
+- ✅ ⭐ **`coca-mcdonalds`** — «¿Por qué esta Coca sabe distinto?» · *Al final verás:* el popote más ancho · McDonald's recibe el jarabe en tanques de acero, enfría jarabe y agua antes de mezclar y usa un popote más ancho. · 🇺🇸 EE. UU.
+- ✅ ⭐ **`wasabi-falso`** — «¿Has comido wasabi de verdad?» · *Al final verás:* por qué pica en la nariz y el chile no · Casi todo el «wasabi» es rábano picante con mostaza y colorante; el real pierde el picor unos 15 minutos después de rallarlo. · 🇯🇵 Japón
 - **`surimi-cangrejo`** — «¿Este cangrejo es de verdad?» · *Al final verás:* el país que lo inventó en 1974 · Es pasta de pescado blanco moldeada y pintada: el kanikama japonés. · 🇯🇵 Japón
 - **`vainilla-cara`** — «¿Por qué la vainilla cuesta tanto?» · *Al final verás:* el niño de 12 años que cambió su historia · Es una orquídea de México; fuera de allí no tenía quién la polinizara hasta que Edmond Albius inventó la polinización a mano (isla Reunión, 1841). · 🇲🇽 México · 🇷🇪 Reunión
 - **`castor-fresa`** — «¿Tu helado viene de un castor?» · *Al final verás:* si es verdad o mito (casi nunca) · El castóreo existe como saborizante, pero es carísimo y su uso es mínimo. Mito viral en inglés. · 🇺🇸 viral en EE. UU.
@@ -101,14 +101,14 @@ _Tu mejor formato: los mitos sobre objetos y productos cotidianos tuvieron 47 % 
 - **`unas-muerto`** — «¿Las uñas crecen tras morir?» · *Al final verás:* qué pasa realmente · La piel se seca y se retrae, y las uñas parecen más largas. · 🌍
 - **`moneda-rascacielos`** — «¿Una moneda desde lo alto mata?» · *Al final verás:* a qué velocidad llega al suelo · El aire la frena: llega a unas decenas de km/h. · 🇺🇸 EE. UU.
 - **`sonambulo`** — «¿Despertar a un sonámbulo es peligroso?» · *Al final verás:* qué hacer si te encuentras uno · El mito no es cierto, pero se desorienta: mejor guiarlo a la cama. · 🌍
-- ⭐ **`inodoro-aerosol`** — «¿Bajar la tapa importa?» · *Al final verás:* el video con láser verde · Al jalar la cadena sube una nube de gotitas hasta 1,5 m en 8 segundos (Universidad de Colorado, 2022). · 🇺🇸 EE. UU.
+- ✅ ⭐ **`inodoro-aerosol`** — «¿Bajar la tapa importa?» · *Al final verás:* el video con láser verde · Al jalar la cadena sube una nube de gotitas hasta 1,5 m en 8 segundos (Universidad de Colorado, 2022). · 🇺🇸 EE. UU.
 - **`perros-color`** — «¿Tu perro ve en gris?» · *Al final verás:* el color que confunden con el pasto · Ven azules y amarillos. · 🌍
 - **`murcielagos-ciegos`** — «¿Los murciélagos son ciegos?» · *Al final verás:* el murciélago que ve mejor que tú de noche · Todos ven; muchos además usan el eco. · 🌍
 - **`camello-joroba`** — «¿La joroba guarda agua?» · *Al final verás:* cuánta agua bebe de un trago · La joroba es grasa. · 🌍
 - **`avestruz-cabeza`** — «¿El avestruz esconde la cabeza?» · *Al final verás:* qué hace en realidad · Baja la cabeza para voltear sus huevos en el nido. · 🌍
 - **`cucaracha-bomba`** — «¿Sobrevive a una bomba nuclear?» · *Al final verás:* el insecto que resiste más que la cucaracha · Resiste más radiación que tú, pero no tanta como dice el mito. · 🇺🇸 EE. UU.
 - **`muralla-espacio`** — «¿La Muralla se ve desde órbita?» · *Al final verás:* lo que dijo el primer astronauta chino · Es muy larga pero estrecha; Yang Liwei (2003) dijo que no la vio. · 🇨🇳 China
-- ⭐ **`coriolis-ecuador`** — «¿Gira al revés en el sur?» · *Al final verás:* el truco de la «Mitad del Mundo» en Ecuador · El efecto Coriolis es demasiado débil para un lavamanos: manda la forma del recipiente. · 🇪🇨 Ecuador
+- ✅ ⭐ **`coriolis-ecuador`** — «¿Gira al revés en el sur?» · *Al final verás:* el truco de la «Mitad del Mundo» en Ecuador · El efecto Coriolis es demasiado débil para un lavamanos: manda la forma del recipiente. · 🇪🇨 Ecuador
 - **`huevo-equinoccio`** — «¿Este huevo se para solo?» · *Al final verás:* la tradición china detrás · Con paciencia se para cualquier día del año. · 🇨🇳 China
 - **`girasol-sol`** — «¿El girasol sigue al Sol?» · *Al final verás:* por qué los adultos miran al este · Solo los jóvenes; los adultos se quedan mirando al amanecer para atraer más abejas. · 🌍
 
@@ -128,16 +128,16 @@ _El único experimento mental publicado (el agujero que atraviesa la Tierra) ret
 - **`reactor-nadar`** — «¿Puedes nadar en un reactor?» · *Al final verás:* por qué brilla azul · El agua de la piscina frena la radiación; el brillo es radiación de Cherenkov. Inspirado en xkcd. · 🌍 xkcd (inglés)
 - **`mosquitos-extintos`** — «¿Y si acabamos con los mosquitos?» · *Al final verás:* lo que hicieron en Medellín · En vez de matarlos, sueltan mosquitos con la bacteria Wolbachia, que frena el dengue. · 🇨🇴 Colombia
 - **`sin-dormir`** — «¿Cuánto aguantas sin dormir?» · *Al final verás:* el récord de 11 días · Randy Gardner estuvo 264 horas despierto en 1964. · 🇺🇸 EE. UU.
-- ⭐ **`bala-aire`** — «¿Adónde va una bala al aire?» · *Al final verás:* por qué en Año Nuevo es peligroso · Cae a velocidades que pueden matar, sobre todo si se disparó inclinada. · 🇲🇽 México · 🇵🇷 Puerto Rico
+- ✅ ⭐ **`bala-aire`** — «¿Adónde va una bala al aire?» · *Al final verás:* por qué en Año Nuevo es peligroso · Cae a velocidades que pueden matar, sobre todo si se disparó inclinada. · 🇲🇽 México · 🇵🇷 Puerto Rico
 - **`huracan-bomba`** — «¿Por qué no bombardean un huracán?» · *Al final verás:* cuánta energía libera un huracán · Libera la energía de una gran bomba nuclear cada 20 minutos, según la NOAA. · 🇺🇸 EE. UU.
 - **`volcan-basura`** — «¿Por qué no tirarla al volcán?» · *Al final verás:* qué haría el volcán con la basura · Casi no hay lagos de lava abiertos, y la basura podría provocar explosiones. · 🌍
-- ⭐ **`basura-sol`** — «¿Por qué no lanzarla al Sol?» · *Al final verás:* es más fácil salir del sistema solar · Habría que frenar los 30 km/s con los que la Tierra gira alrededor del Sol. · 🌍
+- ✅ ⭐ **`basura-sol`** — «¿Por qué no lanzarla al Sol?» · *Al final verás:* es más fácil salir del sistema solar · Habría que frenar los 30 km/s con los que la Tierra gira alrededor del Sol. · 🌍
 
 ### C. Cocina y mesa: lo ves con tus propios ojos (27)
 
 _Los fenómenos que el espectador puede comprobar en su cocina retuvieron bien: buñuelos 46 %, Peta Zetas 43 %, rayas de la pasta de dientes 42 %._
 
-- ⭐ **`huevo-gira`** — «¿Crudo o cocido sin romperlo?» · *Al final verás:* el truco del dedo · El cocido gira firme; el crudo se tambalea y, si lo frenas un instante, vuelve a girar solo. · 🌍
+- ✅ ⭐ **`huevo-gira`** — «¿Crudo o cocido sin romperlo?» · *Al final verás:* el truco del dedo · El cocido gira firme; el crudo se tambalea y, si lo frenas un instante, vuelve a girar solo. · 🌍
 - ✅ ⭐ **`ketchup-sale`** — «¿Por qué el ketchup no sale?» · *Al final verás:* dónde golpear la botella (el «57») · Se vuelve más líquido cuando lo sacudes: es un fluido no newtoniano. · 🇺🇸 EE. UU.
 - **`maicena-solida`** — «¿Líquido o sólido?» · *Al final verás:* gente corriendo sobre una piscina de maicena · Se endurece al golpearla y se derrite si la tocas despacio. · 🌍
 - **`coca-light-flota`** — «¿Por qué esta lata flota?» · *Al final verás:* cuánta azúcar tiene la normal · La normal lleva casi 40 gramos de azúcar y se hunde; la light flota. · 🌍
@@ -148,7 +148,7 @@ _Los fenómenos que el espectador puede comprobar en su cocina retuvieron bien: 
 - **`mayonesa-corta`** — «¿Por qué se corta la mayonesa?» · *Al final verás:* cómo salvarla · Es una emulsión: si echas el aceite muy rápido, se rompe. · 🇪🇸 España (Mahón)
 - **`parmesano-cristales`** — «¿Qué son estos cristales del queso?» · *Al final verás:* por qué son buena señal · Tirosina, un aminoácido que cristaliza cuando el queso madura. · 🇮🇹 Italia
 - **`globo-fuego`** — «¿Por qué este globo no revienta?» · *Al final verás:* hervir agua en un vaso de papel · El agua de dentro absorbe el calor de la llama. · 🌍
-- ⭐ **`hojas-te`** — «¿Por qué van al centro?» · *Al final verás:* lo que explicó Einstein con esto · Al remover, el roce del fondo crea una corriente hacia el centro; Einstein lo usó para explicar los meandros de los ríos (1926). · 🇩🇪 Alemania
+- ✅ ⭐ **`hojas-te`** — «¿Por qué van al centro?» · *Al final verás:* lo que explicó Einstein con esto · Al remover, el roce del fondo crea una corriente hacia el centro; Einstein lo usó para explicar los meandros de los ríos (1926). · 🇩🇪 Alemania
 - **`guinness-burbujas`** — «¿Por qué estas burbujas bajan?» · *Al final verás:* la bolita escondida en la lata · Suben por el centro y bajan junto al vaso; la lata lleva un «widget» con nitrógeno. · 🇮🇪 Irlanda
 - **`te-cambia-color`** — «¿Por qué este té cambia?» · *Al final verás:* el ingrediente que lo vuelve rosa · La flor de guisante azul tiene antocianinas que cambian de color con el ácido. · 🇹🇭 Tailandia
 - **`tostada-cae`** — «¿Por qué cae boca abajo?» · *Al final verás:* la altura de mesa que lo cambiaría · Con mesas de 75 cm solo le da tiempo de media vuelta (premio Ig Nobel 1996). · 🇬🇧 Reino Unido
@@ -156,7 +156,7 @@ _Los fenómenos que el espectador puede comprobar en su cocina retuvieron bien: 
 - **`hielo-seco`** — «¿Por qué este hielo humea?» · *Al final verás:* por qué nunca se vuelve líquido · Es CO₂ sólido a −78 °C que pasa directo a gas. · 🌍
 - **`mentos-coca`** — «¿Por qué explota con Mentos?» · *Al final verás:* por qué la light funciona mejor · Su superficie llena de poros crea millones de burbujas a la vez. · 🇺🇸 EE. UU.
 - **`papa-verde`** — «¿Por qué esta papa está verde?» · *Al final verás:* cuánto hay que pelar · El verde avisa de que subió la solanina. · 🌍
-- ⭐ **`tortilla-cal`** — «¿Por qué la tortilla lleva cal?» · *Al final verás:* la enfermedad que sufrió Europa por no hacerlo · La nixtamalización libera niacina; donde se comía maíz sin cal apareció la pelagra. · 🇲🇽 México
+- ✅ ⭐ **`tortilla-cal`** — «¿Por qué la tortilla lleva cal?» · *Al final verás:* la enfermedad que sufrió Europa por no hacerlo · La nixtamalización libera niacina; donde se comía maíz sin cal apareció la pelagra. · 🇲🇽 México
 - **`pina-gelatina`** — «¿Por qué no cuaja con piña?» · *Al final verás:* por qué la de lata sí funciona · La bromelina rompe la gelatina; la piña de lata está cocida. · 🌍
 - **`caramelo-chispas`** — «¿Por qué este caramelo hace chispas?» · *Al final verás:* cómo verlo en casa · Triboluminiscencia: al romper cristales de azúcar sale luz. · 🇺🇸 EE. UU.
 - **`aluminio-lado`** — «¿Importa el lado brillante?» · *Al final verás:* por qué tiene dos caras · Es por cómo se fabrica; casi no cambia nada. · 🌍
@@ -169,9 +169,9 @@ _Los fenómenos que el espectador puede comprobar en su cocina retuvieron bien: 
 
 _Experiencias que todos han vivido: tu voz en los audios 41 %, ganas de orinar al llegar a casa 34 %, dedos arrugados 33 %. Funcionan cuando la situación se reconoce en el primer segundo._
 
-- ⭐ **`ciclo-nasal`** — «¿Por qué se tapa un lado?» · *Al final verás:* cada cuántas horas cambia de lado · El ciclo nasal alterna los lados cada pocas horas, aunque casi nunca lo notas. · 🌍
+- ✅ ⭐ **`ciclo-nasal`** — «¿Por qué se tapa un lado?» · *Al final verás:* cada cuántas horas cambia de lado · El ciclo nasal alterna los lados cada pocas horas, aunque casi nunca lo notas. · 🌍
 - **`hueso-risa`** — «¿Por qué el codo da calambre?» · *Al final verás:* no es un hueso · Es el nervio cubital, que pasa casi sin protección. · 🌍
-- ⭐ **`puerta-olvido`** — «¿Por qué olvidas tras una puerta?» · *Al final verás:* el truco para recordar · El cerebro archiva «escenas» al cambiar de cuarto (Universidad de Notre Dame, 2011). · 🇺🇸 EE. UU.
+- ✅ ⭐ **`puerta-olvido`** — «¿Por qué olvidas tras una puerta?» · *Al final verás:* el truco para recordar · El cerebro archiva «escenas» al cambiar de cuarto (Universidad de Notre Dame, 2011). · 🇺🇸 EE. UU.
 - **`vibracion-fantasma`** — «¿Sentiste vibrar el celular?» · *Al final verás:* cuánta gente lo vive · La mayoría de los encuestados: el cerebro interpreta roces como avisos. · 🌍
 - **`flato-correr`** — «¿Qué es este dolor al correr?» · *Al final verás:* cómo quitarlo · Aún no se sabe del todo: la hipótesis principal es la irritación de la membrana del abdomen. · 🌍
 - **`cerebro-congelado`** — «¿Por qué el helado duele?» · *Al final verás:* el truco de la lengua · El frío en el paladar contrae y dilata vasos sanguíneos de golpe. · 🌍
@@ -223,7 +223,7 @@ _«¿Cómo sabe X…?» funciona cuando el objeto es cotidiano y la respuesta so
 - **`termo-calor`** — «¿Cómo guarda el calor un termo?» · *Al final verás:* el mismo truco que una nave espacial · Vacío y paredes de espejo; James Dewar, 1892. · 🏴 Escocia
 - **`face-id`** — «¿Cómo te reconoce a oscuras?» · *Al final verás:* los puntos que ve tu cámara · Proyecta más de 30.000 puntos infrarrojos sobre tu cara. · 🇺🇸 EE. UU.
 - **`acelerometro`** — «¿Cómo sabe tu celular cuándo giras?» · *Al final verás:* un peine microscópico · Piezas de silicio que se mueven y cambian la carga eléctrica. · 🌍
-- ⭐ **`maps-trafico`** — «¿Cómo sabe Maps que hay tráfico?» · *Al final verás:* el artista que creó un atasco con 99 celulares · Usa la velocidad de los celulares en la vía; Simon Weckert lo engañó en Berlín en 2020. · 🇩🇪 Alemania
+- ✅ ⭐ **`maps-trafico`** — «¿Cómo sabe Maps que hay tráfico?» · *Al final verás:* el artista que creó un atasco con 99 celulares · Usa la velocidad de los celulares en la vía; Simon Weckert lo engañó en Berlín en 2020. · 🇩🇪 Alemania
 - **`semaforo-sensor`** — «¿Cómo sabe el semáforo que llegaste?» · *Al final verás:* por qué a veces las motos no lo activan · Una espira de cable bajo el asfalto detecta el metal del auto. · 🇺🇸 EE. UU.
 - **`codigo-barras`** — «¿Qué dicen estas rayas?» · *Al final verás:* el primer producto escaneado (un chicle) · Su inventor se inspiró en el código Morse dibujado en la arena; primer escaneo: Ohio, 1974. · 🇺🇸 EE. UU.
 - **`tinta-electronica`** — «¿Por qué esta pantalla no cansa?» · *Al final verás:* por qué no tiene luz propia · Microcápsulas con partículas blancas y negras. · 🇺🇸 EE. UU.
@@ -233,7 +233,7 @@ _«¿Cómo sabe X…?» funciona cuando el objeto es cotidiano y la respuesta so
 - **`caja-negra`** — «¿La caja negra es naranja?» · *Al final verás:* lo que aguanta · Resiste 3.400 G y 1.100 °C. · ✈️ aviación
 - **`ventanas-avion`** — «¿Por qué no hay ventanas cuadradas?» · *Al final verás:* el agujerito de la ventana · El avión británico Comet (1954) se rompía por las esquinas. · 🇬🇧 Reino Unido
 - **`estela-avion`** — «¿Qué son estas rayas blancas?» · *Al final verás:* por qué unas duran horas · Vapor del motor que se congela; duran si el aire está húmedo. · ✈️ aviación
-- ⭐ **`tomate-avion`** — «¿El avión cambia los sabores?» · *Al final verás:* el jugo que sí mejora · El aire seco y la baja presión apagan la sal y el dulce un 30 %; el ruido realza el umami (estudio para Lufthansa). · 🇩🇪 Alemania
+- ✅ ⭐ **`tomate-avion`** — «¿El avión cambia los sabores?» · *Al final verás:* el jugo que sí mejora · El aire seco y la baja presión apagan la sal y el dulce un 30 %; el ruido realza el umami (estudio para Lufthansa). · 🇩🇪 Alemania
 - **`bulbo-barco`** — «¿Para qué es esta bola?» · *Al final verás:* cuánto combustible ahorra · Crea una ola que cancela la ola de la proa. · 🌍
 - **`balasto-vias`** — «¿Por qué las vías tienen piedras?» · *Al final verás:* las vías que no las llevan · Reparten el peso, drenan el agua y fijan las traviesas. · 🌍
 - **`globo-aerostatico`** — «¿Cómo vuela un globo sin motor?» · *Al final verás:* sus primeros pasajeros: una oveja, un pato y un gallo · Aire caliente, menos denso; para girar cambian de altura. · 🇫🇷 Francia
@@ -264,14 +264,14 @@ _Fenómenos muy visuales y poco explicados en español. Varios son de Latinoamé
 - **`salto-angel`** — «¿Una cascada que no cae?» · *Al final verás:* su altura real · 979 m; en sequía el agua llega abajo como niebla. · 🇻🇪 Venezuela
 - **`perito-moreno`** — «¿Por qué este glaciar se rompe?» · *Al final verás:* cada cuánto pasa · Avanza sobre el lago, forma un puente de hielo y colapsa. · 🇦🇷 Argentina
 - **`dunas-cantan`** — «¿Por qué esta duna canta?» · *Al final verás:* la duna que «brama» en Chile · Las avalanchas de arena vibran a frecuencias graves. · 🇨🇱 Chile · 🇲🇦 Marruecos · 🇨🇳 China
-- ⭐ **`piedras-navegantes`** — «¿Quién mueve estas piedras?» · *Al final verás:* cómo lo resolvieron en 2014 · Placas finas de hielo y viento suave en el Valle de la Muerte. · 🇺🇸 EE. UU.
+- ✅ ⭐ **`piedras-navegantes`** — «¿Quién mueve estas piedras?» · *Al final verás:* cómo lo resolvieron en 2014 · Placas finas de hielo y viento suave en el Valle de la Muerte. · 🇺🇸 EE. UU.
 - **`glaciar-sangra`** — «¿Por qué este glaciar sangra?» · *Al final verás:* la vida escondida debajo · Agua salada con hierro que se oxida al salir. · 🇦🇶 Antártida
 - **`crater-darvaza`** — «¿Por qué arde este cráter?» · *Al final verás:* quién lo encendió · Según la versión más contada, geólogos soviéticos prendieron el gas en los años 70 y nunca se apagó. · 🇹🇲 Turkmenistán
 - **`metano-hielo`** — «¿Burbujas congeladas que arden?» · *Al final verás:* qué pasa si les acercas fuego · Metano atrapado en el hielo del lago Abraham. · 🇨🇦 Canadá
 - **`lago-rosa`** — «¿Por qué este lago es rosa?» · *Al final verás:* si te puedes bañar en él · Algas y bacterias que aman la sal. · 🇦🇺 Australia
 - **`rio-tinto`** — «¿Un río de Marte en España?» · *Al final verás:* por qué lo estudia la NASA · Agua ácida y roja con microbios extremos. · 🇪🇸 España
 - **`bahia-brilla`** — «¿Por qué este mar brilla?» · *Al final verás:* el bicho que enciende la luz · Microalgas que destellan cuando se mueve el agua. · 🇵🇷 Puerto Rico
-- **`fuego-azul`** — «¿Por qué este volcán arde azul?» · *Al final verás:* los mineros que trabajan ahí · Azufre que se quema al salir; volcán Kawah Ijen. · 🇮🇩 Indonesia
+- ✅ **`fuego-azul`** — «¿Por qué este volcán arde azul?» · *Al final verás:* los mineros que trabajan ahí · Azufre que se quema al salir; volcán Kawah Ijen. · 🇮🇩 Indonesia
 - **`geiser`** — «¿Por qué el géiser explota?» · *Al final verás:* de dónde viene la palabra · Agua sobrecalentada bajo presión; «geysir» es islandés. · 🇮🇸 Islandia
 - **`lencois`** — «¿Lagunas entre dunas de arena?» · *Al final verás:* los peces que aparecen · La lluvia se queda encima de una roca impermeable. · 🇧🇷 Brasil
 - **`everest-crece`** — «¿El Everest sigue creciendo?» · *Al final verás:* el río que lo empuja hacia arriba · Unos milímetros al año por el choque de la placa India. · 🇳🇵 Nepal
@@ -283,7 +283,7 @@ _Fenómenos muy visuales y poco explicados en español. Varios son de Latinoamé
 - **`tunel-azul`** — «¿Por qué el túnel es azul?» · *Al final verás:* el sueño al volante · Lærdal, 24,5 km: cuevas de luz cada 6 km para no dormirse. · 🇳🇴 Noruega
 - **`espejos-pueblo`** — «¿Un pueblo iluminado con espejos?» · *Al final verás:* el pueblo de Italia que lo hizo primero · Rjukan refleja el sol con espejos gigantes en la montaña. · 🇳🇴 Noruega · 🇮🇹 Italia
 - **`pueblos-blancos`** — «¿Por qué estos pueblos son blancos?» · *Al final verás:* cuántos grados ahorra la cal · La cal refleja el sol. · 🇪🇸 España · 🇬🇷 Grecia
-- ⭐ **`estaciones-colombia`** — «¿Por qué Colombia no tiene estaciones?» · *Al final verás:* los pisos térmicos · Cerca del ecuador el sol llega casi igual todo el año: el clima depende de la altura. · 🇨🇴 Colombia
+- ✅ ⭐ **`estaciones-colombia`** — «¿Por qué Colombia no tiene estaciones?» · *Al final verás:* los pisos térmicos · Cerca del ecuador el sol llega casi igual todo el año: el clima depende de la altura. · 🇨🇴 Colombia
 - **`el-nino`** — «¿Por qué se llama El Niño?» · *Al final verás:* lo que le hace a tu clima · Pescadores peruanos notaban agua caliente cerca de Navidad. · 🇵🇪 Perú
 - **`terremoto-chile`** — «¿El terremoto más fuerte jamás medido?» · *Al final verás:* el tsunami que cruzó el Pacífico · Valdivia, 1960: magnitud 9,5. · 🇨🇱 Chile
 - **`yakhchal`** — «¿Hacer hielo en el desierto?» · *Al final verás:* cómo lo guardaban todo el verano · Los persas lo hacían y lo guardaban en domos de barro (yakhchal). · 🇮🇷 Irán
@@ -325,7 +325,7 @@ _La planta carnívora fue de lo más visto (1.662 vistas, 44 %). Animales con un
 - **`arbol-40-frutas`** — «¿Un árbol con 40 frutas?» · *Al final verás:* cómo se injerta · Sam Van Aken injertó 40 variedades en un solo árbol. · 🇺🇸 EE. UU.
 - **`monarca`** — «¿Cómo llegan a México sin mapa?» · *Al final verás:* la generación Matusalén · Viajan unos 4.000 km hasta bosques que nunca vieron. · 🇲🇽 México · 🇨🇦 Canadá
 - **`ajolote`** — «¿Por qué el ajolote no crece?» · *Al final verás:* lo que puede regenerar · Se queda con su forma de larva toda la vida. · 🇲🇽 México
-- ⭐ **`rana-cristal`** — «¿Cómo se vuelve invisible esta rana?» · *Al final verás:* dónde esconde su sangre · Al dormir guarda casi toda su sangre en el hígado (Science, 2022). · 🇨🇷 Costa Rica
+- ✅ ⭐ **`rana-cristal`** — «¿Cómo se vuelve invisible esta rana?» · *Al final verás:* dónde esconde su sangre · Al dormir guarda casi toda su sangre en el hígado (Science, 2022). · 🇨🇷 Costa Rica
 - **`perezoso`** — «¿Por qué el perezoso baja?» · *Al final verás:* las polillas de su pelo · Baja una vez por semana a hacer sus necesidades. · 🇨🇷 Costa Rica · 🇵🇦 Panamá
 - **`colibri`** — «¿Cómo vuela hacia atrás?» · *Al final verás:* casi muere cada noche · Mueve las alas en forma de 8; de noche entra en letargo. · 🌎 América
 - **`delfin-rosado`** — «¿Por qué este delfín es rosado?» · *Al final verás:* la leyenda del Amazonas · Cicatrices y vasos sanguíneos; los machos son más rosados. · 🇧🇷 Brasil · 🇵🇪 Perú
@@ -392,9 +392,9 @@ _Algo que ves a diario y que tiene una razón inesperada._
 
 _Investigaciones reales y absurdas a primera vista; ya traen el gancho hecho._
 
-- ⭐ **`moneda-51`** — «¿Una moneda al aire es justa?» · *Al final verás:* cómo usarla a tu favor · En 350.757 lanzamientos cayó un 50,8 % del lado con que empezó (Ig Nobel 2024). · 🇳🇱 Países Bajos
-- ⭐ **`wombat-cubos`** — «¿Por qué hace caca cuadrada?» · *Al final verás:* para qué los apila · Su intestino tiene zonas rígidas y blandas que moldean cubos (Ig Nobel 2019). · 🇦🇺 Australia
-- ⭐ **`vacas-cebra`** — «¿Por qué pintan vacas de cebra?» · *Al final verás:* cuántas picaduras se ahorran · Las rayas confunden a las moscas (Japón, Ig Nobel 2025). · 🇯🇵 Japón
+- ✅ ⭐ **`moneda-51`** — «¿Una moneda al aire es justa?» · *Al final verás:* cómo usarla a tu favor · En 350.757 lanzamientos cayó un 50,8 % del lado con que empezó (Ig Nobel 2024). · 🇳🇱 Países Bajos
+- ✅ ⭐ **`wombat-cubos`** — «¿Por qué hace caca cuadrada?» · *Al final verás:* para qué los apila · Su intestino tiene zonas rígidas y blandas que moldean cubos (Ig Nobel 2019). · 🇦🇺 Australia
+- ✅ ⭐ **`vacas-cebra`** — «¿Por qué pintan vacas de cebra?» · *Al final verás:* cuántas picaduras se ahorran · Las rayas confunden a las moscas (Japón, Ig Nobel 2025). · 🇯🇵 Japón
 - **`trucha-muerta`** — «¿Un pez muerto nada contracorriente?» · *Al final verás:* cómo lo consigue · Los remolinos del agua lo empujan (Ig Nobel 2024). · 🇺🇸 EE. UU.
 - **`palomas-misiles`** — «¿Palomas que guiaban misiles?» · *Al final verás:* por qué no las usaron · Proyecto del psicólogo B. F. Skinner en la Segunda Guerra Mundial (Ig Nobel 2024). · 🇺🇸 EE. UU.
 - **`patitos-fila`** — «¿Por qué van en fila?» · *Al final verás:* el último trabaja menos · Surfean la ola que deja su madre (Ig Nobel 2022). · 🇬🇧 Reino Unido

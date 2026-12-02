@@ -239,9 +239,9 @@ export const Grupos: React.FC<{ readonly t0: number }> = ({ t0 }) => {
             ["negras", T.negras2, "#3A3640", 1],
             ["sin pintar", T.sin, "#F2F2F2", 0],
           ].map(([txt, d, col, r], i) => (
-            <g key={i} opacity={aparece(t, d as number)}>
+            <g key={i} opacity={aparece(t, T.compararon + i * 0.2)}>
               <Vaca x={500} y={760 + i * 280} s={0.55} rayas={r as number} colorRaya={col as string} id={`g${i}`} />
-              <Texto x={860} y={790 + i * 280} size={36} color={C.white}>
+              <Texto x={860} y={790 + i * 280} size={36} color={C.white} op={aparece(t, d as number)}>
                 {txt as string}
               </Texto>
             </g>

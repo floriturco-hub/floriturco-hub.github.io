@@ -209,7 +209,7 @@ export const Estudio: React.FC<{ readonly t0: number }> = ({ t0 }) => {
 const Corte: React.FC<{ readonly t: number; readonly marca: number; readonly n: number; readonly seca: number; readonly late: number }> = ({ t, marca, n, seca, late }) => (
   <g>
     {new Array(8).fill(0).map((_, i) => {
-      const a0 = (i / 8) * Math.PI * 2 - Math.PI / 8;
+      const a0 = (i / 8) * Math.PI * 2 + Math.PI / 8;
       const a1 = a0 + Math.PI / 4;
       const rigida = i % 2 === 0;
       const pul = rigida ? 0 : late * 14 * Math.sin(t * 5 + i);
@@ -226,7 +226,7 @@ const Corte: React.FC<{ readonly t: number; readonly marca: number; readonly n: 
         />
       );
     })}
-    <path d={superelipse(540, 1000, 220, n)} fill={seca > 0.5 ? "#5A3A1E" : CACA} transform={`rotate(45 540 1000)`} />
+    <path d={superelipse(540, 1000, 220, n)} fill={seca > 0.5 ? "#5A3A1E" : CACA} />
   </g>
 );
 
@@ -302,11 +302,14 @@ export const Apila: React.FC<{ readonly t0: number }> = ({ t0 }) => {
     <>
       <Lienzo zoom={interpolate(t, [T.y3, T.fin + 0.5], [1, 1.08])}>
         {/* roca */}
-        <g opacity={aparece(t, T.rocas)}>
+        <g opacity={aparece(t, T.y3)}>
           <path d="M 120 1400 Q 140 1160 330 1130 Q 520 1120 560 1400 Z" fill="#7A7480" />
-          <Cubo x={300} y={1100} s={1.3} />
-          <Cubo x={400} y={1110} s={1.3} />
+          <Cubo x={300} y={1100} s={1.3} op={aparece(t, T.rocas)} />
+          <Cubo x={400} y={1110} s={1.3} op={aparece(t, T.rocas + 0.2)} />
         </g>
+        <Texto x={540} y={600} size={48} color={C.yellow} op={aparece(t, T.y3) * (1 - aparece(t, T.territorio - 0.3))}>
+          ¿para qué?
+        </Texto>
         {/* tronco */}
         <g opacity={aparece(t, T.troncos)}>
           <rect x={600} y={1270} width={380} height={120} rx={60} fill="#7A5030" />

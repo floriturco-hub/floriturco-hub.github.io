@@ -1,0 +1,15 @@
+TITULO: ¿Cómo sabe tu app de mapas que hay tráfico? 🗺️🚗
+DESCRIP:
+Abres el mapa y la avenida aparece en rojo… pero no hay cámaras en cada calle. ¿Cómo lo sabe? 😨
+
+La clave eres tú. Los celulares con la ubicación activada envían, de forma anónima, dónde están y qué tan rápido se mueven.
+
+Si en una avenida cientos de teléfonos van despacio, el mapa la pinta de rojo; si van rápido, de verde. Además, compara con lo que pasa normalmente en esa calle a esa hora para calcular cuánto tardarás.
+
+En 2020, el artista Simon Weckert llevó 99 celulares en un carrito, caminando despacio por una calle vacía de Berlín… y el mapa marcó un atasco en rojo.
+
+🗺️ ¡El tráfico lo dibujan los celulares de todos!
+
+⚡ En Frecuencia 0, explicamos la ciencia y la tecnología que usas cada día.
+
+#Trafico #Mapas #GPS #Tecnologia #Ciencia #Curiosidades #Frecuencia0

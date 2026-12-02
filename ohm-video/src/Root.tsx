@@ -43,6 +43,8 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { MapsTrafico, DURACION_MAPS_TRAFICO_S } from "./mapstrafico/MapsTrafico";
+import { PuertaOlvido, DURACION_PUERTA_OLVIDO_S } from "./puertaolvido/PuertaOlvido";
 import { FuegoAzul, DURACION_FUEGO_AZUL_S } from "./fuegoazul/FuegoAzul";
 import { VacasCebra, DURACION_VACAS_CEBRA_S } from "./vacascebra/VacasCebra";
 import { WombatCubos, DURACION_WOMBAT_S } from "./wombat/WombatCubos";
@@ -2664,6 +2666,22 @@ export const RemotionRoot: React.FC = () => {
         id="FuegoAzul"
         component={FuegoAzul}
         durationInFrames={Math.round(DURACION_FUEGO_AZUL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PuertaOlvido"
+        component={PuertaOlvido}
+        durationInFrames={Math.round(DURACION_PUERTA_OLVIDO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MapsTrafico"
+        component={MapsTrafico}
+        durationInFrames={Math.round(DURACION_MAPS_TRAFICO_S * 30)}
         fps={30}
         width={1080}
         height={1920}

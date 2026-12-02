@@ -268,7 +268,7 @@ export const Ruido: React.FC<{ readonly t0: number }> = ({ t0 }) => {
     <>
       <Lienzo zoom={interpolate(t, [T.ademas, T.jugo2], [1, 1.05])}>
         {/* motor */}
-        <g transform="translate(540 820)" opacity={aparece(t, T.ruido)}>
+        <g transform="translate(540 820)" opacity={aparece(t, T.ademas)}>
           <ellipse cx={0} cy={0} rx={200} ry={170} fill="#C8CED8" />
           <ellipse cx={0} cy={0} rx={160} ry={136} fill="#2A2F3A" />
           <g transform={`rotate(${t * 900})`}>

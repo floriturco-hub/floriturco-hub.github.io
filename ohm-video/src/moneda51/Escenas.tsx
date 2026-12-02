@@ -240,7 +240,7 @@ export const Truco: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <Moneda x={560} y={1230} giro={0} inc={0} r={90} />
         <g opacity={aparece(t, T.fijate)}>
           <circle cx={560} cy={1230} r={130} fill="none" stroke={C.cyan} strokeWidth={8} strokeDasharray="20 12" filter="url(#brillo)" />
-          <Texto x={540} y={960} size={40} color={C.cyan}>
+          <Texto x={540} y={1060} size={40} color={C.cyan}>
             fíjate cómo empieza
           </Texto>
         </g>

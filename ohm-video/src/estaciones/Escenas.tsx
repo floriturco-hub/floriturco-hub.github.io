@@ -173,7 +173,7 @@ export const Inclinada: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <SolIcono x={540} y={1040} r={70} />
         {Math.sin(a) >= 0 ? <Tierra x={ex} y={ey} r={90} sol={haciaSol} /> : null}
         <Texto x={540} y={620} size={44} color={C.white} op={aparece(t, T.inclinada)}>
-          {`eje inclinado ${INCL}°`}
+          eje inclinado 23,4°
         </Texto>
         <Texto x={540} y={1340} size={38} color={C.yellow} op={aparece(t, T.hemisferio)}>
           {norte ? "verano en el norte" : "verano en el sur"}
@@ -280,7 +280,7 @@ export const Pisos: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           {[-60, -20, 20, 60].map((a) => (
             <path key={a} d="M 200 1300 q 30 -10 60 20" stroke="#3DBE6A" strokeWidth={10} fill="none" transform={`rotate(${a} 200 1300)`} />
           ))}
-          <Texto x={880} y={1360} size={40} color="#FFB04A">
+          <Texto x={560} y={1400} size={40} color={C.white}>
             costa ~30 °C
           </Texto>
         </g>
@@ -288,12 +288,12 @@ export const Pisos: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           {[0, 1, 2, 3].map((i) => (
             <rect key={i} x={480 + i * 34} y={830 - (i % 2) * 30} width={28} height={70 + (i % 2) * 30} fill="#E9EEF5" />
           ))}
-          <Texto x={880} y={860} size={40} color="#9FE09A">
+          <Texto x={680} y={850} size={36} color="#9FE09A" anchor="start">
             Bogotá ~14 °C
           </Texto>
         </g>
         <g opacity={aparece(t, T.paramos)}>
-          <Texto x={880} y={680} size={40} color="#BFE8FF">
+          <Texto x={630} y={690} size={36} color="#BFE8FF" anchor="start">
             páramo &lt;10 °C
           </Texto>
         </g>

@@ -198,6 +198,13 @@ export const Teorias: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <Texto x={540} y={600} size={44} color={C.white} op={aparece(t, T.decadas)}>
           décadas sin verlas moverse
         </Texto>
+        {/* nadie las vio: ojo tachado */}
+        <g opacity={aparece(t, T.decadas) * (1 - aparece(t, T.vientos - 0.4))}>
+          <path d="M 300 1030 Q 540 820 780 1030 Q 540 1240 300 1030 Z" fill="#E9EEF5" />
+          <circle cx={540} cy={1030} r={90} fill="#5A8AC8" />
+          <circle cx={540} cy={1030} r={44} fill="#0E0B22" />
+          <Cruz x={540} y={1030} s={150} op={aparece(t, T.nadie)} />
+        </g>
         <Texto x={540} y={680} size={36} color={C.yellow} op={aparece(t, T.teorias)}>
           teorías de todo tipo:
         </Texto>
@@ -329,6 +336,7 @@ export const Hielo: React.FC<{ readonly t0: number }> = ({ t0 }) => {
     <>
       <Lienzo zoom={interpolate(t, [T.por, T.placas2], [1, 1.05])}>
         <Suelo noche={1 - amanece} agua={0.8} />
+        <Rastros p={0.35} />
         <circle cx={180} cy={980 - 260 * amanece} r={80} fill="#FFC23A" filter="url(#brillo)" opacity={amanece} />
         <g opacity={1 - roto}>
           <rect x={-60} y={1000} width={1200} height={520} fill="#E6F7FF" opacity={0.55} />

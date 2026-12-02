@@ -65,9 +65,9 @@ const Llama: React.FC<{ readonly x: number; readonly y: number; readonly s?: num
 // Paredes del cráter
 const Crater: React.FC<{ readonly roja?: number }> = ({ roja = 0 }) => (
   <g>
-    <path d="M -60 760 L 120 640 L 240 700 L 360 600 L 420 900 L 200 1100 L -60 1200 Z" fill="#15121E" />
-    <path d="M 1140 740 L 980 620 L 860 690 L 720 600 L 660 880 L 900 1100 L 1140 1180 Z" fill="#15121E" />
-    <path d="M -60 1200 L 200 1100 L 540 1150 L 900 1100 L 1140 1180 L 1140 1520 L -60 1520 Z" fill="#1E1A28" />
+    <path d="M -60 760 L 120 640 L 240 700 L 360 600 L 420 900 L 200 1100 L -60 1200 Z" fill="#2A2238" />
+    <path d="M 1140 740 L 980 620 L 860 690 L 720 600 L 660 880 L 900 1100 L 1140 1180 Z" fill="#2A2238" />
+    <path d="M -60 1200 L 200 1100 L 540 1150 L 900 1100 L 1140 1180 L 1140 1520 L -60 1520 Z" fill="#332B42" />
     <path d="M 200 1100 L 540 1150 L 900 1100" stroke="#2E2838" strokeWidth={6} fill="none" />
     <rect x={-60} y={1100} width={1200} height={420} fill="#FF5A2A" opacity={roja * 0.12} />
   </g>
@@ -96,7 +96,7 @@ const Rio: React.FC<{ readonly t: number; readonly p: number }> = ({ t, p }) => 
   <g filter="url(#brillo)">
     <path d={RIO} fill="none" stroke="#1F5FB8" strokeWidth={50} strokeLinecap="round" pathLength={1} strokeDasharray={`${p} 1`} opacity={0.8} />
     <path d={RIO} fill="none" stroke={AZUL} strokeWidth={28} strokeLinecap="round" pathLength={1} strokeDasharray={`${p} 1`} />
-    <path d={RIO} fill="none" stroke="#DFF8FF" strokeWidth={6} strokeDasharray="20 30" strokeDashoffset={-t * 120} opacity={p > 0.05 ? 0.9 : 0} />
+    <path d={RIO} fill="none" stroke="#DFF8FF" strokeWidth={6} strokeDasharray="20 30" strokeDashoffset={-t * 120} opacity={interpolate(p, [0.9, 1], [0, 0.9], clamp)} />
   </g>
 );
 
@@ -155,7 +155,7 @@ export const Bucle: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <Crater />
         <Llamas t={t} />
         <Rio t={t} p={1} />
-        <Persona x={200} y={1120} s={0.7} color="#3A3448" op={aparece(t, T.mineros)} />
+        <Persona x={200} y={1120} s={0.7} color="#6A6088" op={aparece(t, T.mineros)} />
         <BucleAbierto t={t} d={T.final} hasta={T.no} texto="los mineros que trabajan ahí: al final" />
       </Lienzo>
     </>
@@ -284,7 +284,7 @@ const Minero: React.FC<{ readonly x: number; readonly y: number; readonly s?: nu
   const paso = Math.sin(t * 4 + fase) * 6;
   return (
     <g transform={`translate(${x} ${y + Math.abs(paso)}) scale(${s})`}>
-      <Persona x={0} y={0} s={1} color="#4A4458" />
+      <Persona x={0} y={0} s={1} color="#8A80A8" />
       <line x1={-150} y1={-110} x2={150} y2={-110} stroke="#8A6A4A" strokeWidth={10} strokeLinecap="round" />
       {[-150, 150].map((dx) => (
         <g key={dx}>
@@ -313,7 +313,7 @@ export const Mineros: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         })}
         <g opacity={aparece(t, T.cientos)}>
           {[0, 1, 2, 3].map((i) => (
-            <Persona key={i} x={160 + i * 70} y={1040 - i * 40} s={0.35} color="#3A3448" />
+            <Persona key={i} x={160 + i * 70} y={1040 - i * 40} s={0.35} color="#6A6088" />
           ))}
         </g>
         <g opacity={aparece(t, T.espalda - 0.3)}>

@@ -237,7 +237,7 @@ export const Higado: React.FC<{ readonly t0: number }> = ({ t0 }) => {
     <>
       <Lienzo zoom={interpolate(t, [T.donde, T.al], [1, 1.05])}>
         {/* hígado ampliado */}
-        <g transform="translate(540 1020)" opacity={aparece(t, T.higado)}>
+        <g transform="translate(540 1020)" opacity={aparece(t, T.donde)}>
           <path d="M -300 -40 C -260 -200 160 -220 300 -100 C 360 -40 300 120 140 160 C -60 210 -320 140 -300 -40 Z" fill="#8A3A3A" />
           <defs>
             <clipPath id="hig">
@@ -254,6 +254,9 @@ export const Higado: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           <path d="M -300 -40 C -260 -200 160 -220 300 -100 C 360 -40 300 120 140 160 C -60 210 -320 140 -300 -40 Z" fill="none" stroke="#E9F0FF" strokeWidth={22} opacity={esp} filter="url(#brillo)" />
           <path d="M -200 -120 Q -40 -190 120 -150" stroke="#FFFFFF" strokeWidth={14} fill="none" opacity={esp * 0.8} strokeLinecap="round" />
         </g>
+        <Texto x={540} y={600} size={48} color={C.yellow} op={aparece(t, T.donde) * (1 - aparece(t, T.higado - 0.3))}>
+          ¿dónde los guarda?
+        </Texto>
         <Texto x={540} y={600} size={48} color={C.white} op={aparece(t, T.higado)}>
           en el hígado
         </Texto>
