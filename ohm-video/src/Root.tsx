@@ -43,6 +43,17 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { BulboBarco, DURACION_BULBO_BARCO_S } from "./bulbo/BulboBarco";
+import { EstelaAvion, DURACION_ESTELA_AVION_S } from "./estela/EstelaAvion";
+import { RelojArena, DURACION_RELOJ_ARENA_S } from "./relojarena/RelojArena";
+import { TintaElectronica, DURACION_TINTA_ELECTRONICA_S } from "./tintae/TintaElectronica";
+import { Acelerometro, DURACION_ACELEROMETRO_S } from "./acelerometro/Acelerometro";
+import { FaceId, DURACION_FACE_ID_S } from "./faceid/FaceId";
+import { AzulAntiguo, DURACION_AZUL_ANTIGUO_S } from "./azulantiguo/AzulAntiguo";
+import { Pareidolia, DURACION_PAREIDOLIA_S } from "./pareidolia/Pareidolia";
+import { ColorMagenta, DURACION_COLOR_MAGENTA_S } from "./magenta/ColorMagenta";
+import { Vantablack, DURACION_VANTABLACK_S } from "./vantablack/Vantablack";
+import { LunaEnorme, DURACION_LUNA_ENORME_S } from "./lunaenorme/LunaEnorme";
 import { VerBajoAgua, DURACION_VER_BAJO_AGUA_S } from "./verbajoagua/VerBajoAgua";
 import { RascarPicor, DURACION_RASCAR_PICOR_S } from "./rascar/RascarPicor";
 import { VozManana, DURACION_VOZ_MANANA_S } from "./vozmanana/VozManana";
@@ -3609,6 +3620,94 @@ export const RemotionRoot: React.FC = () => {
         id="VerBajoAgua"
         component={VerBajoAgua}
         durationInFrames={Math.round(DURACION_VER_BAJO_AGUA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LunaEnorme"
+        component={LunaEnorme}
+        durationInFrames={Math.round(DURACION_LUNA_ENORME_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Vantablack"
+        component={Vantablack}
+        durationInFrames={Math.round(DURACION_VANTABLACK_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ColorMagenta"
+        component={ColorMagenta}
+        durationInFrames={Math.round(DURACION_COLOR_MAGENTA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Pareidolia"
+        component={Pareidolia}
+        durationInFrames={Math.round(DURACION_PAREIDOLIA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AzulAntiguo"
+        component={AzulAntiguo}
+        durationInFrames={Math.round(DURACION_AZUL_ANTIGUO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FaceId"
+        component={FaceId}
+        durationInFrames={Math.round(DURACION_FACE_ID_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Acelerometro"
+        component={Acelerometro}
+        durationInFrames={Math.round(DURACION_ACELEROMETRO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TintaElectronica"
+        component={TintaElectronica}
+        durationInFrames={Math.round(DURACION_TINTA_ELECTRONICA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RelojArena"
+        component={RelojArena}
+        durationInFrames={Math.round(DURACION_RELOJ_ARENA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EstelaAvion"
+        component={EstelaAvion}
+        durationInFrames={Math.round(DURACION_ESTELA_AVION_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BulboBarco"
+        component={BulboBarco}
+        durationInFrames={Math.round(DURACION_BULBO_BARCO_S * 30)}
         fps={30}
         width={1080}
         height={1920}
