@@ -115,7 +115,7 @@ export const Comet: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <Avion x={540} y={1050} s={1.05} cuadradas />
         <g opacity={aparece(t, T.cuadradas2)}>
           <circle cx={295} cy={1035} r={70} fill="none" stroke={C.yellow} strokeWidth={6} />
-          <Texto x={295} y={935} size={34} color={C.yellow}>
+          <Texto x={430} y={935} size={34} color={C.yellow}>
             casi cuadradas
           </Texto>
         </g>
