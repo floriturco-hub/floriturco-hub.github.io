@@ -218,6 +218,9 @@ export const Evitar: React.FC<{ readonly t0: number }> = ({ t0 }) => {
             un poco de jabón
           </Texto>
         </g>
+        <Texto x={540} y={700} size={48} color="#2A1A0A" op={aparece(t, T.como2) * (1 - aparece(t, T.pareja - 0.3))}>
+          ¿cómo evitarlo?
+        </Texto>
         <Visto x={540} y={1360} s={50} op={aparece(t, T.pareja)} />
         <Texto x={540} y={700} size={40} color="#2A1A0A" op={aparece(t, T.pareja)}>
           la mancha queda pareja

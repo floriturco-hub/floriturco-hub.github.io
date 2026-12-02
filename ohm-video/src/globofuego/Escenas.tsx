@@ -65,7 +65,7 @@ const Globo: React.FC<{ readonly x: number; readonly y: number; readonly s?: num
     <ellipse cx={0} cy={170} rx={60 * hollin} ry={20 * hollin} fill="#1A1A1A" opacity={0.8} />
     <ellipse cx={-60} cy={-90} rx={30} ry={50} fill="#FFFFFF" opacity={0.35} transform="rotate(-20 -60 -90)" />
     <path d="M -12 -180 L 12 -180 L 0 -200 Z" fill={GLOBO} />
-    <line x1={0} y1={-200} x2={0} y2={-330} stroke="#C8CED8" strokeWidth={3} />
+    <line x1={0} y1={-200} x2={0} y2={-228} stroke="#C8CED8" strokeWidth={3} />
   </g>
 );
 

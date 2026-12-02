@@ -213,6 +213,9 @@ export const Salvar: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           <path d="M 180 640 L 380 640 L 360 760 L 200 760 Z" fill="#E8D888" />
           <path d={`M 340 760 Q 400 ${860 + 10 * Math.sin(t * 6)} 460 960`} stroke="#E8D888" strokeWidth={14} fill="none" strokeLinecap="round" />
         </g>
+        <Texto x={540} y={700} size={48} color={C.yellow} op={aparece(t, T.como2) * (1 - aparece(t, T.cortada - 0.3))}>
+          ¿cómo salvarla?
+        </Texto>
         <Texto x={540} y={1440} size={40} color={C.cyan} op={aparece(t, T.batir)}>
           poco a poco, sin dejar de batir
         </Texto>
