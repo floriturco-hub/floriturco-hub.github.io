@@ -39,9 +39,9 @@ const TIERRA = "#8A7A5A";
 // Muralla serpenteando sobre montañas (ancho visible 0..1)
 const Muralla: React.FC<{ readonly visible?: number; readonly grosor?: number }> = ({ visible = 1, grosor = 18 }) => (
   <g opacity={visible}>
-    <path d="M -40 1180 C 120 1080 220 1240 380 1130 C 520 1040 620 1200 780 1110 C 900 1040 1000 1150 1140 1080" fill="none" stroke="#9A8A6A" strokeWidth={grosor} strokeLinecap="round" />
+    <path d="M -40 1180 C 120 1080 220 1240 380 1130 C 520 1040 620 1200 780 1110 C 900 1040 1000 1150 1140 1080" fill="none" stroke="#B8A880" strokeWidth={grosor} strokeLinecap="round" />
     {[60, 300, 560, 820, 1040].map((x, i) => (
-      <rect key={x} x={x - grosor} y={1110 + (i % 2 ? 30 : -10) - grosor * 1.6} width={grosor * 2} height={grosor * 2} fill="#9A8A6A" />
+      <rect key={x} x={x - grosor} y={1110 + (i % 2 ? 30 : -10) - grosor * 1.6} width={grosor * 2} height={grosor * 2} fill="#B8A880" />
     ))}
   </g>
 );
@@ -187,7 +187,7 @@ export const Yang: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.astronauta2, T.la2], [1, 1.05])}>
-        <Cifra x={540} y={700} texto="2003" sub="Yang Liwei, primer astronauta de China" op={aparece(t, T.yang - 0.3)} color={C.yellow} w={760} />
+        <Cifra x={540} y={700} texto="2003" sub="Yang Liwei, primer astronauta de China" op={aparece(t, T.astronauta2 + 0.2)} color={C.yellow} w={760} />
         <g transform="translate(540 1080)" opacity={aparece(t, T.yang)}>
           <path d="M -120 120 Q -140 -60 0 -120 Q 140 -60 120 120 Z" fill="#E9EEF5" />
           <circle cx={0} cy={-10} r={60} fill="#3A6AA8" />
