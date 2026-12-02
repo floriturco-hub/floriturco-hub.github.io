@@ -77,7 +77,7 @@ _Tu mejor formato: los mitos sobre objetos y productos cotidianos tuvieron 47 % 
 - ✅ ⭐ **`wasabi-falso`** — «¿Has comido wasabi de verdad?» · *Al final verás:* por qué pica en la nariz y el chile no · Casi todo el «wasabi» es rábano picante con mostaza y colorante; el real pierde el picor unos 15 minutos después de rallarlo. · 🇯🇵 Japón
 - ✅ **`surimi-cangrejo`** — «¿Este cangrejo es de verdad?» · *Al final verás:* el país que lo inventó en 1974 · Es pasta de pescado blanco moldeada y pintada: el kanikama japonés. · 🇯🇵 Japón
 - ✅ **`vainilla-cara`** — «¿Por qué la vainilla cuesta tanto?» · *Al final verás:* el niño de 12 años que cambió su historia · Es una orquídea de México; fuera de allí no tenía quién la polinizara hasta que Edmond Albius inventó la polinización a mano (isla Reunión, 1841). · 🇲🇽 México · 🇷🇪 Reunión
-- **`castor-fresa`** — «¿Tu helado viene de un castor?» · *Al final verás:* si es verdad o mito (casi nunca) · El castóreo existe como saborizante, pero es carísimo y su uso es mínimo. Mito viral en inglés. · 🇺🇸 viral en EE. UU.
+- ✅ **`castor-fresa`** — «¿Tu helado viene de un castor?» · *Al final verás:* si es verdad o mito (casi nunca) · El castóreo existe como saborizante, pero es carísimo y su uso es mínimo. Mito viral en inglés. · 🇺🇸 viral en EE. UU.
 - ✅ **`queso-celulosa`** — «¿Tu queso rallado lleva madera?» · *Al final verás:* si es peligroso · Lleva celulosa como antiaglomerante, segura: evita que se apelmace. · 🇺🇸 EE. UU.
 - ✅ **`descafeinado`** — «¿El descafeinado no tiene cafeína?» · *Al final verás:* cómo se la quitan hoy (con CO₂) · Le quitan alrededor del 97 %; el primer método, en Alemania en 1906, usaba benceno. · 🇩🇪 Alemania
 - ✅ **`cerrar-apps`** — «¿Cerrar apps ahorra batería?» · *Al final verás:* lo que respondió Apple · Apple y Google dicen que no: reabrirlas desde cero gasta más. · 🇺🇸 EE. UU.
@@ -86,23 +86,23 @@ _Tu mejor formato: los mitos sobre objetos y productos cotidianos tuvieron 47 % 
 - ✅ **`salmon-tenido`** — «¿El salmón de granja es gris?» · *Al final verás:* el catálogo de colores que eligen los productores · Sin astaxantina en el pienso su carne sería grisácea. Chile es el segundo productor del mundo. · 🇨🇱 Chile · 🇳🇴 Noruega
 - ✅ **`precio-999`** — «¿Por qué todo cuesta 9,99?» · *Al final verás:* el experimento que lo demuestra · El cerebro lee primero el dígito de la izquierda: 9,99 «parece» 9. · 🌍
 - ✅ **`casino-reloj`** — «¿Dónde están los relojes del casino?» · *Al final verás:* el truco de la alfombra · Sin relojes ni ventanas se pierde la noción del tiempo. · 🇺🇸 Las Vegas
-- **`carne-roja`** — «¿Por qué esta carne es roja?» · *Al final verás:* por qué por dentro está morada · La mioglobina se pone roja con el oxígeno; algunos empaques usan atmósfera modificada. · 🌍
+- ✅ **`carne-roja`** — «¿Por qué esta carne es roja?» · *Al final verás:* por qué por dentro está morada · La mioglobina se pone roja con el oxígeno; algunos empaques usan atmósfera modificada. · 🌍
 - ✅ **`apio-calorias`** — «¿El apio tiene calorías negativas?» · *Al final verás:* cuánto gastas al masticarlo · No: digerirlo gasta menos energía de la que aporta. · 🌍
 - ✅ **`espinaca-hierro`** — «¿La espinaca te da fuerza?» · *Al final verás:* el mito del mito (la coma decimal) · Tiene hierro, pero se absorbe poco; la famosa historia de la coma mal puesta también es falsa. · 🇩🇪 Alemania · 🇺🇸 EE. UU.
 - ✅ ⭐ **`zanahoria-vista`** — «¿La zanahoria mejora la vista?» · *Al final verás:* el arma secreta que escondía el mito · Reino Unido difundió el mito en la Segunda Guerra Mundial para ocultar que sus pilotos usaban radar. · 🇬🇧 Reino Unido
 - ✅ **`chicle-tragado`** — «¿Tragar chicle dura siete años?» · *Al final verás:* cuánto tarda de verdad · La goma no se digiere, pero sale en pocos días. · 🌍
 - ✅ **`aranas-dormir`** — «¿Te tragas arañas dormido?» · *Al final verás:* de dónde salió el dato falso · Tu respiración y tus vibraciones las alejan. · 🌍
-- **`cerebro-diez`** — «¿Solo usas el 10 %?» · *Al final verás:* qué parte trabaja mientras duermes · Los escáneres muestran actividad en todo el cerebro. · 🌍
+- ✅ **`cerebro-diez`** — «¿Solo usas el 10 %?» · *Al final verás:* qué parte trabaja mientras duermes · Los escáneres muestran actividad en todo el cerebro. · 🌍
 - ✅ **`afeitar-pelo`** — «¿Afeitarte hace crecer más pelo?» · *Al final verás:* por qué se siente más grueso · La punta cortada queda roma, no más gruesa. · 🌍
-- **`leer-oscuras`** — «¿Leer a oscuras daña tus ojos?» · *Al final verás:* qué pasa de verdad · Cansa la vista, pero no la daña. · 🌍
+- ✅ **`leer-oscuras`** — «¿Leer a oscuras daña tus ojos?» · *Al final verás:* qué pasa de verdad · Cansa la vista, pero no la daña. · 🌍
 - ✅ **`pez-memoria`** — «¿Un pez olvida en 3 segundos?» · *Al final verás:* el pez que aprendió un truco · Los peces dorados recuerdan durante meses. · 🌍
 - ✅ **`toro-rojo`** — «¿Al toro le enfurece el rojo?» · *Al final verás:* qué ve el toro de verdad · Casi no distingue el rojo: ataca el movimiento de la muleta. · 🇪🇸 España · 🇲🇽 México
 - ✅ **`rayo-dos-veces`** — «¿Un rayo nunca cae dos veces?» · *Al final verás:* el hombre al que le cayeron siete · El Empire State recibe unos 20 rayos al año; Roy Sullivan sobrevivió a siete. · 🇺🇸 EE. UU.
-- **`unas-muerto`** — «¿Las uñas crecen tras morir?» · *Al final verás:* qué pasa realmente · La piel se seca y se retrae, y las uñas parecen más largas. · 🌍
+- ✅ **`unas-muerto`** — «¿Las uñas crecen tras morir?» · *Al final verás:* qué pasa realmente · La piel se seca y se retrae, y las uñas parecen más largas. · 🌍
 - ✅ **`moneda-rascacielos`** — «¿Una moneda desde lo alto mata?» · *Al final verás:* a qué velocidad llega al suelo · El aire la frena: llega a unas decenas de km/h. · 🇺🇸 EE. UU.
-- **`sonambulo`** — «¿Despertar a un sonámbulo es peligroso?» · *Al final verás:* qué hacer si te encuentras uno · El mito no es cierto, pero se desorienta: mejor guiarlo a la cama. · 🌍
+- ✅ **`sonambulo`** — «¿Despertar a un sonámbulo es peligroso?» · *Al final verás:* qué hacer si te encuentras uno · El mito no es cierto, pero se desorienta: mejor guiarlo a la cama. · 🌍
 - ✅ ⭐ **`inodoro-aerosol`** — «¿Bajar la tapa importa?» · *Al final verás:* el video con láser verde · Al jalar la cadena sube una nube de gotitas hasta 1,5 m en 8 segundos (Universidad de Colorado, 2022). · 🇺🇸 EE. UU.
-- **`perros-color`** — «¿Tu perro ve en gris?» · *Al final verás:* el color que confunden con el pasto · Ven azules y amarillos. · 🌍
+- ✅ **`perros-color`** — «¿Tu perro ve en gris?» · *Al final verás:* el color que confunden con el pasto · Ven azules y amarillos. · 🌍
 - ✅ **`murcielagos-ciegos`** — «¿Los murciélagos son ciegos?» · *Al final verás:* el murciélago que ve mejor que tú de noche · Todos ven; muchos además usan el eco. · 🌍
 - ✅ **`camello-joroba`** — «¿La joroba guarda agua?» · *Al final verás:* cuánta agua bebe de un trago · La joroba es grasa. · 🌍
 - ✅ **`avestruz-cabeza`** — «¿El avestruz esconde la cabeza?» · *Al final verás:* qué hace en realidad · Baja la cabeza para voltear sus huevos en el nido. · 🌍
@@ -127,7 +127,7 @@ _El único experimento mental publicado (el agujero que atraviesa la Tierra) ret
 - ✅ **`ascensor-cae`** — «¿Saltar te salva del ascensor?» · *Al final verás:* lo que sí funcionaría · Saltar no sirve; los ascensores tienen frenos de emergencia desde 1854 (Otis). · 🇺🇸 EE. UU.
 - ✅ **`reactor-nadar`** — «¿Puedes nadar en un reactor?» · *Al final verás:* por qué brilla azul · El agua de la piscina frena la radiación; el brillo es radiación de Cherenkov. Inspirado en xkcd. · 🌍 xkcd (inglés)
 - ✅ **`mosquitos-extintos`** — «¿Y si acabamos con los mosquitos?» · *Al final verás:* lo que hicieron en Medellín · En vez de matarlos, sueltan mosquitos con la bacteria Wolbachia, que frena el dengue. · 🇨🇴 Colombia
-- **`sin-dormir`** — «¿Cuánto aguantas sin dormir?» · *Al final verás:* el récord de 11 días · Randy Gardner estuvo 264 horas despierto en 1964. · 🇺🇸 EE. UU.
+- ✅ **`sin-dormir`** — «¿Cuánto aguantas sin dormir?» · *Al final verás:* el récord de 11 días · Randy Gardner estuvo 264 horas despierto en 1964. · 🇺🇸 EE. UU.
 - ✅ ⭐ **`bala-aire`** — «¿Adónde va una bala al aire?» · *Al final verás:* por qué en Año Nuevo es peligroso · Cae a velocidades que pueden matar, sobre todo si se disparó inclinada. · 🇲🇽 México · 🇵🇷 Puerto Rico
 - ✅ **`huracan-bomba`** — «¿Por qué no bombardean un huracán?» · *Al final verás:* cuánta energía libera un huracán · Libera la energía de una gran bomba nuclear cada 20 minutos, según la NOAA. · 🇺🇸 EE. UU.
 - ✅ **`volcan-basura`** — «¿Por qué no tirarla al volcán?» · *Al final verás:* qué haría el volcán con la basura · Casi no hay lagos de lava abiertos, y la basura podría provocar explosiones. · 🌍
@@ -160,9 +160,9 @@ _Los fenómenos que el espectador puede comprobar en su cocina retuvieron bien: 
 - ✅ **`pina-gelatina`** — «¿Por qué no cuaja con piña?» · *Al final verás:* por qué la de lata sí funciona · La bromelina rompe la gelatina; la piña de lata está cocida. · 🌍
 - ✅ **`caramelo-chispas`** — «¿Por qué este caramelo hace chispas?» · *Al final verás:* cómo verlo en casa · Triboluminiscencia: al romper cristales de azúcar sale luz. · 🇺🇸 EE. UU.
 - ✅ **`aluminio-lado`** — «¿Importa el lado brillante?» · *Al final verás:* por qué tiene dos caras · Es por cómo se fabrica; casi no cambia nada. · 🌍
-- **`teflon-pegado`** — «¿Cómo se pega el teflón?» · *Al final verás:* el descubrimiento por accidente · Se raspa el metal y se ponen capas de base; se descubrió por error en 1938. · 🇺🇸 EE. UU.
+- ✅ **`teflon-pegado`** — «¿Cómo se pega el teflón?» · *Al final verás:* el descubrimiento por accidente · Se raspa el metal y se ponen capas de base; se descubrió por error en 1938. · 🇺🇸 EE. UU.
 - ✅ **`sal-hervir`** — «¿La sal hace hervir antes?» · *Al final verás:* por qué burbujea al echarla · Sube el punto de ebullición, pero casi nada. · 🌍
-- **`baguette-cortes`** — «¿Por qué la baguette tiene cortes?» · *Al final verás:* qué pasa si no los haces · Guían por dónde se abre el pan al crecer en el horno. · 🇫🇷 Francia
+- ✅ **`baguette-cortes`** — «¿Por qué la baguette tiene cortes?» · *Al final verás:* qué pasa si no los haces · Guían por dónde se abre el pan al crecer en el horno. · 🇫🇷 Francia
 - ✅ **`botijo-frio`** — «¿Cómo enfría el botijo?» · *Al final verás:* la versión de la India · El agua que rezuma por la arcilla se evapora y le roba calor; en India se usa la matka. · 🇪🇸 España · 🇮🇳 India
 
 ### D. Tu cuerpo hace cosas raras (27)
@@ -172,30 +172,30 @@ _Experiencias que todos han vivido: tu voz en los audios 41 %, ganas de orinar a
 - ✅ ⭐ **`ciclo-nasal`** — «¿Por qué se tapa un lado?» · *Al final verás:* cada cuántas horas cambia de lado · El ciclo nasal alterna los lados cada pocas horas, aunque casi nunca lo notas. · 🌍
 - ✅ **`hueso-risa`** — «¿Por qué el codo da calambre?» · *Al final verás:* no es un hueso · Es el nervio cubital, que pasa casi sin protección. · 🌍
 - ✅ ⭐ **`puerta-olvido`** — «¿Por qué olvidas tras una puerta?» · *Al final verás:* el truco para recordar · El cerebro archiva «escenas» al cambiar de cuarto (Universidad de Notre Dame, 2011). · 🇺🇸 EE. UU.
-- **`vibracion-fantasma`** — «¿Sentiste vibrar el celular?» · *Al final verás:* cuánta gente lo vive · La mayoría de los encuestados: el cerebro interpreta roces como avisos. · 🌍
-- **`flato-correr`** — «¿Qué es este dolor al correr?» · *Al final verás:* cómo quitarlo · Aún no se sabe del todo: la hipótesis principal es la irritación de la membrana del abdomen. · 🌍
+- ✅ **`vibracion-fantasma`** — «¿Sentiste vibrar el celular?» · *Al final verás:* cuánta gente lo vive · La mayoría de los encuestados: el cerebro interpreta roces como avisos. · 🌍
+- ✅ **`flato-correr`** — «¿Qué es este dolor al correr?» · *Al final verás:* cómo quitarlo · Aún no se sabe del todo: la hipótesis principal es la irritación de la membrana del abdomen. · 🌍
 - ✅ **`cerebro-congelado`** — «¿Por qué el helado duele?» · *Al final verás:* el truco de la lengua · El frío en el paladar contrae y dilata vasos sanguíneos de golpe. · 🌍
-- **`bostezo-contagio`** — «¿Por qué te contagian el bostezo?» · *Al final verás:* los perros también · Se relaciona con la empatía: los perros bostezan al ver bostezar a sus dueños. · 🇯🇵 tema clásico del «zatsugaku» japonés
-- **`deja-vu`** — «¿Ya viviste este momento?» · *Al final verás:* cómo lo provocan en laboratorio · La memoria «reconoce» algo sin saber de dónde. · 🇬🇧 Reino Unido
-- **`olor-casa`** — «¿Por qué no hueles tu casa?» · *Al final verás:* cómo «resetear» la nariz · El olfato deja de avisar de lo que no cambia. · 🌍
+- ✅ **`bostezo-contagio`** — «¿Por qué te contagian el bostezo?» · *Al final verás:* los perros también · Se relaciona con la empatía: los perros bostezan al ver bostezar a sus dueños. · 🇯🇵 tema clásico del «zatsugaku» japonés
+- ✅ **`deja-vu`** — «¿Ya viviste este momento?» · *Al final verás:* cómo lo provocan en laboratorio · La memoria «reconoce» algo sin saber de dónde. · 🇬🇧 Reino Unido
+- ✅ **`olor-casa`** — «¿Por qué no hueles tu casa?» · *Al final verás:* cómo «resetear» la nariz · El olfato deja de avisar de lo que no cambia. · 🌍
 - ✅ ⭐ **`punto-ciego`** — «¿Tienes un agujero en la vista?» · *Al final verás:* la prueba en pantalla · Donde sale el nervio óptico no hay sensores de luz; el cerebro rellena el hueco. · 🌍
-- **`cancion-pegada`** — «¿Por qué no sale esta canción?» · *Al final verás:* el truco del chicle · Masticar chicle reduce las canciones pegadas (Universidad de Reading, 2015). · 🇬🇧 Reino Unido
-- **`tiempo-vuela`** — «¿Por qué el tiempo vuela?» · *Al final verás:* cómo hacer que dure más · Con la edad hay menos novedades que recordar. · 🌍
+- ✅ **`cancion-pegada`** — «¿Por qué no sale esta canción?» · *Al final verás:* el truco del chicle · Masticar chicle reduce las canciones pegadas (Universidad de Reading, 2015). · 🇬🇧 Reino Unido
+- ✅ **`tiempo-vuela`** — «¿Por qué el tiempo vuela?» · *Al final verás:* cómo hacer que dure más · Con la edad hay menos novedades que recordar. · 🌍
 - ⭐ ~~`pasta-jugo`~~ (repetida: ya existe `jugo-naranja`) — «¿Por qué el jugo sabe horrible?» · *Al final verás:* la pasta de dientes que no lo hace · El laurilsulfato de la pasta apaga el sabor dulce y realza el amargo. · 🌍
 - ✅ **`menta-fria`** — «¿Por qué la menta es fría?» · *Al final verás:* por qué el agua después se siente helada · El mentol activa el mismo sensor que el frío. · 🌍
 - **`esparrago-orina`** — «¿Por qué huele así tu orina?» · *Al final verás:* no todos pueden olerlo · Los espárragos generan compuestos de azufre. · 🌍
 - **`remolacha-orina`** — «¿Por qué tu orina salió rosa?» · *Al final verás:* qué tiene que ver con el hierro · Le pasa a cerca de 1 de cada 10 personas después de comer remolacha. · 🌍
-- **`unas-dominante`** — «¿Por qué crece más esta uña?» · *Al final verás:* el médico que midió su uña 35 años · Crecen más rápido en la mano dominante y en verano; William Bean ganó el Ig Nobel 2025 por medir la suya. · 🇺🇸 EE. UU.
+- ✅ **`unas-dominante`** — «¿Por qué crece más esta uña?» · *Al final verás:* el médico que midió su uña 35 años · Crecen más rápido en la mano dominante y en verano; William Bean ganó el Ig Nobel 2025 por medir la suya. · 🇺🇸 EE. UU.
 - ✅ **`lengua-poste`** — «¿Por qué la lengua se pega?» · *Al final verás:* cómo despegarla · El metal helado roba el calor y la saliva se congela al instante. · 🇺🇸 EE. UU. · 🇷🇺 Rusia
-- **`hipo`** — «¿Por qué te da hipo?» · *Al final verás:* el truco con más evidencia · Es un espasmo del diafragma; una pajilla especial lo cortó en 9 de cada 10 casos (estudio de 2021). · 🌍
+- ✅ **`hipo`** — «¿Por qué te da hipo?» · *Al final verás:* el truco con más evidencia · Es un espasmo del diafragma; una pajilla especial lo cortó en 9 de cada 10 casos (estudio de 2021). · 🌍
 - **`ojos-bebes`** — «¿Los bebés nacen con ojos azules?» · *Al final verás:* con qué color nace la mayoría · En un estudio en EE. UU., la mayoría nació con ojos cafés; los claros pueden oscurecerse durante el primer año. · 🌍
 - ✅ **`venas-azules`** — «¿Por qué tus venas son azules?» · *Al final verás:* el color real de tu sangre · La piel absorbe el rojo y deja pasar el azul; la sangre siempre es roja. · 🌍
-- **`piel-gallina`** — «¿Para qué sirve erizarse?» · *Al final verás:* lo que hace con tu pelo · Es un resto de cuando teníamos pelaje; esos músculos también activan el crecimiento del pelo. · 🇯🇵 zatsugaku japonés · 🇺🇸 Harvard
-- **`hambre-enojo`** — «¿Por qué el hambre te enoja?» · *Al final verás:* el estudio que lo midió · Con hambre sube la irritación (estudio en Austria, 2022). · 🇦🇹 Austria
-- **`voz-manana`** — «¿Por qué amaneces con otra voz?» · *Al final verás:* cómo recuperarla rápido · Las cuerdas vocales se hinchan mientras duermes. · 🌍
+- ✅ **`piel-gallina`** — «¿Para qué sirve erizarse?» · *Al final verás:* lo que hace con tu pelo · Es un resto de cuando teníamos pelaje; esos músculos también activan el crecimiento del pelo. · 🇯🇵 zatsugaku japonés · 🇺🇸 Harvard
+- ✅ **`hambre-enojo`** — «¿Por qué el hambre te enoja?» · *Al final verás:* el estudio que lo midió · Con hambre sube la irritación (estudio en Austria, 2022). · 🇦🇹 Austria
+- ✅ **`voz-manana`** — «¿Por qué amaneces con otra voz?» · *Al final verás:* cómo recuperarla rápido · Las cuerdas vocales se hinchan mientras duermes. · 🌍
 - ✅ **`olor-lluvia`** — «¿Por qué huele así la lluvia?» · *Al final verás:* tu nariz es más fina que la de un tiburón para esto · La geosmina se detecta en partes por billón; el nombre «petricor» se acuñó en Australia en 1964. · 🇦🇺 Australia
-- **`rascar-picor`** — «¿Por qué rascarte da más picor?» · *Al final verás:* cómo cortar el ciclo · Rascarse libera serotonina, que aviva el picor. · 🌍
-- **`ver-bajo-agua`** — «¿Por qué ves borroso nadando?» · *Al final verás:* los niños de Tailandia que ven nítido · El ojo pierde su poder de enfoque dentro del agua; los niños moken entrenan sus pupilas. · 🇹🇭 Tailandia
+- ✅ **`rascar-picor`** — «¿Por qué rascarte da más picor?» · *Al final verás:* cómo cortar el ciclo · Rascarse libera serotonina, que aviva el picor. · 🌍
+- ✅ **`ver-bajo-agua`** — «¿Por qué ves borroso nadando?» · *Al final verás:* los niños de Tailandia que ven nítido · El ojo pierde su poder de enfoque dentro del agua; los niños moken entrenan sus pupilas. · 🇹🇭 Tailandia
 
 ### E. Ilusiones y percepción (12)
 
@@ -203,15 +203,15 @@ _El espejo que invierte izquierda y derecha retuvo 41 %. Las ilusiones invitan a
 
 - **`mesas-iguales`** — «¿Estas mesas son iguales?» · *Al final verás:* las medimos en pantalla · Ilusión de Roger Shepard (1990). · 🇺🇸 EE. UU.
 - **`efecto-mcgurk`** — «¿Qué sílaba escuchas?» · *Al final verás:* cierra los ojos y cambia · Efecto McGurk (1976). Requiere animar unos labios sincronizados. · 🇬🇧 Reino Unido
-- **`color-magenta`** — «¿Este color existe?» · *Al final verás:* dónde está en el arcoíris (no está) · El cerebro lo inventa al mezclar rojo y azul. · 🌍
+- ✅ **`color-magenta`** — «¿Este color existe?» · *Al final verás:* dónde está en el arcoíris (no está) · El cerebro lo inventa al mezclar rojo y azul. · 🌍
 - **`vestido-azul`** — «¿Azul o blanco?» · *Al final verás:* qué tiene que ver tu horario de sueño · Depende de qué luz asume tu cerebro; los madrugadores lo ven más blanco y dorado. · 🏴 Escocia
-- **`luna-enorme`** — «¿Por qué la Luna sale enorme?» · *Al final verás:* la prueba con una moneda · Mide lo mismo arriba y en el horizonte: es una ilusión. · 🌍
-- **`negro-vantablack`** — «¿Este es el negro más negro?» · *Al final verás:* el artista que lo prohibió a los demás · Absorbe el 99,9 % de la luz; Anish Kapoor tiene su exclusiva artística. · 🇬🇧 Reino Unido
+- ✅ **`luna-enorme`** — «¿Por qué la Luna sale enorme?» · *Al final verás:* la prueba con una moneda · Mide lo mismo arriba y en el horizonte: es una ilusión. · 🌍
+- ✅ **`negro-vantablack`** — «¿Este es el negro más negro?» · *Al final verás:* el artista que lo prohibió a los demás · Absorbe el 99,9 % de la luz; Anish Kapoor tiene su exclusiva artística. · 🇬🇧 Reino Unido
 - **`oir-temperatura`** — «¿Puedes oír si quema?» · *Al final verás:* haz la prueba · El agua caliente suena distinto al servirse. · 🌍
 - **`tono-jovenes`** — «¿Escuchas este pitido?» · *Al final verás:* a qué edad dejas de oírlo · Con los años perdemos los agudos; en Reino Unido se usó para ahuyentar adolescentes. Comprobar que el tono sobrevive la compresión de YouTube. · 🇬🇧 Reino Unido
 - **`pared-mueve`** — «¿Por qué la pared se mueve?» · *Al final verás:* mira la espiral 30 segundos · Efecto de movimiento posterior, descrito en la cascada de Foyers (Escocia, 1834). · 🏴 Escocia
-- **`azul-antiguo`** — «¿Los antiguos veían el azul?» · *Al final verás:* el único pueblo que tenía palabra · Homero llamaba al mar «color vino»; los egipcios sí tenían azul. · 🇬🇷 Grecia · 🇪🇬 Egipto
-- **`pareidolia`** — «¿Por qué ves caras en todo?» · *Al final verás:* tu cerebro ve caras antes que palabras · Una zona del cerebro se especializa en detectar caras. · 🌍
+- ✅ **`azul-antiguo`** — «¿Los antiguos veían el azul?» · *Al final verás:* el único pueblo que tenía palabra · Homero llamaba al mar «color vino»; los egipcios sí tenían azul. · 🇬🇷 Grecia · 🇪🇬 Egipto
+- ✅ **`pareidolia`** — «¿Por qué ves caras en todo?» · *Al final verás:* tu cerebro ve caras antes que palabras · Una zona del cerebro se especializa en detectar caras. · 🌍
 - **`efecto-mandela`** — «¿Pikachu tiene la cola negra?» · *Al final verás:* por qué recuerdas mal lo mismo que otros · Falsos recuerdos compartidos. · 🌍
 
 ### F. Mecanismos ocultos, sin chips (31)
@@ -219,74 +219,74 @@ _El espejo que invierte izquierda y derecha retuvo 41 %. Las ilusiones invitan a
 _«¿Cómo sabe X…?» funciona cuando el objeto es cotidiano y la respuesta sorprende: plancha vieja 42 %, planta carnívora 44 %, máquina expendedora 37 %._
 
 - ✅ **`cremallera`** — «¿Cómo cierra un cierre?» · *Al final verás:* la empresa japonesa que fabrica casi la mitad · Los dientes encajan como un rompecabezas guiados por la corredera; YKK. · 🇯🇵 Japón
-- **`velcro`** — «¿Cómo se pega el velcro?» · *Al final verás:* el paseo con perro que lo inspiró · Ganchos y lazos; George de Mestral copió a los cardos (Suiza, 1941). · 🇨🇭 Suiza
-- **`termo-calor`** — «¿Cómo guarda el calor un termo?» · *Al final verás:* el mismo truco que una nave espacial · Vacío y paredes de espejo; James Dewar, 1892. · 🏴 Escocia
-- **`face-id`** — «¿Cómo te reconoce a oscuras?» · *Al final verás:* los puntos que ve tu cámara · Proyecta más de 30.000 puntos infrarrojos sobre tu cara. · 🇺🇸 EE. UU.
-- **`acelerometro`** — «¿Cómo sabe tu celular cuándo giras?» · *Al final verás:* un peine microscópico · Piezas de silicio que se mueven y cambian la carga eléctrica. · 🌍
+- ✅ **`velcro`** — «¿Cómo se pega el velcro?» · *Al final verás:* el paseo con perro que lo inspiró · Ganchos y lazos; George de Mestral copió a los cardos (Suiza, 1941). · 🇨🇭 Suiza
+- ✅ **`termo-calor`** — «¿Cómo guarda el calor un termo?» · *Al final verás:* el mismo truco que una nave espacial · Vacío y paredes de espejo; James Dewar, 1892. · 🏴 Escocia
+- ✅ **`face-id`** — «¿Cómo te reconoce a oscuras?» · *Al final verás:* los puntos que ve tu cámara · Proyecta más de 30.000 puntos infrarrojos sobre tu cara. · 🇺🇸 EE. UU.
+- ✅ **`acelerometro`** — «¿Cómo sabe tu celular cuándo giras?» · *Al final verás:* un peine microscópico · Piezas de silicio que se mueven y cambian la carga eléctrica. · 🌍
 - ✅ ⭐ **`maps-trafico`** — «¿Cómo sabe Maps que hay tráfico?» · *Al final verás:* el artista que creó un atasco con 99 celulares · Usa la velocidad de los celulares en la vía; Simon Weckert lo engañó en Berlín en 2020. · 🇩🇪 Alemania
 - ✅ **`semaforo-sensor`** — «¿Cómo sabe el semáforo que llegaste?» · *Al final verás:* por qué a veces las motos no lo activan · Una espira de cable bajo el asfalto detecta el metal del auto. · 🇺🇸 EE. UU.
-- **`codigo-barras`** — «¿Qué dicen estas rayas?» · *Al final verás:* el primer producto escaneado (un chicle) · Su inventor se inspiró en el código Morse dibujado en la arena; primer escaneo: Ohio, 1974. · 🇺🇸 EE. UU.
-- **`tinta-electronica`** — «¿Por qué esta pantalla no cansa?» · *Al final verás:* por qué no tiene luz propia · Microcápsulas con partículas blancas y negras. · 🇺🇸 EE. UU.
-- **`reloj-arena`** — «¿Por qué la arena no acelera?» · *Al final verás:* los silos que explotan · La arena cae igual sin importar cuánta haya encima. · 🌍
-- **`dron-gira`** — «¿Cómo gira un dron sin timón?» · *Al final verás:* las hélices que giran al revés · Dos hélices giran en un sentido y dos en el otro. · 🌍
+- ✅ **`codigo-barras`** — «¿Qué dicen estas rayas?» · *Al final verás:* el primer producto escaneado (un chicle) · Su inventor se inspiró en el código Morse dibujado en la arena; primer escaneo: Ohio, 1974. · 🇺🇸 EE. UU.
+- ✅ **`tinta-electronica`** — «¿Por qué esta pantalla no cansa?» · *Al final verás:* por qué no tiene luz propia · Microcápsulas con partículas blancas y negras. · 🇺🇸 EE. UU.
+- ✅ **`reloj-arena`** — «¿Por qué la arena no acelera?» · *Al final verás:* los silos que explotan · La arena cae igual sin importar cuánta haya encima. · 🌍
+- ✅ **`dron-gira`** — «¿Cómo gira un dron sin timón?» · *Al final verás:* las hélices que giran al revés · Dos hélices giran en un sentido y dos en el otro. · 🌍
 - ✅ ⭐ **`arrocera`** — «¿Cómo sabe la arrocera cuándo parar?» · *Al final verás:* el imán que se apaga a 103 °C · Cuando se acaba el agua la olla pasa de 100 °C y un imán pierde su fuerza; Toshiba, 1955. Mismo tipo que la plancha (42 %). · 🇯🇵 Japón
-- **`caja-negra`** — «¿La caja negra es naranja?» · *Al final verás:* lo que aguanta · Resiste 3.400 G y 1.100 °C. · ✈️ aviación
+- ✅ **`caja-negra`** — «¿La caja negra es naranja?» · *Al final verás:* lo que aguanta · Resiste 3.400 G y 1.100 °C. · ✈️ aviación
 - ✅ **`ventanas-avion`** — «¿Por qué no hay ventanas cuadradas?» · *Al final verás:* el agujerito de la ventana · El avión británico Comet (1954) se rompía por las esquinas. · 🇬🇧 Reino Unido
-- **`estela-avion`** — «¿Qué son estas rayas blancas?» · *Al final verás:* por qué unas duran horas · Vapor del motor que se congela; duran si el aire está húmedo. · ✈️ aviación
+- ✅ **`estela-avion`** — «¿Qué son estas rayas blancas?» · *Al final verás:* por qué unas duran horas · Vapor del motor que se congela; duran si el aire está húmedo. · ✈️ aviación
 - ✅ ⭐ **`tomate-avion`** — «¿El avión cambia los sabores?» · *Al final verás:* el jugo que sí mejora · El aire seco y la baja presión apagan la sal y el dulce un 30 %; el ruido realza el umami (estudio para Lufthansa). · 🇩🇪 Alemania
-- **`bulbo-barco`** — «¿Para qué es esta bola?» · *Al final verás:* cuánto combustible ahorra · Crea una ola que cancela la ola de la proa. · 🌍
-- **`balasto-vias`** — «¿Por qué las vías tienen piedras?» · *Al final verás:* las vías que no las llevan · Reparten el peso, drenan el agua y fijan las traviesas. · 🌍
-- **`globo-aerostatico`** — «¿Cómo vuela un globo sin motor?» · *Al final verás:* sus primeros pasajeros: una oveja, un pato y un gallo · Aire caliente, menos denso; para girar cambian de altura. · 🇫🇷 Francia
-- **`luces-avion`** — «¿Por qué apagan las luces?» · *Al final verás:* lo que ganan tus ojos · Para que tus ojos estén listos si hay que evacuar. · ✈️ aviación
+- ✅ **`bulbo-barco`** — «¿Para qué es esta bola?» · *Al final verás:* cuánto combustible ahorra · Crea una ola que cancela la ola de la proa. · 🌍
+- ✅ **`balasto-vias`** — «¿Por qué las vías tienen piedras?» · *Al final verás:* las vías que no las llevan · Reparten el peso, drenan el agua y fijan las traviesas. · 🌍
+- ✅ **`globo-aerostatico`** — «¿Cómo vuela un globo sin motor?» · *Al final verás:* sus primeros pasajeros: una oveja, un pato y un gallo · Aire caliente, menos denso; para girar cambian de altura. · 🇫🇷 Francia
+- ✅ **`luces-avion`** — «¿Por qué apagan las luces?» · *Al final verás:* lo que ganan tus ojos · Para que tus ojos estén listos si hay que evacuar. · ✈️ aviación
 - ✅ **`lata-concava`** — «¿Por qué la lata es cóncava?» · *Al final verás:* cuánto aluminio ahorra · Aguanta la presión con menos metal. · 🌍
-- **`candado-agujero`** — «¿Para qué es este agujerito?» · *Al final verás:* qué pasa en invierno sin él · Drena el agua y deja lubricar el candado. · 🌍
-- **`ventilador-dormir`** — «¿Dormir con ventilador es peligroso?» · *Al final verás:* el mito de Corea del Sur · No enfría el aire, te enfría a ti; en Corea circula el mito de la «muerte por ventilador». · 🇰🇷 Corea del Sur
-- **`cables-enredan`** — «¿Por qué se enredan los cables?» · *Al final verás:* a partir de qué largo siempre pasa · Un experimento de 2007 hizo nudos en segundos dentro de una caja giratoria. · 🇺🇸 EE. UU.
-- **`lana-encoge`** — «¿Por qué se encoge el suéter?» · *Al final verás:* cómo recuperarlo · Las fibras tienen escamas que se traban con el calor y el roce. · 🌍
-- **`agua-oxigenada`** — «¿Por qué hace espuma la herida?» · *Al final verás:* por qué los médicos ya no la usan · Una enzima de tus células la rompe en oxígeno. · 🌍
-- **`cerillo`** — «¿Cómo enciende un cerillo?» · *Al final verás:* por qué solo prende en su caja · El fósforo rojo está en la tira de la caja; Suecia, 1844. Idea de un short de Jamy (Francia). · 🇸🇪 Suecia · 🇫🇷 Jamy
-- **`origami-espacio`** — «¿Cómo cabe en un cohete?» · *Al final verás:* el doblez japonés que se abre de un tirón · El pliegue Miura permite desplegar paneles gigantes. · 🇯🇵 Japón
-- **`lapiz-espacio`** — «¿Los rusos usaban lápiz?» · *Al final verás:* la pluma que no pagó la NASA · El mito de los millones es falso: la pluma la financió una empresa y los lápices eran peligrosos. · 🇺🇸 EE. UU. · 🇷🇺 Rusia
+- ✅ **`candado-agujero`** — «¿Para qué es este agujerito?» · *Al final verás:* qué pasa en invierno sin él · Drena el agua y deja lubricar el candado. · 🌍
+- ✅ **`ventilador-dormir`** — «¿Dormir con ventilador es peligroso?» · *Al final verás:* el mito de Corea del Sur · No enfría el aire, te enfría a ti; en Corea circula el mito de la «muerte por ventilador». · 🇰🇷 Corea del Sur
+- ✅ **`cables-enredan`** — «¿Por qué se enredan los cables?» · *Al final verás:* a partir de qué largo siempre pasa · Un experimento de 2007 hizo nudos en segundos dentro de una caja giratoria. · 🇺🇸 EE. UU.
+- ✅ **`lana-encoge`** — «¿Por qué se encoge el suéter?» · *Al final verás:* cómo recuperarlo · Las fibras tienen escamas que se traban con el calor y el roce. · 🌍
+- ✅ **`agua-oxigenada`** — «¿Por qué hace espuma la herida?» · *Al final verás:* por qué los médicos ya no la usan · Una enzima de tus células la rompe en oxígeno. · 🌍
+- ✅ **`cerillo`** — «¿Cómo enciende un cerillo?» · *Al final verás:* por qué solo prende en su caja · El fósforo rojo está en la tira de la caja; Suecia, 1844. Idea de un short de Jamy (Francia). · 🇸🇪 Suecia · 🇫🇷 Jamy
+- ✅ **`origami-espacio`** — «¿Cómo cabe en un cohete?» · *Al final verás:* el doblez japonés que se abre de un tirón · El pliegue Miura permite desplegar paneles gigantes. · 🇯🇵 Japón
+- ✅ **`lapiz-espacio`** — «¿Los rusos usaban lápiz?» · *Al final verás:* la pluma que no pagó la NASA · El mito de los millones es falso: la pluma la financió una empresa y los lápices eran peligrosos. · 🇺🇸 EE. UU. · 🇷🇺 Rusia
 - **`olor-nuevo`** — «¿A qué huele un auto nuevo?» · *Al final verás:* el país donde lo odian · Compuestos de plásticos y pegamentos; en China muchos compradores lo rechazan. · 🇨🇳 China
-- **`libro-viejo`** — «¿A qué huele un libro viejo?» · *Al final verás:* el olor a vainilla · El papel se degrada y libera vainillina. · 🇬🇧 Reino Unido
+- ✅ **`libro-viejo`** — «¿A qué huele un libro viejo?» · *Al final verás:* el olor a vainilla · El papel se degrada y libera vainillina. · 🇬🇧 Reino Unido
 
 ### G. Lugares asombrosos de otros países (34)
 
 _Fenómenos muy visuales y poco explicados en español. Varios son de Latinoamérica, la región de casi todo tu público._
 
-- **`cano-cristales`** — «¿Por qué este río es rojo?» · *Al final verás:* en qué meses se ve · Una planta acuática se pone roja de junio a noviembre; Meta, Colombia. · 🇨🇴 Colombia
+- ✅ **`cano-cristales`** — «¿Por qué este río es rojo?» · *Al final verás:* en qué meses se ve · Una planta acuática se pone roja de junio a noviembre; Meta, Colombia. · 🇨🇴 Colombia
 - ✅ **`catatumbo`** — «¿Dónde caen rayos todas las noches?» · *Al final verás:* el récord Guinness · Unas 260 noches al año sobre el lago de Maracaibo. · 🇻🇪 Venezuela
-- **`uyuni-espejo`** — «¿Un salar que es espejo?» · *Al final verás:* los satélites que lo usan · Es tan plano que una capa de agua lo vuelve espejo; sirve para calibrar satélites. · 🇧🇴 Bolivia
-- **`pororoca`** — «¿Una ola que sube el río?» · *Al final verás:* los surfistas que la corren kilómetros · La marea entra en el Amazonas como una pared de agua. · 🇧🇷 Brasil
+- ✅ **`uyuni-espejo`** — «¿Un salar que es espejo?» · *Al final verás:* los satélites que lo usan · Es tan plano que una capa de agua lo vuelve espejo; sirve para calibrar satélites. · 🇧🇴 Bolivia
+- ✅ **`pororoca`** — «¿Una ola que sube el río?» · *Al final verás:* los surfistas que la corren kilómetros · La marea entra en el Amazonas como una pared de agua. · 🇧🇷 Brasil
 - **`cenote-rio`** — «¿Un río dentro del agua?» · *Al final verás:* qué es esa «niebla» · Una capa de agua salada bajo la dulce y una nube de sulfuro. · 🇲🇽 México
-- **`atrapanieblas`** — «¿Agua sacada de la niebla?» · *Al final verás:* el pueblo que vive de esto · Mallas en el desierto de Atacama atrapan la camanchaca. · 🇨🇱 Chile
+- ✅ **`atrapanieblas`** — «¿Agua sacada de la niebla?» · *Al final verás:* el pueblo que vive de esto · Mallas en el desierto de Atacama atrapan la camanchaca. · 🇨🇱 Chile
 - **`desierto-florido`** — «¿Flores en el desierto más seco?» · *Al final verás:* cada cuántos años pasa · Tras lluvias raras brotan semillas que esperaban años. · 🇨🇱 Chile
-- **`salto-angel`** — «¿Una cascada que no cae?» · *Al final verás:* su altura real · 979 m; en sequía el agua llega abajo como niebla. · 🇻🇪 Venezuela
-- **`perito-moreno`** — «¿Por qué este glaciar se rompe?» · *Al final verás:* cada cuánto pasa · Avanza sobre el lago, forma un puente de hielo y colapsa. · 🇦🇷 Argentina
-- **`dunas-cantan`** — «¿Por qué esta duna canta?» · *Al final verás:* la duna que «brama» en Chile · Las avalanchas de arena vibran a frecuencias graves. · 🇨🇱 Chile · 🇲🇦 Marruecos · 🇨🇳 China
+- ✅ **`salto-angel`** — «¿Una cascada que no cae?» · *Al final verás:* su altura real · 979 m; en sequía el agua llega abajo como niebla. · 🇻🇪 Venezuela
+- ✅ **`perito-moreno`** — «¿Por qué este glaciar se rompe?» · *Al final verás:* cada cuánto pasa · Avanza sobre el lago, forma un puente de hielo y colapsa. · 🇦🇷 Argentina
+- ✅ **`dunas-cantan`** — «¿Por qué esta duna canta?» · *Al final verás:* la duna que «brama» en Chile · Las avalanchas de arena vibran a frecuencias graves. · 🇨🇱 Chile · 🇲🇦 Marruecos · 🇨🇳 China
 - ✅ ⭐ **`piedras-navegantes`** — «¿Quién mueve estas piedras?» · *Al final verás:* cómo lo resolvieron en 2014 · Placas finas de hielo y viento suave en el Valle de la Muerte. · 🇺🇸 EE. UU.
-- **`glaciar-sangra`** — «¿Por qué este glaciar sangra?» · *Al final verás:* la vida escondida debajo · Agua salada con hierro que se oxida al salir. · 🇦🇶 Antártida
-- **`crater-darvaza`** — «¿Por qué arde este cráter?» · *Al final verás:* quién lo encendió · Según la versión más contada, geólogos soviéticos prendieron el gas en los años 70 y nunca se apagó. · 🇹🇲 Turkmenistán
+- ✅ **`glaciar-sangra`** — «¿Por qué este glaciar sangra?» · *Al final verás:* la vida escondida debajo · Agua salada con hierro que se oxida al salir. · 🇦🇶 Antártida
+- ✅ **`crater-darvaza`** — «¿Por qué arde este cráter?» · *Al final verás:* quién lo encendió · Según la versión más contada, geólogos soviéticos prendieron el gas en los años 70 y nunca se apagó. · 🇹🇲 Turkmenistán
 - **`metano-hielo`** — «¿Burbujas congeladas que arden?» · *Al final verás:* qué pasa si les acercas fuego · Metano atrapado en el hielo del lago Abraham. · 🇨🇦 Canadá
 - **`lago-rosa`** — «¿Por qué este lago es rosa?» · *Al final verás:* si te puedes bañar en él · Algas y bacterias que aman la sal. · 🇦🇺 Australia
 - **`rio-tinto`** — «¿Un río de Marte en España?» · *Al final verás:* por qué lo estudia la NASA · Agua ácida y roja con microbios extremos. · 🇪🇸 España
-- **`bahia-brilla`** — «¿Por qué este mar brilla?» · *Al final verás:* el bicho que enciende la luz · Microalgas que destellan cuando se mueve el agua. · 🇵🇷 Puerto Rico
+- ✅ **`bahia-brilla`** — «¿Por qué este mar brilla?» · *Al final verás:* el bicho que enciende la luz · Microalgas que destellan cuando se mueve el agua. · 🇵🇷 Puerto Rico
 - ✅ **`fuego-azul`** — «¿Por qué este volcán arde azul?» · *Al final verás:* los mineros que trabajan ahí · Azufre que se quema al salir; volcán Kawah Ijen. · 🇮🇩 Indonesia
-- **`geiser`** — «¿Por qué el géiser explota?» · *Al final verás:* de dónde viene la palabra · Agua sobrecalentada bajo presión; «geysir» es islandés. · 🇮🇸 Islandia
+- ✅ **`geiser`** — «¿Por qué el géiser explota?» · *Al final verás:* de dónde viene la palabra · Agua sobrecalentada bajo presión; «geysir» es islandés. · 🇮🇸 Islandia
 - **`lencois`** — «¿Lagunas entre dunas de arena?» · *Al final verás:* los peces que aparecen · La lluvia se queda encima de una roca impermeable. · 🇧🇷 Brasil
-- **`everest-crece`** — «¿El Everest sigue creciendo?» · *Al final verás:* el río que lo empuja hacia arriba · Unos milímetros al año por el choque de la placa India. · 🇳🇵 Nepal
-- **`sahara-verde`** — «¿El Sahara era verde?» · *Al final verás:* cuándo volverá a serlo · Hace unos 6.000 años, por cambios en la órbita terrestre. · 🌍
-- **`nazare-olas`** — «¿Por qué Nazaré tiene olas gigantes?» · *Al final verás:* el récord de 26 metros · Un cañón submarino concentra las olas. · 🇵🇹 Portugal
-- **`sauna-90`** — «¿Cómo aguantas 90 °C?» · *Al final verás:* por qué el agua a 60 °C sí quema · El aire seco transmite poco calor y el sudor te enfría. · 🇫🇮 Finlandia
-- **`oymyakon`** — «¿Cómo se vive a −67 °C?» · *Al final verás:* los autos que nunca se apagan · El pueblo habitado más frío del mundo. · 🇷🇺 Rusia
+- ✅ **`everest-crece`** — «¿El Everest sigue creciendo?» · *Al final verás:* el río que lo empuja hacia arriba · Unos milímetros al año por el choque de la placa India. · 🇳🇵 Nepal
+- ✅ **`sahara-verde`** — «¿El Sahara era verde?» · *Al final verás:* cuándo volverá a serlo · Hace unos 6.000 años, por cambios en la órbita terrestre. · 🌍
+- ✅ **`nazare-olas`** — «¿Por qué Nazaré tiene olas gigantes?» · *Al final verás:* el récord de 26 metros · Un cañón submarino concentra las olas. · 🇵🇹 Portugal
+- ✅ **`sauna-90`** — «¿Cómo aguantas 90 °C?» · *Al final verás:* por qué el agua a 60 °C sí quema · El aire seco transmite poco calor y el sudor te enfría. · 🇫🇮 Finlandia
+- ✅ **`oymyakon`** — «¿Cómo se vive a −67 °C?» · *Al final verás:* los autos que nunca se apagan · El pueblo habitado más frío del mundo. · 🇷🇺 Rusia
 - **`pan-volcan`** — «¿Pan cocinado por un volcán?» · *Al final verás:* cuántas horas tarda · El hverabrauð se entierra junto a fuentes termales unas 24 horas. · 🇮🇸 Islandia
-- **`tunel-azul`** — «¿Por qué el túnel es azul?» · *Al final verás:* el sueño al volante · Lærdal, 24,5 km: cuevas de luz cada 6 km para no dormirse. · 🇳🇴 Noruega
+- ✅ **`tunel-azul`** — «¿Por qué el túnel es azul?» · *Al final verás:* el sueño al volante · Lærdal, 24,5 km: cuevas de luz cada 6 km para no dormirse. · 🇳🇴 Noruega
 - **`espejos-pueblo`** — «¿Un pueblo iluminado con espejos?» · *Al final verás:* el pueblo de Italia que lo hizo primero · Rjukan refleja el sol con espejos gigantes en la montaña. · 🇳🇴 Noruega · 🇮🇹 Italia
 - **`pueblos-blancos`** — «¿Por qué estos pueblos son blancos?» · *Al final verás:* cuántos grados ahorra la cal · La cal refleja el sol. · 🇪🇸 España · 🇬🇷 Grecia
 - ✅ ⭐ **`estaciones-colombia`** — «¿Por qué Colombia no tiene estaciones?» · *Al final verás:* los pisos térmicos · Cerca del ecuador el sol llega casi igual todo el año: el clima depende de la altura. · 🇨🇴 Colombia
 - **`el-nino`** — «¿Por qué se llama El Niño?» · *Al final verás:* lo que le hace a tu clima · Pescadores peruanos notaban agua caliente cerca de Navidad. · 🇵🇪 Perú
 - **`terremoto-chile`** — «¿El terremoto más fuerte jamás medido?» · *Al final verás:* el tsunami que cruzó el Pacífico · Valdivia, 1960: magnitud 9,5. · 🇨🇱 Chile
-- **`yakhchal`** — «¿Hacer hielo en el desierto?» · *Al final verás:* cómo lo guardaban todo el verano · Los persas lo hacían y lo guardaban en domos de barro (yakhchal). · 🇮🇷 Irán
+- ✅ **`yakhchal`** — «¿Hacer hielo en el desierto?» · *Al final verás:* cómo lo guardaban todo el verano · Los persas lo hacían y lo guardaban en domos de barro (yakhchal). · 🇮🇷 Irán
 - **`torres-viento`** — «¿Aire acondicionado de hace siglos?» · *Al final verás:* la ciudad que aún las usa · Torres de viento (badgir) en Yazd. · 🇮🇷 Irán
 
 ### H. Animales y plantas con superpoderes (38)
@@ -294,28 +294,28 @@ _Fenómenos muy visuales y poco explicados en español. Varios son de Latinoamé
 _La planta carnívora fue de lo más visto (1.662 vistas, 44 %). Animales con un mecanismo que parece imposible._
 
 - **`tortuga-cloaca`** — «¿Respira por el trasero?» · *Al final verás:* los mamíferos que también pueden · Una tortuga australiana saca oxígeno del agua por la cloaca; en Japón probaron algo parecido en ratones (Ig Nobel 2024). · 🇦🇺 Australia · 🇯🇵 Japón
-- **`cigarras-17`** — «¿Por qué esperan 17 años?» · *Al final verás:* el truco de los números primos · Ciclos de 13 y 17 años evitan coincidir con sus depredadores. · 🇺🇸 EE. UU.
-- **`luciernagas-sincronia`** — «¿Por qué parpadean a la vez?» · *Al final verás:* dónde ir a verlo · Algunas especies sincronizan sus destellos. · 🇹🇭 Tailandia · 🇺🇸 EE. UU.
-- **`pulpo-corazones`** — «¿Para qué tres corazones?» · *Al final verás:* por qué prefiere caminar a nadar · Uno se detiene cuando nada; su sangre es azul por el cobre. · 🌍
-- **`jirafa-mareo`** — «¿Por qué no se marea?» · *Al final verás:* sus medias de compresión naturales · Tiene el doble de presión que tú y la piel de las patas muy ajustada. · 🌍
+- ✅ **`cigarras-17`** — «¿Por qué esperan 17 años?» · *Al final verás:* el truco de los números primos · Ciclos de 13 y 17 años evitan coincidir con sus depredadores. · 🇺🇸 EE. UU.
+- ✅ **`luciernagas-sincronia`** — «¿Por qué parpadean a la vez?» · *Al final verás:* dónde ir a verlo · Algunas especies sincronizan sus destellos. · 🇹🇭 Tailandia · 🇺🇸 EE. UU.
+- ✅ **`pulpo-corazones`** — «¿Para qué tres corazones?» · *Al final verás:* por qué prefiere caminar a nadar · Uno se detiene cuando nada; su sangre es azul por el cobre. · 🌍
+- ✅ **`jirafa-mareo`** — «¿Por qué no se marea?» · *Al final verás:* sus medias de compresión naturales · Tiene el doble de presión que tú y la piel de las patas muy ajustada. · 🌍
 - **`hormiga-caida`** — «¿Sobrevive a cualquier caída?» · *Al final verás:* la frase de Haldane sobre el caballo · El aire la frena muchísimo. · 🇬🇧 Reino Unido
-- **`basilisco`** — «¿Cómo corre sobre el agua?» · *Al final verás:* cuántos pasos por segundo · Golpea con fuerza y atrapa aire bajo los pies. · 🇨🇷 Costa Rica · 🇵🇦 Panamá
-- **`tardigrado`** — «¿El animal más resistente?» · *Al final verás:* los que quedaron en la Luna · Sobreviven al vacío y la radiación secándose por completo. · 🌍
-- **`medusa-inmortal`** — «¿Una medusa que no envejece?» · *Al final verás:* cómo vuelve a ser joven · Turritopsis regresa a su fase de pólipo. · 🌍
+- ✅ **`basilisco`** — «¿Cómo corre sobre el agua?» · *Al final verás:* cuántos pasos por segundo · Golpea con fuerza y atrapa aire bajo los pies. · 🇨🇷 Costa Rica · 🇵🇦 Panamá
+- ✅ **`tardigrado`** — «¿El animal más resistente?» · *Al final verás:* los que quedaron en la Luna · Sobreviven al vacío y la radiación secándose por completo. · 🌍
+- ✅ **`medusa-inmortal`** — «¿Una medusa que no envejece?» · *Al final verás:* cómo vuelve a ser joven · Turritopsis regresa a su fase de pólipo. · 🌍
 - **`arana-red`** — «¿Por qué no se pega?» · *Al final verás:* los hilos que pisa · Camina por hilos secos y sus pelos reducen el contacto. · 🇵🇦 Panamá
-- **`abejas-hexagono`** — «¿Por qué hexágonos y no círculos?» · *Al final verás:* la conjetura que tardó 1.600 años · El hexágono guarda más miel con menos cera. · 🌍
+- ✅ **`abejas-hexagono`** — «¿Por qué hexágonos y no círculos?» · *Al final verás:* la conjetura que tardó 1.600 años · El hexágono guarda más miel con menos cera. · 🌍
 - **`pez-sangre-transparente`** — «¿Un pez con sangre transparente?» · *Al final verás:* cómo vive sin hemoglobina · El agua antártica tiene mucho oxígeno. · 🇦🇶 Antártida
-- **`pinguino-patas`** — «¿Por qué sus patas no congelan?» · *Al final verás:* su intercambiador de calor · La sangre caliente que baja calienta la fría que sube. · 🇦🇶 Antártida
+- ✅ **`pinguino-patas`** — «¿Por qué sus patas no congelan?» · *Al final verás:* su intercambiador de calor · La sangre caliente que baja calienta la fría que sube. · 🇦🇶 Antártida
 - **`salmon-rio`** — «¿Cómo encuentra su río natal?» · *Al final verás:* la brújula magnética · Lo reconoce por el olor. · 🇨🇦 Canadá · 🇨🇱 Chile
 - **`perro-norte`** — «¿Tu perro mira al norte?» · *Al final verás:* el estudio con 70 perros · Al hacer sus necesidades prefieren alinearse norte-sur (Chequia y Alemania, 2013). · 🇨🇿 Chequia · 🇩🇪 Alemania
-- **`ronroneo`** — «¿Cómo ronronea un gato?» · *Al final verás:* lo que descubrieron en Viena · Unas almohadillas en sus cuerdas vocales permiten tonos muy graves. · 🇦🇹 Austria
+- ✅ **`ronroneo`** — «¿Cómo ronronea un gato?» · *Al final verás:* lo que descubrieron en Viena · Unas almohadillas en sus cuerdas vocales permiten tonos muy graves. · 🇦🇹 Austria
 - **`gato-pepino`** — «¿Por qué le teme al pepino?» · *Al final verás:* por qué no deberías asustarlo · Es la sorpresa ante algo inesperado a su espalda. · 🌍
-- **`delfin-dormir`** — «¿Cómo duerme un delfín sin ahogarse?» · *Al final verás:* el ojo que deja abierto · Duerme con medio cerebro. · 🌍
-- **`pajaros-v`** — «¿Por qué vuelan en V?» · *Al final verás:* el estudio con ibis · Aprovechan el aire que levanta el de adelante (Nature, 2014). · 🇦🇹 Austria · 🇬🇧 Reino Unido
-- **`abeja-muere`** — «¿Por qué muere al picarte?» · *Al final verás:* a otros insectos los pica sin morir · El aguijón dentado se queda clavado en la piel elástica. · 🌍
-- **`gecko-techo`** — «¿Cómo camina por el techo?» · *Al final verás:* el pegamento que copia sus patas · Millones de pelitos y fuerzas de van der Waals. · 🌍
-- **`pulga-salto`** — «¿Cómo salta tanto una pulga?» · *Al final verás:* la proteína-resorte · La resilina guarda energía como una catapulta. · 🌍
-- **`escarabajo-bombardero`** — «¿Cómo dispara agua hirviendo?» · *Al final verás:* por qué no se quema · Mezcla dos químicos en una cámara blindada. · 🌍
+- ✅ **`delfin-dormir`** — «¿Cómo duerme un delfín sin ahogarse?» · *Al final verás:* el ojo que deja abierto · Duerme con medio cerebro. · 🌍
+- ✅ **`pajaros-v`** — «¿Por qué vuelan en V?» · *Al final verás:* el estudio con ibis · Aprovechan el aire que levanta el de adelante (Nature, 2014). · 🇦🇹 Austria · 🇬🇧 Reino Unido
+- ✅ **`abeja-muere`** — «¿Por qué muere al picarte?» · *Al final verás:* a otros insectos los pica sin morir · El aguijón dentado se queda clavado en la piel elástica. · 🌍
+- ✅ **`gecko-techo`** — «¿Cómo camina por el techo?» · *Al final verás:* el pegamento que copia sus patas · Millones de pelitos y fuerzas de van der Waals. · 🌍
+- ✅ **`pulga-salto`** — «¿Cómo salta tanto una pulga?» · *Al final verás:* la proteína-resorte · La resilina guarda energía como una catapulta. · 🌍
+- ✅ **`escarabajo-bombardero`** — «¿Cómo dispara agua hirviendo?» · *Al final verás:* por qué no se quema · Mezcla dos químicos en una cámara blindada. · 🌍
 - **`pepino-explosivo`** — «¿Por qué este pepino explota?» · *Al final verás:* a qué distancia lanza sus semillas · El pepinillo del diablo, común en España, dispara sus semillas a presión. · 🇪🇸 España
 - **`diente-leon`** — «¿Cómo vuela tan lejos?» · *Al final verás:* el anillo de aire que lo sostiene · Forma un remolino estable encima (Edimburgo, 2018). · 🏴 Escocia
 - **`capullo`** — «¿Qué pasa dentro del capullo?» · *Al final verás:* lo que sobrevive a la «sopa» · La oruga se disuelve casi por completo. · 🌍
@@ -323,29 +323,29 @@ _La planta carnívora fue de lo más visto (1.662 vistas, 44 %). Animales con un
 - **`col-mofeta`** — «¿Una planta que derrite la nieve?» · *Al final verás:* por qué apesta · Produce su propio calor. · 🇺🇸 EE. UU. · 🇨🇦 Canadá
 - **`frijol-saltarin`** — «¿Por qué saltan estos frijoles?» · *Al final verás:* quién vive adentro · Una larva de polilla de Sonora busca la sombra. · 🇲🇽 México
 - **`arbol-40-frutas`** — «¿Un árbol con 40 frutas?» · *Al final verás:* cómo se injerta · Sam Van Aken injertó 40 variedades en un solo árbol. · 🇺🇸 EE. UU.
-- **`monarca`** — «¿Cómo llegan a México sin mapa?» · *Al final verás:* la generación Matusalén · Viajan unos 4.000 km hasta bosques que nunca vieron. · 🇲🇽 México · 🇨🇦 Canadá
-- **`ajolote`** — «¿Por qué el ajolote no crece?» · *Al final verás:* lo que puede regenerar · Se queda con su forma de larva toda la vida. · 🇲🇽 México
+- ✅ **`monarca`** — «¿Cómo llegan a México sin mapa?» · *Al final verás:* la generación Matusalén · Viajan unos 4.000 km hasta bosques que nunca vieron. · 🇲🇽 México · 🇨🇦 Canadá
+- ✅ **`ajolote`** — «¿Por qué el ajolote no crece?» · *Al final verás:* lo que puede regenerar · Se queda con su forma de larva toda la vida. · 🇲🇽 México
 - ✅ ⭐ **`rana-cristal`** — «¿Cómo se vuelve invisible esta rana?» · *Al final verás:* dónde esconde su sangre · Al dormir guarda casi toda su sangre en el hígado (Science, 2022). · 🇨🇷 Costa Rica
 - **`perezoso`** — «¿Por qué el perezoso baja?» · *Al final verás:* las polillas de su pelo · Baja una vez por semana a hacer sus necesidades. · 🇨🇷 Costa Rica · 🇵🇦 Panamá
-- **`colibri`** — «¿Cómo vuela hacia atrás?» · *Al final verás:* casi muere cada noche · Mueve las alas en forma de 8; de noche entra en letargo. · 🌎 América
+- ✅ **`colibri`** — «¿Cómo vuela hacia atrás?» · *Al final verás:* casi muere cada noche · Mueve las alas en forma de 8; de noche entra en letargo. · 🌎 América
 - **`delfin-rosado`** — «¿Por qué este delfín es rosado?» · *Al final verás:* la leyenda del Amazonas · Cicatrices y vasos sanguíneos; los machos son más rosados. · 🇧🇷 Brasil · 🇵🇪 Perú
 - **`hormiga-agricultora`** — «¿Hormigas que cultivan comida?» · *Al final verás:* el antibiótico que usan · Las cortadoras no comen hojas: alimentan un hongo. · 🌎 América
-- **`oso-polar`** — «¿El oso polar es blanco?» · *Al final verás:* el color de su piel · Pelo transparente y hueco, piel negra. Idea de un short de Jamy (Francia). · 🇫🇷 Jamy
+- ✅ **`oso-polar`** — «¿El oso polar es blanco?» · *Al final verás:* el color de su piel · Pelo transparente y hueco, piel negra. Idea de un short de Jamy (Francia). · 🇫🇷 Jamy
 
 ### I. Espacio y planeta (20)
 
 _Preguntas que todo el mundo se hizo de niño, con un dato final que da la vuelta a la respuesta._
 
-- **`estacion-no-cae`** — «¿Por qué no cae la estación?» · *Al final verás:* a qué velocidad cae · Cae todo el tiempo, pero avanza a 28.000 km/h. · 🌍
+- ✅ **`estacion-no-cae`** — «¿Por qué no cae la estación?» · *Al final verás:* a qué velocidad cae · Cae todo el tiempo, pero avanza a 28.000 km/h. · 🌍
 - **`orina-espacio`** — «¿Cómo orinan los astronautas?» · *Al final verás:* el café de ayer · La estación recicla cerca del 98 % del agua, orina incluida. · 🇺🇸 EE. UU.
-- **`llorar-espacio`** — «¿Puedes llorar en el espacio?» · *Al final verás:* por qué arde · Las lágrimas no caen: forman una bola (Chris Hadfield). · 🇨🇦 Canadá
-- **`fotos-luna`** — «¿Por qué no hay estrellas?» · *Al final verás:* la prueba con tu celular · La exposición del suelo iluminado deja las estrellas oscuras. · 🌍
-- **`pluma-martillo`** — «¿Qué cae antes en la Luna?» · *Al final verás:* el video del Apolo 15 · Sin aire, caen juntos. · 🇺🇸 EE. UU.
+- ✅ **`llorar-espacio`** — «¿Puedes llorar en el espacio?» · *Al final verás:* por qué arde · Las lágrimas no caen: forman una bola (Chris Hadfield). · 🇨🇦 Canadá
+- ✅ **`fotos-luna`** — «¿Por qué no hay estrellas?» · *Al final verás:* la prueba con tu celular · La exposición del suelo iluminado deja las estrellas oscuras. · 🌍
+- ✅ **`pluma-martillo`** — «¿Qué cae antes en la Luna?» · *Al final verás:* el video del Apolo 15 · Sin aire, caen juntos. · 🇺🇸 EE. UU.
 - **`montana-frio`** — «¿Por qué arriba hace más frío?» · *Al final verás:* cuántos grados por kilómetro · El aire se expande y se enfría; el sol calienta el suelo, no el aire. · 🌍
-- **`venus-dia`** — «¿Días más largos que años?» · *Al final verás:* allí el sol sale por el oeste · Venus tarda 243 días en girar sobre sí mismo. · 🌍
+- ✅ **`venus-dia`** — «¿Días más largos que años?» · *Al final verás:* allí el sol sale por el oeste · Venus tarda 243 días en girar sobre sí mismo. · 🌍
 - **`estrella-muerta`** — «¿Esa estrella ya murió?» · *Al final verás:* por qué es casi imposible · Casi todas las que ves están a menos de mil años luz y viven millones de años. · 🌍
-- **`cielo-violeta`** — «¿Por qué no es violeta?» · *Al final verás:* tus ojos tienen la culpa · El violeta se dispersa aún más, pero el Sol emite menos y lo vemos peor. · 🌍
-- **`bisiesto`** — «¿Por qué hay años bisiestos?» · *Al final verás:* los 10 días que desaparecieron en 1582 · El año dura 365,24 días. · 🇻🇦 Vaticano
+- ✅ **`cielo-violeta`** — «¿Por qué no es violeta?» · *Al final verás:* tus ojos tienen la culpa · El violeta se dispersa aún más, pero el Sol emite menos y lo vemos peor. · 🌍
+- ✅ **`bisiesto`** — «¿Por qué hay años bisiestos?» · *Al final verás:* los 10 días que desaparecieron en 1582 · El año dura 365,24 días. · 🇻🇦 Vaticano
 - **`eclipse-2027`** — «¿El eclipse más largo del siglo?» · *Al final verás:* desde dónde verlo · 2 de agosto de 2027: hasta 6 min 23 s; cruza el sur de España y el norte de África. · 🇪🇸 España · 🇪🇬 Egipto
 - **`cohete-ecuador`** — «¿Por qué despegan cerca del ecuador?» · *Al final verás:* el puerto espacial europeo en Sudamérica · Ahí la Tierra gira a 1.670 km/h y da impulso gratis; Kurú, Guayana Francesa. · 🇬🇫 Guayana Francesa
 - **`basura-espacial`** — «¿Cuánta basura hay arriba?» · *Al final verás:* el síndrome de Kessler · Decenas de miles de objetos rastreados. · 🌍
@@ -366,13 +366,13 @@ _Ingeniería con historia y país: cada idea tiene un escenario concreto que se 
 - **`venecia-pilotes`** — «¿Por qué Venecia no se pudre?» · *Al final verás:* la madera de 1.000 años · Los troncos bajo el barro no tienen oxígeno. · 🇮🇹 Italia
 - **`holanda-mar`** — «¿Por qué Holanda no se inunda?» · *Al final verás:* la compuerta más grande del mundo · Un cuarto del país está bajo el nivel del mar. · 🇳🇱 Países Bajos
 - **`amsterdam-casas`** — «¿Por qué estas casas están torcidas?» · *Al final verás:* el gancho del tejado · Pilotes que se hunden y fachadas inclinadas para subir muebles. · 🇳🇱 Países Bajos
-- **`concreto-romano`** — «¿Por qué dura 2.000 años?» · *Al final verás:* se repara solo · Trozos de cal que sellan las grietas con agua (MIT, 2023). · 🇮🇹 Italia
+- ✅ **`concreto-romano`** — «¿Por qué dura 2.000 años?» · *Al final verás:* se repara solo · Trozos de cal que sellan las grietas con agua (MIT, 2023). · 🇮🇹 Italia
 - **`eiffel-crece`** — «¿La Torre Eiffel crece en verano?» · *Al final verás:* hacia dónde se inclina · El hierro se dilata hasta unos 15 cm. · 🇫🇷 Francia
 - **`piramides-arena`** — «¿Cómo movían bloques de toneladas?» · *Al final verás:* la pintura que lo explicaba · Mojar la arena reduce el roce a la mitad. · 🇪🇬 Egipto
 - **`machu-picchu`** — «¿Por qué Machu Picchu resiste?» · *Al final verás:* las piedras que «bailan» · Muros sin mortero y puertas trapezoidales. · 🇵🇪 Perú
 - **`aislamiento-sismico`** — «¿Un edificio sobre gomas?» · *Al final verás:* por qué Chile los usa tanto · Apoyos de goma y plomo separan el edificio del suelo; muy usados en Japón y Chile. · 🇯🇵 Japón · 🇨🇱 Chile
 - **`burj-viento`** — «¿Cómo engaña al viento?» · *Al final verás:* por qué tiene forma de Y · Los escalonamientos rompen los remolinos de viento. · 🇦🇪 Emiratos
-- **`salida-verde`** — «¿Por qué la salida es verde?» · *Al final verás:* el diseñador japonés del hombrecito · Yukio Ota lo diseñó en 1979, tras varios incendios en Japón. · 🇯🇵 Japón
+- ✅ **`salida-verde`** — «¿Por qué la salida es verde?» · *Al final verás:* el diseñador japonés del hombrecito · Yukio Ota lo diseñó en 1979, tras varios incendios en Japón. · 🇯🇵 Japón
 - **`shinkansen-pajaro`** — «¿Por qué este tren parece pájaro?» · *Al final verás:* el estallido en los túneles · El morro copia el pico del martín pescador. · 🇯🇵 Japón
 - **`carretera-musical`** — «¿Esta carretera toca música?» · *Al final verás:* la que desafina · Ranuras en el asfalto suenan al pasar por encima. · 🇯🇵 Japón
 - **`momias`** — «¿Cómo duró 3.000 años?» · *Al final verás:* la sal que secaba el cuerpo · El natrón deshidrata y frena las bacterias. · 🇪🇬 Egipto
@@ -382,7 +382,7 @@ _Ingeniería con historia y país: cada idea tiene un escenario concreto que se 
 _Algo que ves a diario y que tiene una razón inesperada._
 
 - **`quirofano-verde`** — «¿Por qué el quirófano es verde?» · *Al final verás:* lo que pasa si miras rojo mucho tiempo · El verde descansa la vista y evita imágenes fantasma. · 🇺🇸 EE. UU.
-- **`teclado-qwerty`** — «¿Por qué el teclado está desordenado?» · *Al final verás:* las máquinas de escribir que se trababan · Christopher Sholes, años 1870 (la razón exacta aún se discute). · 🇺🇸 EE. UU.
+- ✅ **`teclado-qwerty`** — «¿Por qué el teclado está desordenado?» · *Al final verás:* las máquinas de escribir que se trababan · Christopher Sholes, años 1870 (la razón exacta aún se discute). · 🇺🇸 EE. UU.
 - **`paracaidas-avion`** — «¿Por qué no hay paracaídas?» · *Al final verás:* cuándo ocurren los accidentes · La mayoría ocurre al despegar o aterrizar, sin altura para saltar. · ✈️ aviación
 - **`pilotos-comida`** — «¿Por qué los pilotos comen distinto?» · *Al final verás:* la regla que siguen las aerolíneas · Para que una intoxicación no deje fuera a los dos a la vez. · ✈️ aviación
 - **`sesenta-minutos`** — «¿Por qué 60 minutos?» · *Al final verás:* por qué el día tiene 24 horas · Los babilonios contaban en base 60. · 🇮🇶 Babilonia

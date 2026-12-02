@@ -3,7 +3,7 @@
 Estado por video: guion → narración → Whisper → escenas → MP4 → Drive. Se actualiza al avanzar.
 
 - `pasta-jugo` salió del lote: repetía `jugo-naranja` (carpeta `naranja`). Lo sustituye `perros-color`.
-- Los 9 últimos tienen guion, TXT en `drive/` y `Escenas.tsx`, pero les falta la narración: el saldo de ElevenLabs se acabó en `velcro`.
+- Los 9 últimos se quedaron sin narración (saldo de ElevenLabs agotado en `velcro`) y se terminaron con el lote de 100 (`ideas/lote100.md`), con `herramientas/tts2.sh`.
 - Para terminarlos, con una clave con saldo: narración (`eleven_v4`, voz Pablo, `atempo=1.1`) → Whisper (de uno en uno) → rellenar `T` con las palabras de cada clave (comentario a la derecha) → composición (`<Comp>.tsx` con `Short`, `SIN_LOGO`, `calidad="alta"`, etiquetas y tics) y registro en `Root.tsx` → render a −14 LUFS → Action de Drive.
 
 | # | Carpeta | MP4 | Composición | Estado |
@@ -39,15 +39,15 @@ Estado por video: guion → narración → Whisper → escenas → MP4 → Drive
 | 29 | `lenguaposte` | `lengua-poste` | `LenguaPoste` | MP4 + Drive (2026-12-02) |
 | 30 | `venas` | `venas-azules` | `VenasAzules` | MP4 + Drive (2026-12-02) |
 | 31 | `olorlluvia` | `olor-lluvia` | `OlorLluvia` | MP4 + Drive (2026-12-02) |
-| 32 | `velcro` | `velcro` | `Velcro` | escenas, sin narración |
-| 33 | `termo` | `termo-calor` | `TermoCalor` | escenas, sin narración |
-| 34 | `codigobarras` | `codigo-barras` | `CodigoBarras` | escenas, sin narración |
-| 35 | `cajanegra` | `caja-negra` | `CajaNegra` | escenas, sin narración |
-| 36 | `cerillo` | `cerillo` | `Cerillo` | escenas, sin narración |
-| 37 | `dron` | `dron-gira` | `DronGira` | escenas, sin narración |
-| 38 | `estacioncae` | `estacion-no-cae` | `EstacionNoCae` | escenas, sin narración |
-| 39 | `fotosluna` | `fotos-luna` | `FotosLuna` | escenas, sin narración |
-| 40 | `perroscolor` | `perros-color` | `PerrosColor` | escenas, sin narración |
+| 32 | `velcro` | `velcro` | `Velcro` | MP4 + Drive (lote 100) |
+| 33 | `termo` | `termo-calor` | `TermoCalor` | MP4 + Drive (lote 100) |
+| 34 | `codigobarras` | `codigo-barras` | `CodigoBarras` | MP4 + Drive (lote 100) |
+| 35 | `cajanegra` | `caja-negra` | `CajaNegra` | MP4 + Drive (lote 100) |
+| 36 | `cerillo` | `cerillo` | `Cerillo` | MP4 + Drive (lote 100) |
+| 37 | `dron` | `dron-gira` | `DronGira` | MP4 + Drive (lote 100) |
+| 38 | `estacioncae` | `estacion-no-cae` | `EstacionNoCae` | MP4 + Drive (lote 100) |
+| 39 | `fotosluna` | `fotos-luna` | `FotosLuna` | MP4 + Drive (lote 100) |
+| 40 | `perroscolor` | `perros-color` | `PerrosColor` | MP4 + Drive (lote 100) |
 
 ## Composiciones de los 9 pendientes (para `herramientas/comp.py`)
 
