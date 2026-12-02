@@ -193,7 +193,7 @@ export const Ykk: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.empresa2, T.asi], [1, 1.06])}>
-        <g transform="translate(-200 160)">
+        <g transform="translate(-200 790) scale(1 0.85) translate(0 -620)">
           <Cierre_ sy={900} s={0.6} />
           <Corredera y={900} letras={aparece(t, T.ykk)} />
         </g>
@@ -206,7 +206,7 @@ export const Ykk: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         </g>
         <Cifra x={540} y={680} texto="YKK" sub="empresa japonesa" op={aparece(t, T.ykk - 0.2)} color={C.yellow} w={420} />
       </Lienzo>
-      <Destello t={t} d={T.ykk} x={340} y={1050} tam={80} color={C.yellow} />
+      <Destello t={t} d={T.ykk} x={340} y={1030} tam={80} color={C.yellow} />
       <Particulas t={t} d={T.mitad2} x={760} y={1000} n={24} semilla="yk" velocidad={260} gravedad={300} vida={0.8} duracion={0.2} colores={[C.yellow]} />
     </>
   );
