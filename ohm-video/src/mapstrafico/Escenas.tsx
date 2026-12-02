@@ -175,7 +175,7 @@ export const Envio: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           </Texto>
         </g>
         {[180, 400, 680, 900].map((x, i) => (
-          <g key={x} opacity={aparece(t, T.ubicacion + i * 0.15)}>
+          <g key={x} opacity={aparece(t, T.los + i * 0.15)}>
             <Celular x={x} y={1250} s={0.9} />
             {t > T.envian
               ? [0, 1, 2].map((k) => {
