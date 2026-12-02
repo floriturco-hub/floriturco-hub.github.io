@@ -98,8 +98,8 @@ export const Bucle: React.FC<{ readonly t0: number }> = ({ t0 }) => {
       <Lienzo zoom={interpolate(t, [T.muerde, T.llama], [1, 1.05])}>
         <rect x={-60} y={560} width={1200} height={960} fill="#05030F" opacity={0.85 * aparece(t, T.oscuras)} />
         <g transform="translate(540 1040)">
-          <path d={`M -220 ${-40 - 60 * mord} Q 0 ${-120 - 60 * mord} 220 ${-40 - 60 * mord}`} stroke="#F2F2F2" strokeWidth={40} fill="none" strokeLinecap="round" />
-          <path d={`M -220 ${40 + 60 * mord} Q 0 ${120 + 60 * mord} 220 ${40 + 60 * mord}`} stroke="#F2F2F2" strokeWidth={40} fill="none" strokeLinecap="round" />
+          <path d={`M -220 ${-40 - 60 * mord} Q 0 ${-120 - 60 * mord} 220 ${-40 - 60 * mord}`} stroke="#E8707A" strokeWidth={44} fill="none" strokeLinecap="round" />
+          <path d={`M -220 ${40 + 60 * mord} Q 0 ${120 + 60 * mord} 220 ${40 + 60 * mord}`} stroke="#E8707A" strokeWidth={44} fill="none" strokeLinecap="round" />
           <Caramelo x={0} y={0} s={0.9} roto={mord < 0.3 ? 1 : 0} />
         </g>
         <Chispas x={540} y={1040} t={t} op={aparece(t, T.azules)} r={180} />
@@ -201,6 +201,16 @@ export const Prueba: React.FC<{ readonly t0: number }> = ({ t0 }) => {
     <>
       <Lienzo zoom={interpolate(t, [T.como2, T.eso], [1, 1.05])}>
         <rect x={-60} y={560} width={1200} height={960} fill="#05030F" opacity={0.85 * aparece(t, T.apaga)} />
+        <g opacity={1 - aparece(t, T.espejo - 0.3)}>
+          <rect x={510} y={1090} width={60} height={70} rx={10} fill="#8A90A4" />
+          <circle cx={540} cy={1000} r={100} fill={t < T.apaga ? C.yellow : "#3A3A48"} filter={t < T.apaga ? "url(#brillo)" : undefined} />
+        </g>
+        <Texto x={540} y={640} size={48} color={C.yellow} op={aparece(t, T.como2) * (1 - aparece(t, T.apaga - 0.3))}>
+          ¿cómo comprobarlo?
+        </Texto>
+        <Texto x={540} y={1470} size={36} color={C.white} op={aparece(t, T.ojos) * (1 - aparece(t, T.abierta - 0.3))}>
+          deja que tus ojos se acostumbren
+        </Texto>
         <g opacity={aparece(t, T.espejo - 0.3)}>
           <rect x={240} y={700} width={600} height={700} rx={30} fill="#8AA0C8" opacity={0.25} stroke="#C8CED8" strokeWidth={12} />
           <ellipse cx={540} cy={1040} rx={130} ry={90 * aparece(t, T.abierta)} fill="#2A1010" />
