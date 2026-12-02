@@ -43,6 +43,14 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { TecladoQwerty, DURACION_TECLADO_QWERTY_S } from "./qwerty/TecladoQwerty";
+import { SalidaVerde, DURACION_SALIDA_VERDE_S } from "./salidaverde/SalidaVerde";
+import { ConcretoRomano, DURACION_CONCRETO_ROMANO_S } from "./concretoromano/ConcretoRomano";
+import { Bisiesto, DURACION_BISIESTO_S } from "./bisiesto/Bisiesto";
+import { CieloVioleta, DURACION_CIELO_VIOLETA_S } from "./cieloviol/CieloVioleta";
+import { VenusDia, DURACION_VENUS_DIA_S } from "./venusdia/VenusDia";
+import { PlumaMartillo, DURACION_PLUMA_MARTILLO_S } from "./plumamartillo/PlumaMartillo";
+import { LlorarEspacio, DURACION_LLORAR_ESPACIO_S } from "./llorarespacio/LlorarEspacio";
 import { MariposaMonarca, DURACION_MARIPOSA_MONARCA_S } from "./monarca/MariposaMonarca";
 import { OsoPolar, DURACION_OSO_POLAR_S } from "./osopolar/OsoPolar";
 import { Colibri, DURACION_COLIBRI_S } from "./colibri/Colibri";
@@ -4149,6 +4157,70 @@ export const RemotionRoot: React.FC = () => {
         id="MariposaMonarca"
         component={MariposaMonarca}
         durationInFrames={Math.round(DURACION_MARIPOSA_MONARCA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LlorarEspacio"
+        component={LlorarEspacio}
+        durationInFrames={Math.round(DURACION_LLORAR_ESPACIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PlumaMartillo"
+        component={PlumaMartillo}
+        durationInFrames={Math.round(DURACION_PLUMA_MARTILLO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VenusDia"
+        component={VenusDia}
+        durationInFrames={Math.round(DURACION_VENUS_DIA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CieloVioleta"
+        component={CieloVioleta}
+        durationInFrames={Math.round(DURACION_CIELO_VIOLETA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Bisiesto"
+        component={Bisiesto}
+        durationInFrames={Math.round(DURACION_BISIESTO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ConcretoRomano"
+        component={ConcretoRomano}
+        durationInFrames={Math.round(DURACION_CONCRETO_ROMANO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SalidaVerde"
+        component={SalidaVerde}
+        durationInFrames={Math.round(DURACION_SALIDA_VERDE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TecladoQwerty"
+        component={TecladoQwerty}
+        durationInFrames={Math.round(DURACION_TECLADO_QWERTY_S * 30)}
         fps={30}
         width={1080}
         height={1920}
