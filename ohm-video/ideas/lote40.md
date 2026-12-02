@@ -24,23 +24,23 @@ Estado por video: guion → narración → Whisper → escenas → MP4 → Drive
 | 18 | `quesorallado` | `queso-celulosa` | MP4 + Drive (2026-12-02) |
 | 19 | `salmon` | `salmon-tenido` | MP4 + Drive (2026-12-02) |
 | 20 | `mosquitos` | `mosquitos-extintos` | MP4 + Drive (2026-12-02) |
-| 21 | `termofalso` | `termostato-falso` | MP4 en render |
-| 22 | `descafeinado` | `descafeinado` | MP4 en render |
-| 23 | `espinaca` | `espinaca-hierro` | MP4 en render |
-| 24 | `chicle` | `chicle-tragado` | MP4 en render |
-| 25 | `monedaalta` | `moneda-rascacielos` | MP4 en render |
-| 26 | `camello` | `camello-joroba` | MP4 en render |
-| 27 | `muralla` | `muralla-espacio` | MP4 en render |
-| 28 | `girasol` | `girasol-sol` | MP4 en render |
-| 29 | `todossaltan` | `todos-saltan` | MP4 en render |
-| 30 | `manchacafe` | `mancha-cafe` | MP4 en render |
-| 31 | `cereal` | `cereal-junta` | MP4 en render |
-| 32 | `mayonesa` | `mayonesa-corta` | MP4 en render |
-| 33 | `globofuego` | `globo-fuego` | MP4 en render |
-| 34 | `guinness` | `guinness-burbujas` | MP4 en render |
-| 35 | `pinagelatina` | `pina-gelatina` | MP4 en render |
-| 36 | `caramelo` | `caramelo-chispas` | MP4 en render |
-| 37 | `cremallera` | `cremallera` | MP4 en render |
-| 38 | `semaforoespira` | `semaforo-sensor` | MP4 en render |
-| 39 | `ventanasavion` | `ventanas-avion` | MP4 en render |
-| 40 | `latacava` | `lata-concava` | MP4 en render |
+| 21 | `termofalso` | `termostato-falso` | MP4 + Drive (2026-12-02) |
+| 22 | `descafeinado` | `descafeinado` | MP4 + Drive (2026-12-02) |
+| 23 | `espinaca` | `espinaca-hierro` | MP4 + Drive (2026-12-02) |
+| 24 | `chicle` | `chicle-tragado` | MP4 + Drive (2026-12-02) |
+| 25 | `monedaalta` | `moneda-rascacielos` | MP4 + Drive (2026-12-02) |
+| 26 | `camello` | `camello-joroba` | MP4 + Drive (2026-12-02) |
+| 27 | `muralla` | `muralla-espacio` | MP4 + Drive (2026-12-02) |
+| 28 | `girasol` | `girasol-sol` | MP4 + Drive (2026-12-02) |
+| 29 | `todossaltan` | `todos-saltan` | MP4 + Drive (2026-12-02) |
+| 30 | `manchacafe` | `mancha-cafe` | MP4 + Drive (2026-12-02) |
+| 31 | `cereal` | `cereal-junta` | MP4 + Drive (2026-12-02) |
+| 32 | `mayonesa` | `mayonesa-corta` | MP4 + Drive (2026-12-02) |
+| 33 | `globofuego` | `globo-fuego` | MP4 + Drive (2026-12-02) |
+| 34 | `guinness` | `guinness-burbujas` | MP4 + Drive (2026-12-02) |
+| 35 | `pinagelatina` | `pina-gelatina` | MP4 + Drive (2026-12-02) |
+| 36 | `caramelo` | `caramelo-chispas` | MP4 + Drive (2026-12-02) |
+| 37 | `cremallera` | `cremallera` | MP4 + Drive (2026-12-02) |
+| 38 | `semaforoespira` | `semaforo-sensor` | MP4 + Drive (2026-12-02) |
+| 39 | `ventanasavion` | `ventanas-avion` | MP4 + Drive (2026-12-02) |
+| 40 | `latacava` | `lata-concava` | MP4 + Drive (2026-12-02) |
