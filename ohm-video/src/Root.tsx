@@ -43,6 +43,15 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { SalmonTenido, DURACION_SALMON_S } from "./salmon/SalmonTenido";
+import { QuesoCelulosa, DURACION_QUESO_CELULOSA_S } from "./quesorallado/QuesoCelulosa";
+import { SurimiCangrejo, DURACION_SURIMI_S } from "./surimi/SurimiCangrejo";
+import { VainillaCara, DURACION_VAINILLA_S } from "./vainilla/VainillaCara";
+import { ToroRojo, DURACION_TORO_ROJO_S } from "./tororojo/ToroRojo";
+import { RayoDosVeces, DURACION_RAYO_DOS_S } from "./rayodos/RayoDosVeces";
+import { SolApaga, DURACION_SOL_APAGA_S } from "./solapaga/SolApaga";
+import { AscensorCae, DURACION_ASCENSOR_CAE_S } from "./ascensorcae/AscensorCae";
+import { TierraSeDetiene, DURACION_TIERRA_DETIENE_S } from "./tierradetiene/TierraSeDetiene";
 import { AguaMpemba, DURACION_MPEMBA_S } from "./mpemba/AguaMpemba";
 import { TostadaCae, DURACION_TOSTADA_S } from "./tostada/TostadaCae";
 import { CocaLightFlota, DURACION_COCA_LIGHT_S } from "./cocalight/CocaLightFlota";
@@ -2772,6 +2781,78 @@ export const RemotionRoot: React.FC = () => {
         id="AguaMpemba"
         component={AguaMpemba}
         durationInFrames={Math.round(DURACION_MPEMBA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TierraSeDetiene"
+        component={TierraSeDetiene}
+        durationInFrames={Math.round(DURACION_TIERRA_DETIENE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AscensorCae"
+        component={AscensorCae}
+        durationInFrames={Math.round(DURACION_ASCENSOR_CAE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SolApaga"
+        component={SolApaga}
+        durationInFrames={Math.round(DURACION_SOL_APAGA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RayoDosVeces"
+        component={RayoDosVeces}
+        durationInFrames={Math.round(DURACION_RAYO_DOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ToroRojo"
+        component={ToroRojo}
+        durationInFrames={Math.round(DURACION_TORO_ROJO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VainillaCara"
+        component={VainillaCara}
+        durationInFrames={Math.round(DURACION_VAINILLA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SurimiCangrejo"
+        component={SurimiCangrejo}
+        durationInFrames={Math.round(DURACION_SURIMI_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="QuesoCelulosa"
+        component={QuesoCelulosa}
+        durationInFrames={Math.round(DURACION_QUESO_CELULOSA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SalmonTenido"
+        component={SalmonTenido}
+        durationInFrames={Math.round(DURACION_SALMON_S * 30)}
         fps={30}
         width={1080}
         height={1920}
