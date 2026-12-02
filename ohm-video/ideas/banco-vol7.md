@@ -181,7 +181,7 @@ _Experiencias que todos han vivido: tu voz en los audios 41 %, ganas de orinar a
 - ✅ ⭐ **`punto-ciego`** — «¿Tienes un agujero en la vista?» · *Al final verás:* la prueba en pantalla · Donde sale el nervio óptico no hay sensores de luz; el cerebro rellena el hueco. · 🌍
 - **`cancion-pegada`** — «¿Por qué no sale esta canción?» · *Al final verás:* el truco del chicle · Masticar chicle reduce las canciones pegadas (Universidad de Reading, 2015). · 🇬🇧 Reino Unido
 - **`tiempo-vuela`** — «¿Por qué el tiempo vuela?» · *Al final verás:* cómo hacer que dure más · Con la edad hay menos novedades que recordar. · 🌍
-- ⭐ **`pasta-jugo`** — «¿Por qué el jugo sabe horrible?» · *Al final verás:* la pasta de dientes que no lo hace · El laurilsulfato de la pasta apaga el sabor dulce y realza el amargo. · 🌍
+- ⭐ ~~`pasta-jugo`~~ (repetida: ya existe `jugo-naranja`) — «¿Por qué el jugo sabe horrible?» · *Al final verás:* la pasta de dientes que no lo hace · El laurilsulfato de la pasta apaga el sabor dulce y realza el amargo. · 🌍
 - **`menta-fria`** — «¿Por qué la menta es fría?» · *Al final verás:* por qué el agua después se siente helada · El mentol activa el mismo sensor que el frío. · 🌍
 - **`esparrago-orina`** — «¿Por qué huele así tu orina?» · *Al final verás:* no todos pueden olerlo · Los espárragos generan compuestos de azufre. · 🌍
 - **`remolacha-orina`** — «¿Por qué tu orina salió rosa?» · *Al final verás:* qué tiene que ver con el hierro · Le pasa a cerca de 1 de cada 10 personas después de comer remolacha. · 🌍
