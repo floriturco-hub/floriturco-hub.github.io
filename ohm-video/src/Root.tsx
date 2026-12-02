@@ -43,6 +43,8 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { PapaVerde, DURACION_PAPA_VERDE_S } from "./papaverde/PapaVerde";
+import { MentosCoca, DURACION_MENTOS_COCA_S } from "./mentos/MentosCoca";
 import { HieloSeco, DURACION_HIELO_SECO_S } from "./hieloseco/HieloSeco";
 import { TeCambiaColor, DURACION_TE_CAMBIA_COLOR_S } from "./tecolor/TeCambiaColor";
 import { ParmesanoCristales, DURACION_PARMESANO_CRISTALES_S } from "./parmesano/ParmesanoCristales";
@@ -3231,6 +3233,22 @@ export const RemotionRoot: React.FC = () => {
         id="HieloSeco"
         component={HieloSeco}
         durationInFrames={Math.round(DURACION_HIELO_SECO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MentosCoca"
+        component={MentosCoca}
+        durationInFrames={Math.round(DURACION_MENTOS_COCA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PapaVerde"
+        component={PapaVerde}
+        durationInFrames={Math.round(DURACION_PAPA_VERDE_S * 30)}
         fps={30}
         width={1080}
         height={1920}

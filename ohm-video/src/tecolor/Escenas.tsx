@@ -151,7 +151,7 @@ export const Pigmentos: React.FC<{ readonly t0: number }> = ({ t0 }) => {
             antocianinas
           </Texto>
         </Tarjeta>
-        <g opacity={aparece(t, T.col)}>
+        <g opacity={aparece(t, T.antocianinas + 0.4)}>
           <circle cx={320} cy={1080} r={150} fill="#6A2A8A" />
           {[0, 1, 2, 3].map((i) => (
             <path key={i} d={`M 320 1080 Q ${260 + i * 40} ${980 + (i % 2) * 40} ${200 + i * 70} 1060`} stroke="#B87AD8" strokeWidth={6} fill="none" />

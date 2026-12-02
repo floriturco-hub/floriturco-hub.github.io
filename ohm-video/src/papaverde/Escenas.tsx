@@ -7,32 +7,32 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/papaverde/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Solanina (glicoalcaloide) en papas verdes o con brotes.
 export const T = {
-  verde: 0, // verde
-  ventana: 0, // ventana
-  verdosa: 0, // verdosa
-  final: 0, // final
-  clorofila: 0, // clorofila
-  tallo: 0, // tallo
-  tierra: 0, // tierra
-  luz: 0, // luz
-  hoja: 0, // hoja
-  dano: 0, // daño
-  alarma: 0, // alarma
-  tiempo: 0, // tiempo
-  solanina: 0, // solanina
-  amarga: 0, // amarga
-  insectos: 0, // insectos
-  cantidad: 0, // cantidad
-  barriga: 0, // barriga
-  cocinarla: 0, // cocinarla
-  pelar2: 0, // pelar
-  quita: 0, // Quita
-  brotes: 0, // brotes
-  margen: 0, // margen
-  muy: 0, // muy
-  tirala: 0, // tírala
-  eso: 0, // eso
-  fin: 0, // FIN
+  verde: 1.06, // verde
+  ventana: 3.18, // ventana
+  verdosa: 4.58, // verdosa
+  final: 5.58, // final
+  clorofila: 8.28, // clorofila
+  tallo: 10.08, // tallo
+  tierra: 10.90, // tierra
+  luz: 11.90, // luz
+  hoja: 13.68, // hoja
+  dano: 15.42, // daño
+  alarma: 16.44, // alarma
+  tiempo: 17.48, // tiempo
+  solanina: 19.70, // solanina
+  amarga: 21.08, // amarga
+  insectos: 22.22, // insectos
+  cantidad: 23.86, // cantidad
+  barriga: 25.26, // barriga
+  cocinarla: 27.64, // cocinarla
+  pelar2: 30.02, // pelar
+  quita: 30.62, // Quita
+  brotes: 32.18, // brotes
+  margen: 32.88, // margen
+  muy: 33.94, // muy
+  tirala: 35.74, // tírala
+  eso: 36.64, // eso
+  fin: 37.98, // FIN
 };
 
 const PAPA = "#C8A060";

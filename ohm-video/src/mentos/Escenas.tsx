@@ -7,28 +7,28 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/mentos/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Caramelos y botellas genéricos, sin logotipos. Coffey (2008), Am. J. Phys.
 export const T = {
-  mentos: 0, // Mentos
-  caramelos: 0, // caramelos
-  chorro: 0, // chorro
-  final: 0, // final
-  light: 0, // light
-  quimica: 0, // química
-  gas: 0, // gas
-  apoyo: 0, // apoyo
-  superficie: 0, // superficie
-  lisa: 0, // lisa
-  microscopio: 0, // microscopio
-  poros: 0, // poros
-  millones: 0, // millones
-  pesado: 0, // pesado
-  hunde: 0, // hunde
-  botella2: 0, // botella
-  cuello: 0, // cuello
-  light2: 0, // light
-  edulcorante: 0, // edulcorante
-  pegajosa: 0, // pegajosa
-  eso: 0, // eso
-  fin: 0, // FIN
+  mentos: 0.94, // Mentos
+  caramelos: 2.16, // caramelos
+  chorro: 4.56, // chorro
+  final: 6.20, // final
+  light: 7.26, // light
+  quimica: 9.62, // química
+  gas: 11.58, // gas
+  apoyo: 13.42, // apoyo
+  superficie: 15.26, // superficie
+  lisa: 16.50, // lisa
+  microscopio: 17.36, // microscopio
+  poros: 18.82, // poros
+  millones: 21.68, // millones
+  pesado: 24.30, // pesado
+  hunde: 25.04, // hunde
+  botella2: 27.48, // botella
+  cuello: 29.72, // cuello
+  light2: 30.58, // light
+  edulcorante: 31.30, // edulcorante
+  pegajosa: 35.48, // pegajosa
+  eso: 36.46, // eso
+  fin: 37.88, // FIN
 };
 
 const COLA = "#3A1A10";
