@@ -7,28 +7,28 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/salhervir/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Aumento ebulloscópico: ~17 g de sal en 4 L sube ~0,08 °C.
 export const T = {
-  antes: 0, // antes
-  echas: 0, // echas
-  burbujea: 0, // burbujea
-  final: 0, // final
-  realidad: 0, // realidad
-  contrario: 0, // contrario
-  temperatura: 0, // temperatura
-  particulas: 0, // partículas
-  estorban: 0, // estorban
-  vapor: 0, // vapor
-  calentarla: 0, // calentarla
-  minusculo: 0, // minúsculo
-  cucharada: 0, // cucharada
-  decima: 0, // décima
-  tiempo: 0, // tiempo
-  sabor: 0, // sabor
-  burbujas: 0, // burbujas
-  granos: 0, // granos
-  apoyo: 0, // apoyo
-  mentos: 0, // Mentos
-  sal2: 0, // sal
-  fin: 0, // FIN
+  antes: 1.02, // antes
+  echas: 2.22, // echas
+  burbujea: 4.12, // burbujea
+  final: 5.92, // final
+  realidad: 8.60, // realidad
+  contrario: 10.04, // contrario
+  temperatura: 11.98, // temperatura
+  particulas: 14.08, // partículas
+  estorban: 15.44, // estorban
+  vapor: 17.38, // vapor
+  calentarla: 18.70, // calentarla
+  minusculo: 21.24, // minúsculo
+  cucharada: 22.48, // cucharada
+  decima: 24.54, // décima
+  tiempo: 26.30, // tiempo
+  sabor: 28.58, // sabor
+  burbujas: 29.56, // burbujas
+  granos: 30.54, // granos
+  apoyo: 31.98, // apoyo
+  mentos: 35.74, // Mentos
+  sal2: 37.14, // sal
+  fin: 38.56, // FIN
 };
 
 const AGUA = "#3A8FD8";

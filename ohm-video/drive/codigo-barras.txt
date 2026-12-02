@@ -1,0 +1,11 @@
+TITULO: ¿Qué significan las rayas del código de barras? 🛒📊
+DESCRIP:
+Están en casi todo lo que compras, y la caja las lee en un instante. ¿Qué dicen? 😨
+
+Son números escritos para una máquina. El láser del lector barre las rayas: las negras absorben la luz y los espacios blancos la reflejan. Cada número se forma con dos rayas y dos espacios de distinto grosor. Los primeros dígitos indican dónde se registró el código y la empresa; los siguientes, el producto. El último es de control: sale de una cuenta con los demás, y si el lector se equivoca, no cuadra.
+
+🛒 ¿El primero de la historia? En 1974, en un supermercado de Ohio, se escaneó un paquete de chicles.
+
+⚡ En Frecuencia 0, explicamos la tecnología que usas cada día.
+
+#Videojuegos #Gaming #Física #Ciencia #DatoCurioso #SabíasQue #Curiosidades #ParaTi #Viral #Shorts #Tecnología #Inventos #Frecuencia0

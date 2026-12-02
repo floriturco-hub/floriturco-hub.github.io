@@ -43,6 +43,8 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { SalHervir, DURACION_SAL_HERVIR_S } from "./salhervir/SalHervir";
+import { AluminioLado, DURACION_ALUMINIO_LADO_S } from "./aluminio/AluminioLado";
 import { PapaVerde, DURACION_PAPA_VERDE_S } from "./papaverde/PapaVerde";
 import { MentosCoca, DURACION_MENTOS_COCA_S } from "./mentos/MentosCoca";
 import { HieloSeco, DURACION_HIELO_SECO_S } from "./hieloseco/HieloSeco";
@@ -3249,6 +3251,22 @@ export const RemotionRoot: React.FC = () => {
         id="PapaVerde"
         component={PapaVerde}
         durationInFrames={Math.round(DURACION_PAPA_VERDE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AluminioLado"
+        component={AluminioLado}
+        durationInFrames={Math.round(DURACION_ALUMINIO_LADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SalHervir"
+        component={SalHervir}
+        durationInFrames={Math.round(DURACION_SAL_HERVIR_S * 30)}
         fps={30}
         width={1080}
         height={1920}

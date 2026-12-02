@@ -7,29 +7,29 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/aluminio/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Laminado final a doble hoja: cara brillante (rodillo) y mate (hoja contra hoja).
 export const T = {
-  brillante: 0, // brillante
-  unos: 0, // Unos
-  comida: 0, // comida
-  fuera: 0, // fuera
-  final: 0, // final
-  verdad: 0, // verdad
-  nada: 0, // nada
-  refleja: 0, // refleja
-  pequena: 0, // pequeña
-  nota: 0, // nota
-  fabricante: 0, // fabricante
-  igual: 0, // igual
-  excepcion: 0, // excepción
-  antiadherente: 0, // antiadherente
-  cara: 0, // cara
-  caras2: 0, // caras
-  fabricacion: 0, // fabricación
-  hojas: 0, // hojas
-  rodillos: 0, // rodillos
-  sale: 0, // sale
-  mate: 0, // mate
-  importa: 0, // importa
-  fin: 0, // FIN
+  brillante: 0.72, // brillante
+  unos: 1.66, // Unos
+  comida: 4.42, // comida
+  fuera: 5.80, // fuera
+  final: 6.64, // final
+  verdad: 8.96, // verdad
+  nada: 10.42, // nada
+  refleja: 11.72, // refleja
+  pequena: 14.82, // pequeña
+  nota: 15.84, // nota
+  fabricante: 17.50, // fabricante
+  igual: 18.72, // igual
+  excepcion: 19.94, // excepción
+  antiadherente: 21.00, // antiadherente
+  cara: 23.20, // cara
+  caras2: 25.88, // caras
+  fabricacion: 27.22, // fabricación
+  hojas: 28.58, // hojas
+  rodillos: 29.56, // rodillos
+  sale: 32.02, // sale
+  mate: 34.22, // mate
+  importa: 35.32, // importa
+  fin: 36.50, // FIN
 };
 
 const BRILLO = "#E9F0FA";

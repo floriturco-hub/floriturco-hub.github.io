@@ -102,7 +102,7 @@ export const Co2: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.dioxido, T.calentarse], [1, 1.05])}>
-        <g transform="translate(540 1020)" opacity={aparece(t, T.dioxido)}>
+        <g transform="translate(540 1000) scale(1.5)" opacity={aparece(t, T.dioxido)}>
           <circle cx={-150} cy={0} r={60} fill={C.red} />
           <circle cx={0} cy={0} r={70} fill="#3A3A40" />
           <circle cx={150} cy={0} r={60} fill={C.red} />
@@ -116,10 +116,10 @@ export const Co2: React.FC<{ readonly t0: number }> = ({ t0 }) => {
             O
           </Texto>
         </g>
-        <Texto x={540} y={1200} size={40} color={C.white} op={aparece(t, T.dioxido)}>
+        <Texto x={540} y={1230} size={40} color={C.white} op={aparece(t, T.dioxido)}>
           dióxido de carbono
         </Texto>
-        <Texto x={540} y={1260} size={32} color={C.cyan} op={aparece(t, T.refrescos)}>
+        <Texto x={540} y={1290} size={32} color={C.cyan} op={aparece(t, T.refrescos)}>
           el gas de los refrescos
         </Texto>
         <Cifra x={540} y={720} texto="−78 °C" sub="congelado" op={aparece(t, T.grados - 0.3)} color={C.cyan} w={420} />
