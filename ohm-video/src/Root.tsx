@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { AguaMpemba, DURACION_MPEMBA_S } from "./mpemba/AguaMpemba";
+import { TostadaCae, DURACION_TOSTADA_S } from "./tostada/TostadaCae";
+import { CocaLightFlota, DURACION_COCA_LIGHT_S } from "./cocalight/CocaLightFlota";
+import { MaicenaSolida, DURACION_MAICENA_S } from "./maicena/MaicenaSolida";
+import { Glutamato, DURACION_GLUTAMATO_S } from "./glutamato/Glutamato";
+import { CerrarApps, DURACION_CERRAR_APPS_S } from "./cerrarapps/CerrarApps";
+import { CasinoReloj, DURACION_CASINO_S } from "./casino/CasinoReloj";
+import { Precio999, DURACION_PRECIO999_S } from "./precio999/Precio999";
+import { PlatanoDulces, DURACION_PLATANO_S } from "./platano/PlatanoDulces";
+import { SalRosa, DURACION_SAL_ROSA_S } from "./salrosa/SalRosa";
 import { MapsTrafico, DURACION_MAPS_TRAFICO_S } from "./mapstrafico/MapsTrafico";
 import { PuertaOlvido, DURACION_PUERTA_OLVIDO_S } from "./puertaolvido/PuertaOlvido";
 import { FuegoAzul, DURACION_FUEGO_AZUL_S } from "./fuegoazul/FuegoAzul";
@@ -2682,6 +2692,86 @@ export const RemotionRoot: React.FC = () => {
         id="MapsTrafico"
         component={MapsTrafico}
         durationInFrames={Math.round(DURACION_MAPS_TRAFICO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SalRosa"
+        component={SalRosa}
+        durationInFrames={Math.round(DURACION_SAL_ROSA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PlatanoDulces"
+        component={PlatanoDulces}
+        durationInFrames={Math.round(DURACION_PLATANO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Precio999"
+        component={Precio999}
+        durationInFrames={Math.round(DURACION_PRECIO999_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CasinoReloj"
+        component={CasinoReloj}
+        durationInFrames={Math.round(DURACION_CASINO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CerrarApps"
+        component={CerrarApps}
+        durationInFrames={Math.round(DURACION_CERRAR_APPS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Glutamato"
+        component={Glutamato}
+        durationInFrames={Math.round(DURACION_GLUTAMATO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MaicenaSolida"
+        component={MaicenaSolida}
+        durationInFrames={Math.round(DURACION_MAICENA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CocaLightFlota"
+        component={CocaLightFlota}
+        durationInFrames={Math.round(DURACION_COCA_LIGHT_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TostadaCae"
+        component={TostadaCae}
+        durationInFrames={Math.round(DURACION_TOSTADA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AguaMpemba"
+        component={AguaMpemba}
+        durationInFrames={Math.round(DURACION_MPEMBA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
