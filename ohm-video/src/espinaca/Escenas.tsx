@@ -196,7 +196,7 @@ export const Falsa: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.pero, T.tiras], [1, 1.05])}>
-        <text x={540} y={1000} textAnchor="middle" fontFamily="'JetBrains Mono', monospace" fontWeight={800} fontSize={200} fill={C.grey} opacity={0.6}>
+        <text x={540} y={1000} textAnchor="middle" fontFamily="'JetBrains Mono', monospace" fontWeight={800} fontSize={140} fill={C.grey} opacity={0.6}>
           3,5 → 35
         </text>
         <Cruz x={540} y={940} s={200} op={aparece(t, T.falsa)} />
@@ -224,6 +224,10 @@ export const Tiras: React.FC<{ readonly t0: number }> = ({ t0 }) => {
             <rect key={i} x={110 + i * 290} y={760} width={270} height={360} rx={10} fill="#F2E8D0" stroke="#2A2020" strokeWidth={6} />
           ))}
           <Espinaca x={245} y={980} s={0.5} />
+          <g transform="translate(540 960)">
+            <rect x={-50} y={-70} width={100} height={140} rx={10} fill="#8A90A4" />
+            <rect x={-50} y={-30} width={100} height={60} fill={HOJA} />
+          </g>
           <Brazo x={830} y={980} s={0.6} flex={1} />
         </g>
         <Tarjeta x={290} y={1180} w={500} h={130} op={aparece(t, T.vitamina)}>
