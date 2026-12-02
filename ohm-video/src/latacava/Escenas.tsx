@@ -170,14 +170,19 @@ export const Pared: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.pared2, T.eso], [1, 1.05])}>
-        <g opacity={aparece(t, T.papel - 0.3)}>
-          <rect x={260} y={780} width={10} height={400} fill={LATA} />
-          <Texto x={265} y={1240} size={30} color={C.white}>
+        <g opacity={aparece(t, T.pared2)}>
+          <rect x={195} y={780} width={10} height={400} fill={LATA} />
+          <Texto x={200} y={1240} size={30} color={C.white}>
             pared de la lata
           </Texto>
-          <rect x={460} y={780} width={8} height={400} fill="#F2F2F2" />
-          <Texto x={465} y={1240} size={30} color={C.white}>
+        </g>
+        <g opacity={aparece(t, T.papel - 0.3)}>
+          <rect x={516} y={780} width={8} height={400} fill="#F2F2F2" />
+          <Texto x={520} y={1240} size={30} color={C.white}>
             hoja de papel
+          </Texto>
+          <Texto x={360} y={1000} size={60} color={C.yellow}>
+            ≈
           </Texto>
         </g>
         <g opacity={aparece(t, T.vacia)} transform="translate(800 1080)">

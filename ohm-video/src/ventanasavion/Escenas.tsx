@@ -115,10 +115,11 @@ export const Comet: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <Avion x={540} y={1050} s={1.05} cuadradas />
         <g opacity={aparece(t, T.cuadradas2)}>
           <circle cx={295} cy={1035} r={70} fill="none" stroke={C.yellow} strokeWidth={6} />
-          <Texto x={295} y={1180} size={32} color={C.yellow}>
+          <Texto x={295} y={935} size={34} color={C.yellow}>
             casi cuadradas
           </Texto>
         </g>
+        <path d="M 330 1000 L 360 980 L 350 960 L 385 945 M 330 1070 L 365 1090 L 350 1110 L 390 1130" stroke={C.red} strokeWidth={8} fill="none" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - interpolate(t, [T.rompieron - 0.1, T.rompieron + 0.5], [0, 1], clamp)} />
         <Texto x={540} y={1360} size={44} color={C.red} op={aparece(t, T.rompieron)}>
           1954: dos se rompieron en vuelo
         </Texto>

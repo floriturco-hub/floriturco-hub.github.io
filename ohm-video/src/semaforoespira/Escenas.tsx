@@ -47,7 +47,9 @@ const Semaforo: React.FC<{ readonly x: number; readonly y: number; readonly verd
 const Calle: React.FC<{ readonly corte?: number; readonly t?: number; readonly pulso?: number; readonly campo?: number }> = ({ corte = 0, t = 0, pulso = 0, campo = 0 }) => (
   <g>
     <rect x={240} y={560} width={600} height={960} fill="#3A3F4C" />
-    <rect x={530} y={560} width={20} height={960} fill="#F2F2F2" opacity={0.6} />
+    {[560, 740, 900, 1060, 1220, 1380].map((y0) => (
+      <rect key={y0} x={530} y={y0} width={20} height={y0 === 560 ? 36 : 100} fill="#F2F2F2" opacity={0.6} />
+    ))}
     <rect x={300} y={1080} width={200} height={300} fill="none" stroke="#1A1E26" strokeWidth={8} />
     <rect x={300} y={1080} width={200} height={300} fill="none" stroke="#C8A060" strokeWidth={10} opacity={corte} />
     {pulso > 0 ? <rect x={300} y={1080} width={200} height={300} fill="none" stroke={C.cyan} strokeWidth={10} strokeDasharray="40 260" strokeDashoffset={-t * 600} opacity={pulso} filter="url(#brillo)" /> : null}
