@@ -7,29 +7,29 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/venas/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Kienle y col. (1996): por qué las venas parecen azules.
 export const T = {
-  azules: 0, // azules
-  muneca: 0, // muñeca
-  verdosas: 0, // verdosas
-  final: 0, // final
-  dice: 0, // dice
-  aire: 0, // aire
-  falso: 0, // falso
-  luz: 0, // luz
-  colores: 0, // colores
-  roja: 0, // roja
-  hondo: 0, // hondo
-  traga: 0, // traga
-  vuelve: 0, // vuelve
-  compara: 0, // compara
-  azulada: 0, // azulada
-  real2: 0, // real
-  siempre: 0, // siempre
-  brillante: 0, // brillante
-  arterias: 0, // arterias
-  oscuro: 0, // oscuro
-  venas2: 0, // venas
-  eso: 0, // eso
-  fin: 0, // FIN
+  azules: 0.92, // azules
+  muneca: 2.18, // muñeca
+  verdosas: 4.42, // verdosas
+  final: 5.36, // final
+  dice: 7.92, // dice
+  aire: 10.80, // aire
+  falso: 11.56, // falso
+  luz: 12.38, // luz
+  colores: 14.22, // colores
+  roja: 15.22, // roja
+  hondo: 16.22, // hondo
+  traga: 18.44, // traga
+  vuelve: 20.52, // vuelve
+  compara: 23.64, // compara
+  azulada: 25.44, // azulada
+  real2: 27.68, // real
+  siempre: 28.84, // siempre
+  brillante: 30.50, // brillante
+  arterias: 32.34, // arterias
+  oscuro: 33.46, // oscuro
+  venas2: 34.94, // venas
+  eso: 35.66, // eso
+  fin: 37.06, // FIN
 };
 
 const PIEL = "#E8B48E";

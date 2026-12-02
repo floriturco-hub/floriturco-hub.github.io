@@ -43,6 +43,9 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { VenasAzules, DURACION_VENAS_AZULES_S } from "./venas/VenasAzules";
+import { LenguaPoste, DURACION_LENGUA_POSTE_S } from "./lenguaposte/LenguaPoste";
+import { MentaFria, DURACION_MENTA_FRIA_S } from "./menta/MentaFria";
 import { CerebroCongelado, DURACION_CEREBRO_CONGELADO_S } from "./cerebrohelado/CerebroCongelado";
 import { HuesoRisa, DURACION_HUESO_RISA_S } from "./huesorisa/HuesoRisa";
 import { BotijoFrio, DURACION_BOTIJO_FRIO_S } from "./botijo/BotijoFrio";
@@ -3294,6 +3297,30 @@ export const RemotionRoot: React.FC = () => {
         id="CerebroCongelado"
         component={CerebroCongelado}
         durationInFrames={Math.round(DURACION_CEREBRO_CONGELADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MentaFria"
+        component={MentaFria}
+        durationInFrames={Math.round(DURACION_MENTA_FRIA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LenguaPoste"
+        component={LenguaPoste}
+        durationInFrames={Math.round(DURACION_LENGUA_POSTE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VenasAzules"
+        component={VenasAzules}
+        durationInFrames={Math.round(DURACION_VENAS_AZULES_S * 30)}
         fps={30}
         width={1080}
         height={1920}

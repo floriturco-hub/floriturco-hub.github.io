@@ -7,31 +7,31 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/lenguaposte/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11).
 export const T = {
-  pega: 0, // pega
-  peliculas: 0, // películas
-  poste: 0, // poste
-  pegado: 0, // pegado
-  final: 0, // final
-  verdad: 0, // verdad
-  metal: 0, // metal
-  conduce: 0, // conduce
-  humeda: 0, // húmeda
-  roba: 0, // roba
-  saliva: 0, // saliva
-  congela: 0, // congela
-  hielo: 0, // hielo
-  rugosidades: 0, // rugosidades
-  pegamento: 0, // pegamento
-  madera: 0, // madera
-  mal: 0, // mal
-  tiras: 0, // tiras
-  piel: 0, // piel
-  despegarla2: 0, // despegarla
-  agua: 0, // agua
-  derrite: 0, // derrite
-  suelta: 0, // suelta
-  eso: 0, // eso
-  fin: 0, // FIN
+  pega: 0.90, // pega
+  peliculas: 1.96, // películas
+  poste: 3.40, // poste
+  pegado: 4.58, // pegado
+  final: 5.52, // final
+  verdad: 7.84, // verdad
+  metal: 8.76, // metal
+  conduce: 9.00, // conduce
+  humeda: 11.42, // húmeda
+  roba: 12.94, // roba
+  saliva: 14.58, // saliva
+  congela: 15.04, // congela
+  hielo: 16.76, // hielo
+  rugosidades: 17.72, // rugosidades
+  pegamento: 20.68, // pegamento
+  madera: 21.76, // madera
+  mal: 24.22, // mal
+  tiras: 27.20, // tiras
+  piel: 29.56, // piel
+  despegarla2: 30.82, // despegarla
+  agua: 32.00, // agua
+  derrite: 34.12, // derrite
+  suelta: 35.36, // suelta
+  eso: 36.50, // eso
+  fin: 37.60, // FIN
 };
 
 const METAL = "#A8B4C8";

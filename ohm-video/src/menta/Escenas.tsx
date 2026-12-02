@@ -7,30 +7,30 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/menta/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Receptor TRPM8 (frío y mentol); TRPV1 (calor y capsaicina).
 export const T = {
-  fria: 0, // fría
-  masticas: 0, // Masticas
-  helada: 0, // helada
-  siempre: 0, // siempre
-  final: 0, // final
-  nervios: 0, // nervios
-  sensor: 0, // sensor
-  proteina: 0, // proteína
-  baja: 0, // baja
-  abre: 0, // abre
-  avisa: 0, // avisa
-  mentol: 0, // mentol
-  encaja: 0, // encaja
-  cambie: 0, // cambie
-  cerebro2: 0, // cerebro
-  engano: 0, // engaño
-  chile: 0, // chile
-  calor: 0, // calor
-  agua2: 0, // agua
-  sensible: 0, // sensible
-  todavia: 0, // todavía
-  helada2: 0, // helada
-  eso: 0, // eso
-  fin: 0, // FIN
+  fria: 0.92, // fría
+  masticas: 1.70, // Masticas
+  helada: 4.04, // helada
+  siempre: 5.96, // siempre
+  final: 6.84, // final
+  nervios: 10.28, // nervios
+  sensor: 11.16, // sensor
+  proteina: 12.44, // proteína
+  baja: 15.86, // baja
+  abre: 16.70, // abre
+  avisa: 17.34, // avisa
+  mentol: 19.52, // mentol
+  encaja: 20.46, // encaja
+  cambie: 23.14, // cambie
+  cerebro2: 24.54, // cerebro
+  engano: 27.60, // engaño
+  chile: 28.88, // chile
+  calor: 30.38, // calor
+  agua2: 31.44, // agua
+  sensible: 33.88, // sensible
+  todavia: 36.86, // todavía
+  helada2: 38.42, // helada
+  eso: 39.36, // eso
+  fin: 40.44, // FIN
 };
 
 const MENTA = "#3DDC9A";
@@ -202,7 +202,7 @@ export const Agua: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.agua2, T.eso], [1, 1.06])}>
-        <g transform="translate(260 980)">
+        <g transform="translate(170 980) scale(0.85)">
           <path d="M -90 -150 L 90 -150 L 70 150 L -70 150 Z" fill="#6AB8FF" opacity={0.7} />
           <path d="M -100 -170 L 100 -170 L 76 160 L -76 160 Z" fill="none" stroke="#E9F4FF" strokeWidth={6} />
         </g>
