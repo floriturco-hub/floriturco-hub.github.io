@@ -43,6 +43,13 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { DunasCantan, DURACION_DUNAS_CANTAN_S } from "./dunas/DunasCantan";
+import { PeritoMoreno, DURACION_PERITO_MORENO_S } from "./peritomoreno/PeritoMoreno";
+import { SaltoAngel, DURACION_SALTO_ANGEL_S } from "./saltoangel/SaltoAngel";
+import { Atrapanieblas, DURACION_ATRAPANIEBLAS_S } from "./atrapanieblas/Atrapanieblas";
+import { Pororoca, DURACION_POROROCA_S } from "./pororoca/Pororoca";
+import { UyuniEspejo, DURACION_UYUNI_ESPEJO_S } from "./uyuni/UyuniEspejo";
+import { CanoCristales, DURACION_CANO_CRISTALES_S } from "./canocristales/CanoCristales";
 import { LibroViejo, DURACION_LIBRO_VIEJO_S } from "./libroviejo/LibroViejo";
 import { LapizEspacio, DURACION_LAPIZ_ESPACIO_S } from "./lapizespacio/LapizEspacio";
 import { OrigamiEspacio, DURACION_ORIGAMI_ESPACIO_S } from "./origami/OrigamiEspacio";
@@ -3807,6 +3814,62 @@ export const RemotionRoot: React.FC = () => {
         id="LibroViejo"
         component={LibroViejo}
         durationInFrames={Math.round(DURACION_LIBRO_VIEJO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CanoCristales"
+        component={CanoCristales}
+        durationInFrames={Math.round(DURACION_CANO_CRISTALES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="UyuniEspejo"
+        component={UyuniEspejo}
+        durationInFrames={Math.round(DURACION_UYUNI_ESPEJO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Pororoca"
+        component={Pororoca}
+        durationInFrames={Math.round(DURACION_POROROCA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Atrapanieblas"
+        component={Atrapanieblas}
+        durationInFrames={Math.round(DURACION_ATRAPANIEBLAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SaltoAngel"
+        component={SaltoAngel}
+        durationInFrames={Math.round(DURACION_SALTO_ANGEL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PeritoMoreno"
+        component={PeritoMoreno}
+        durationInFrames={Math.round(DURACION_PERITO_MORENO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="DunasCantan"
+        component={DunasCantan}
+        durationInFrames={Math.round(DURACION_DUNAS_CANTAN_S * 30)}
         fps={30}
         width={1080}
         height={1920}
