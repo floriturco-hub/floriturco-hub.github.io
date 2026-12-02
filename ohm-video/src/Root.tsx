@@ -43,6 +43,17 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { LibroViejo, DURACION_LIBRO_VIEJO_S } from "./libroviejo/LibroViejo";
+import { LapizEspacio, DURACION_LAPIZ_ESPACIO_S } from "./lapizespacio/LapizEspacio";
+import { OrigamiEspacio, DURACION_ORIGAMI_ESPACIO_S } from "./origami/OrigamiEspacio";
+import { AguaOxigenada, DURACION_AGUA_OXIGENADA_S } from "./aguaoxigenada/AguaOxigenada";
+import { LanaEncoge, DURACION_LANA_ENCOGE_S } from "./lana/LanaEncoge";
+import { CablesEnredan, DURACION_CABLES_ENREDAN_S } from "./cables/CablesEnredan";
+import { VentiladorDormir, DURACION_VENTILADOR_DORMIR_S } from "./ventilador/VentiladorDormir";
+import { CandadoAgujero, DURACION_CANDADO_AGUJERO_S } from "./candadohueco/CandadoAgujero";
+import { LucesAvion, DURACION_LUCES_AVION_S } from "./lucesavion/LucesAvion";
+import { GloboAerostatico, DURACION_GLOBO_AEROSTATICO_S } from "./globoaero/GloboAerostatico";
+import { BalastoVias, DURACION_BALASTO_VIAS_S } from "./balasto/BalastoVias";
 import { BulboBarco, DURACION_BULBO_BARCO_S } from "./bulbo/BulboBarco";
 import { EstelaAvion, DURACION_ESTELA_AVION_S } from "./estela/EstelaAvion";
 import { RelojArena, DURACION_RELOJ_ARENA_S } from "./relojarena/RelojArena";
@@ -3708,6 +3719,94 @@ export const RemotionRoot: React.FC = () => {
         id="BulboBarco"
         component={BulboBarco}
         durationInFrames={Math.round(DURACION_BULBO_BARCO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BalastoVias"
+        component={BalastoVias}
+        durationInFrames={Math.round(DURACION_BALASTO_VIAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GloboAerostatico"
+        component={GloboAerostatico}
+        durationInFrames={Math.round(DURACION_GLOBO_AEROSTATICO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LucesAvion"
+        component={LucesAvion}
+        durationInFrames={Math.round(DURACION_LUCES_AVION_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CandadoAgujero"
+        component={CandadoAgujero}
+        durationInFrames={Math.round(DURACION_CANDADO_AGUJERO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VentiladorDormir"
+        component={VentiladorDormir}
+        durationInFrames={Math.round(DURACION_VENTILADOR_DORMIR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CablesEnredan"
+        component={CablesEnredan}
+        durationInFrames={Math.round(DURACION_CABLES_ENREDAN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LanaEncoge"
+        component={LanaEncoge}
+        durationInFrames={Math.round(DURACION_LANA_ENCOGE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AguaOxigenada"
+        component={AguaOxigenada}
+        durationInFrames={Math.round(DURACION_AGUA_OXIGENADA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OrigamiEspacio"
+        component={OrigamiEspacio}
+        durationInFrames={Math.round(DURACION_ORIGAMI_ESPACIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LapizEspacio"
+        component={LapizEspacio}
+        durationInFrames={Math.round(DURACION_LAPIZ_ESPACIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LibroViejo"
+        component={LibroViejo}
+        durationInFrames={Math.round(DURACION_LIBRO_VIEJO_S * 30)}
         fps={30}
         width={1080}
         height={1920}
