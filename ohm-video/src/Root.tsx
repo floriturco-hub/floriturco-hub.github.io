@@ -43,6 +43,14 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { VerBajoAgua, DURACION_VER_BAJO_AGUA_S } from "./verbajoagua/VerBajoAgua";
+import { RascarPicor, DURACION_RASCAR_PICOR_S } from "./rascar/RascarPicor";
+import { VozManana, DURACION_VOZ_MANANA_S } from "./vozmanana/VozManana";
+import { HambreEnojo, DURACION_HAMBRE_ENOJO_S } from "./hambre/HambreEnojo";
+import { PielGallina, DURACION_PIEL_GALLINA_S } from "./pielgallina/PielGallina";
+import { Hipo, DURACION_HIPO_S } from "./hipo/Hipo";
+import { UnasDominante, DURACION_UNAS_DOMINANTE_S } from "./unasdom/UnasDominante";
+import { TiempoVuela, DURACION_TIEMPO_VUELA_S } from "./tiempovuela/TiempoVuela";
 import { CancionPegada, DURACION_CANCION_PEGADA_S } from "./cancion/CancionPegada";
 import { OlorCasa, DURACION_OLOR_CASA_S } from "./olorcasa/OlorCasa";
 import { DejaVu, DURACION_DEJA_VU_S } from "./dejavu/DejaVu";
@@ -3537,6 +3545,70 @@ export const RemotionRoot: React.FC = () => {
         id="CancionPegada"
         component={CancionPegada}
         durationInFrames={Math.round(DURACION_CANCION_PEGADA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TiempoVuela"
+        component={TiempoVuela}
+        durationInFrames={Math.round(DURACION_TIEMPO_VUELA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="UnasDominante"
+        component={UnasDominante}
+        durationInFrames={Math.round(DURACION_UNAS_DOMINANTE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Hipo"
+        component={Hipo}
+        durationInFrames={Math.round(DURACION_HIPO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PielGallina"
+        component={PielGallina}
+        durationInFrames={Math.round(DURACION_PIEL_GALLINA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HambreEnojo"
+        component={HambreEnojo}
+        durationInFrames={Math.round(DURACION_HAMBRE_ENOJO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VozManana"
+        component={VozManana}
+        durationInFrames={Math.round(DURACION_VOZ_MANANA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RascarPicor"
+        component={RascarPicor}
+        durationInFrames={Math.round(DURACION_RASCAR_PICOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VerBajoAgua"
+        component={VerBajoAgua}
+        durationInFrames={Math.round(DURACION_VER_BAJO_AGUA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
