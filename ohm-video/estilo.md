@@ -85,7 +85,7 @@ _(Se irán añadiendo aquí cuando me corrijas algo que te guste.)_
     3. El dato clave destacado (en el ejemplo, **42 minutos**), con el matiz necesario («en un modelo ideal…»).
     4. Una línea de remate con emoji («🌎 ¡La Tierra podría convertirse en un gigantesco péndulo!»).
     5. Línea de canal: «⚡ En **Frecuencia 0**, exploramos…» adaptada al tema.
-    6. Hashtags (6-8): el tema, más #Ciencia #Curiosidades #Frecuencia0.
+    6. Hashtags (10-12), pensados para atraer público aunque no sean del tema exacto (indicación del usuario, 2026-12-02): siempre #Videojuegos #Gaming #Física #Ciencia, más otros de mucho tráfico (#DatoCurioso #SabíasQue #Curiosidades #ParaTi #Viral #Shorts), 1-2 del tema y #Frecuencia0 al final. El gancho retiene; los hashtags solo tienen que traer gente.
   - **Sin asteriscos** (`**`): el usuario prefiere la descripción sin negritas de markdown. Confirmado en el vídeo de la regla.
 - **Flujo de publicación (obligatorio).** Al terminar cada vídeo:
   1. Proponer título y descripción con la plantilla anterior y **preguntar si los aprueba**.

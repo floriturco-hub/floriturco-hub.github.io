@@ -10,6 +10,8 @@ Canal de Shorts de ciencia (TikTok, YouTube Shorts, Reels). Proyecto Remotion en
 
 **Calidad alta (desde el 2026-11-30):** los videos nuevos van con `<Short calidad="alta">` y los efectos de `src/components/Efectos.tsx` (brillo, partículas, ondas, rayos, destellos, sacudida); ver `estilo.md`, §11. No gasta más créditos; el render tarda ~5 min.
 
+**Hashtags (desde el 2026-12-02):** que atraigan público aunque no sean del tema: siempre #Videojuegos #Gaming #Física #Ciencia, más otros de mucho tráfico (#DatoCurioso #SabíasQue #Curiosidades #ParaTi #Viral #Shorts), 1-2 del tema y #Frecuencia0. Ver `estilo.md`, plantilla de descripción.
+
 **Gancho:** la primera frase del guion es un golpe de 3-6 palabras que capte toda la atención en 2 s o menos. Desde el 2026-11-15 es una **pregunta que hace pensar al espectador en el tema** (no sabe cuál es la pregunta inicial), no la respuesta: p. ej. «¿Por qué esta lava nunca para?». Detalles en `estilo.md`, §9.
 
 ## Entrega en Google Drive (obligatorio al terminar cada video)

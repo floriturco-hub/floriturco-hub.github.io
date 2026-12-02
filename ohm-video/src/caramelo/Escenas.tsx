@@ -7,32 +7,32 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/caramelo/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Caramelo genérico de gaulteria, sin marcas.
 export const T = {
-  chispas: 0, // chispas
-  muerde: 0, // Muerde
-  oscuras: 0, // oscuras
-  azules: 0, // azules
-  final: 0, // final
-  casa: 0, // casa
-  llama: 0, // llama
-  triboluminiscencia: 0, // triboluminiscencia
-  romper: 0, // romper
-  partirse: 0, // partirse
-  cargas: 0, // cargas
-  grieta: 0, // grieta
-  descargas: 0, // descargas
-  rayos: 0, // rayos
-  nitrogeno: 0, // nitrógeno
-  ultravioleta: 0, // ultravioleta
-  aceite: 0, // aceite
-  invisible: 0, // invisible
-  azul: 0, // azul
-  como2: 0, // Cómo
-  apaga: 0, // Apaga
-  ojos: 0, // ojos
-  espejo: 0, // espejo
-  abierta: 0, // abierta
-  eso: 0, // eso
-  fin: 0, // FIN
+  chispas: 1.22, // chispas
+  muerde: 2.34, // Muerde
+  oscuras: 3.90, // oscuras
+  azules: 5.42, // azules
+  final: 6.38, // final
+  casa: 8.06, // casa
+  llama: 8.92, // llama
+  triboluminiscencia: 9.18, // triboluminiscencia
+  romper: 11.68, // romper
+  partirse: 14.12, // partirse
+  cargas: 16.22, // cargas
+  grieta: 18.16, // grieta
+  descargas: 19.66, // descargas
+  rayos: 20.54, // rayos
+  nitrogeno: 22.38, // nitrógeno
+  ultravioleta: 23.44, // ultravioleta
+  aceite: 24.56, // aceite
+  invisible: 27.12, // invisible
+  azul: 28.26, // azul
+  como2: 29.26, // Cómo
+  apaga: 30.82, // Apaga
+  ojos: 32.46, // ojos
+  espejo: 34.70, // espejo
+  abierta: 35.76, // abierta
+  eso: 36.66, // eso
+  fin: 38.40, // FIN
 };
 
 const AZUL = "#6AB8FF";

@@ -43,6 +43,11 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { LataConcava, DURACION_LATA_CONCAVA_S } from "./latacava/LataConcava";
+import { VentanasAvion, DURACION_VENTANAS_AVION_S } from "./ventanasavion/VentanasAvion";
+import { SemaforoSensor, DURACION_SEMAFORO_S } from "./semaforoespira/SemaforoSensor";
+import { Cremallera, DURACION_CREMALLERA_S } from "./cremallera/Cremallera";
+import { CarameloChispas, DURACION_CARAMELO_S } from "./caramelo/CarameloChispas";
 import { PinaGelatina, DURACION_PINA_GELATINA_S } from "./pinagelatina/PinaGelatina";
 import { GuinnessBurbujas, DURACION_GUINNESS_S } from "./guinness/GuinnessBurbujas";
 import { GloboFuego, DURACION_GLOBO_FUEGO_S } from "./globofuego/GloboFuego";
@@ -2997,6 +3002,46 @@ export const RemotionRoot: React.FC = () => {
         id="PinaGelatina"
         component={PinaGelatina}
         durationInFrames={Math.round(DURACION_PINA_GELATINA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CarameloChispas"
+        component={CarameloChispas}
+        durationInFrames={Math.round(DURACION_CARAMELO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Cremallera"
+        component={Cremallera}
+        durationInFrames={Math.round(DURACION_CREMALLERA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SemaforoSensor"
+        component={SemaforoSensor}
+        durationInFrames={Math.round(DURACION_SEMAFORO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VentanasAvion"
+        component={VentanasAvion}
+        durationInFrames={Math.round(DURACION_VENTANAS_AVION_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LataConcava"
+        component={LataConcava}
+        durationInFrames={Math.round(DURACION_LATA_CONCAVA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
