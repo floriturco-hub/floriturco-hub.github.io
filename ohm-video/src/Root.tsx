@@ -43,6 +43,12 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { SaharaVerde, DURACION_SAHARA_VERDE_S } from "./saharaverde/SaharaVerde";
+import { EverestCrece, DURACION_EVEREST_CRECE_S } from "./everest/EverestCrece";
+import { Geiser, DURACION_GEISER_S } from "./geiser/Geiser";
+import { BahiaBrilla, DURACION_BAHIA_BRILLA_S } from "./bahiabrilla/BahiaBrilla";
+import { CraterDarvaza, DURACION_CRATER_DARVAZA_S } from "./darvaza/CraterDarvaza";
+import { GlaciarSangra, DURACION_GLACIAR_SANGRA_S } from "./glaciarsangra/GlaciarSangra";
 import { DunasCantan, DURACION_DUNAS_CANTAN_S } from "./dunas/DunasCantan";
 import { PeritoMoreno, DURACION_PERITO_MORENO_S } from "./peritomoreno/PeritoMoreno";
 import { SaltoAngel, DURACION_SALTO_ANGEL_S } from "./saltoangel/SaltoAngel";
@@ -3870,6 +3876,54 @@ export const RemotionRoot: React.FC = () => {
         id="DunasCantan"
         component={DunasCantan}
         durationInFrames={Math.round(DURACION_DUNAS_CANTAN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GlaciarSangra"
+        component={GlaciarSangra}
+        durationInFrames={Math.round(DURACION_GLACIAR_SANGRA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CraterDarvaza"
+        component={CraterDarvaza}
+        durationInFrames={Math.round(DURACION_CRATER_DARVAZA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BahiaBrilla"
+        component={BahiaBrilla}
+        durationInFrames={Math.round(DURACION_BAHIA_BRILLA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Geiser"
+        component={Geiser}
+        durationInFrames={Math.round(DURACION_GEISER_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EverestCrece"
+        component={EverestCrece}
+        durationInFrames={Math.round(DURACION_EVEREST_CRECE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SaharaVerde"
+        component={SaharaVerde}
+        durationInFrames={Math.round(DURACION_SAHARA_VERDE_S * 30)}
         fps={30}
         width={1080}
         height={1920}
