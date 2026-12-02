@@ -43,6 +43,13 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { MariposaMonarca, DURACION_MARIPOSA_MONARCA_S } from "./monarca/MariposaMonarca";
+import { OsoPolar, DURACION_OSO_POLAR_S } from "./osopolar/OsoPolar";
+import { Colibri, DURACION_COLIBRI_S } from "./colibri/Colibri";
+import { Ajolote, DURACION_AJOLOTE_S } from "./ajolote/Ajolote";
+import { EscarabajoBombardero, DURACION_ESCARABAJO_BOMBARDERO_S } from "./escarabajo/EscarabajoBombardero";
+import { PulgaSalto, DURACION_PULGA_SALTO_S } from "./pulga/PulgaSalto";
+import { GeckoTecho, DURACION_GECKO_TECHO_S } from "./gecko/GeckoTecho";
 import { AbejaMuere, DURACION_ABEJA_MUERE_S } from "./abejamuere/AbejaMuere";
 import { PajarosV, DURACION_PAJAROS_V_S } from "./pajarosv/PajarosV";
 import { DelfinDormir, DURACION_DELFIN_DORMIR_S } from "./delfindormir/DelfinDormir";
@@ -4086,6 +4093,62 @@ export const RemotionRoot: React.FC = () => {
         id="AbejaMuere"
         component={AbejaMuere}
         durationInFrames={Math.round(DURACION_ABEJA_MUERE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GeckoTecho"
+        component={GeckoTecho}
+        durationInFrames={Math.round(DURACION_GECKO_TECHO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PulgaSalto"
+        component={PulgaSalto}
+        durationInFrames={Math.round(DURACION_PULGA_SALTO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EscarabajoBombardero"
+        component={EscarabajoBombardero}
+        durationInFrames={Math.round(DURACION_ESCARABAJO_BOMBARDERO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Ajolote"
+        component={Ajolote}
+        durationInFrames={Math.round(DURACION_AJOLOTE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Colibri"
+        component={Colibri}
+        durationInFrames={Math.round(DURACION_COLIBRI_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OsoPolar"
+        component={OsoPolar}
+        durationInFrames={Math.round(DURACION_OSO_POLAR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MariposaMonarca"
+        component={MariposaMonarca}
+        durationInFrames={Math.round(DURACION_MARIPOSA_MONARCA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
