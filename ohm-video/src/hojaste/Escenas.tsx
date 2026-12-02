@@ -208,8 +208,8 @@ export const Paredes: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <g opacity={aparece(t, T.girar)}>
           {[880, 1000, 1120].map((y) => (
             <g key={y}>
-              <Flecha x1={470} y1={y} x2={320} y2={y} color={C.orange} grosor={7} />
-              <Flecha x1={610} y1={y} x2={760} y2={y} color={C.orange} grosor={7} />
+              <Flecha x1={470} y1={y} x2={320} y2={y} color="#FFF2D0" grosor={7} />
+              <Flecha x1={610} y1={y} x2={760} y2={y} color="#FFF2D0" grosor={7} />
             </g>
           ))}
         </g>
@@ -236,8 +236,8 @@ export const Fondo: React.FC<{ readonly t0: number }> = ({ t0 }) => {
             const l = i === 3 ? 150 - 90 * aparece(t, T.debil - 0.4) : 150;
             return (
               <g key={y}>
-                <Flecha x1={470} y1={y} x2={470 - l} y2={y} color={i === 3 ? C.red : C.orange} grosor={7} op={i === 3 ? roce : 0.5} />
-                <Flecha x1={610} y1={y} x2={610 + l} y2={y} color={i === 3 ? C.red : C.orange} grosor={7} op={i === 3 ? roce : 0.5} />
+                <Flecha x1={470} y1={y} x2={470 - l} y2={y} color={i === 3 ? C.red : "#FFF2D0"} grosor={7} op={i === 3 ? roce : 0.5} />
+                <Flecha x1={610} y1={y} x2={610 + l} y2={y} color={i === 3 ? C.red : "#FFF2D0"} grosor={7} op={i === 3 ? roce : 0.5} />
               </g>
             );
           })}
@@ -290,19 +290,19 @@ export const Rios: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   const p = interpolate(t, [T.einstein2, T.curvas], [0, 1], clamp);
   const amp = 120 + 140 * p;
   const pts = new Array(41).fill(0).map((_, i) => {
-    const y = 560 + i * 24;
+    const y = 790 + i * 15;
     return `${540 + amp * Math.sin((i / 40) * Math.PI * 3)},${y}`;
   });
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.en, T.fin + 0.5], [1, 1.08])}>
-        <rect x={-60} y={480} width={1200} height={1060} fill="#3B6E2E" />
+        <rect x={-60} y={740} width={1200} height={700} rx={30} fill="#3B6E2E" />
         <polyline points={pts.join(" ")} fill="none" stroke="#C8B48A" strokeWidth={130} strokeLinecap="round" strokeLinejoin="round" />
         <polyline points={pts.join(" ")} fill="none" stroke="#3A8FD8" strokeWidth={100} strokeLinecap="round" strokeLinejoin="round" />
         <polyline points={pts.join(" ")} fill="none" stroke="#BFE8FF" strokeWidth={4} strokeDasharray="20 30" strokeDashoffset={-t * 80} opacity={0.8} />
-        <Cifra x={540} y={720} texto="1926" sub="Einstein" op={aparece(t, T.en)} color={C.yellow} w={380} />
+        <Cifra x={540} y={620} texto="1926" sub="Einstein" op={aparece(t, T.en)} color={C.yellow} w={380} />
         <g opacity={aparece(t, T.rios)}>
-          <Flecha x1={540 + amp - 60} y1={1100} x2={540 + amp + 50} y2={1100} color={C.red} grosor={6} />
+          <Flecha x1={540 + amp - 60} y1={940} x2={540 + amp + 50} y2={940} color={C.red} grosor={6} />
           <Texto x={540} y={1470} size={36} color={C.white}>
             la misma corriente curva los ríos
           </Texto>

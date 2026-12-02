@@ -131,7 +131,7 @@ export const Bucle: React.FC<{ readonly t0: number }> = ({ t0 }) => {
 };
 
 const SX = 540;
-const SY = 1000;
+const SY = 1060;
 const RO = 360;
 
 // C. La Tierra va a 30 km/s alrededor del Sol, y todo lo que lanzas lleva esa velocidad de lado

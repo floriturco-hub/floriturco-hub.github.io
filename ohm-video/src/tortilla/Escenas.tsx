@@ -1,6 +1,6 @@
 import { interpolate, random } from "remotion";
 import { Destello, Onda, Particulas } from "../components/Efectos";
-import { BucleAbierto, Cifra, Cruz } from "../components/Piezas";
+import { BucleAbierto, Cifra, Cruz, Persona } from "../components/Piezas";
 import { aparece, Flash, Lienzo, Tarjeta, Texto } from "../components/Short";
 import { C, clamp, useT } from "../theme";
 
@@ -199,10 +199,10 @@ export const Cal: React.FC<{ readonly t0: number }> = ({ t0 }) => {
     <>
       <Lienzo zoom={interpolate(t, [T.la, T.cuando], [1, 1.05])}>
         <Grano t={t} cascara={cascara} jaula={jaula} masa={aparece(t, T.masa)} />
-        <Texto x={540} y={600} size={40} color={C.white} op={aparece(t, T.ablanda) * (1 - aparece(t, T.masa))}>
+        <Texto x={540} y={600} size={40} color={C.white} op={interpolate(t, [T.ablanda - 0.1, T.ablanda + 0.3, T.masa - 0.45, T.masa - 0.15], [0, 1, 1, 0], clamp)}>
           ablanda la cáscara
         </Texto>
-        <Texto x={540} y={600} size={40} color={C.white} op={aparece(t, T.masa) * (1 - aparece(t, T.libera))}>
+        <Texto x={540} y={600} size={40} color={C.white} op={interpolate(t, [T.masa - 0.1, T.masa + 0.3, T.libera - 0.45, T.libera - 0.15], [0, 1, 1, 0], clamp)}>
           la masa se une
         </Texto>
         <Texto x={540} y={600} size={44} color={C.cyan} op={aparece(t, T.libera)}>
@@ -265,11 +265,15 @@ const Sintoma: React.FC<{ readonly y: number; readonly op: number; readonly text
 // F. En zonas pobres comían casi solo maíz: apareció la pelagra (piel, diarrea, confusión)
 export const Pelagra: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   const t = useT(t0);
-  const sintomas = aparece(t, T.pelagra - 0.2);
+  const sintomas = aparece(t, T.pelagra);
+  const antes = 1 - aparece(t, T.pelagra - 0.5);
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.regiones, T.durante], [1, 1.05])}>
-        <g opacity={1 - sintomas}>
+        <g opacity={antes}>
+          {[300, 540, 780].map((x, i) => (
+            <Persona key={x} x={x} y={1250} s={0.85} color="#5A5478" op={aparece(t, [T.italia, T.espana, T.estados][i]) * (1 - aparece(t, T.solo - 0.4))} />
+          ))}
           {[
             ["Italia", T.italia],
             ["España", T.espana],

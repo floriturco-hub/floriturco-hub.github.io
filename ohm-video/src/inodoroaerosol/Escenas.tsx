@@ -1,6 +1,6 @@
 import { interpolate, random } from "remotion";
 import { Destello, Particulas, sacudida } from "../components/Efectos";
-import { BucleAbierto, Cifra, Persona } from "../components/Piezas";
+import { BucleAbierto, Cifra, Persona, Reloj } from "../components/Piezas";
 import { aparece, Flash, Lienzo, Texto } from "../components/Short";
 import { C, clamp, useT } from "../theme";
 
@@ -218,6 +218,7 @@ export const Flotan: React.FC<{ readonly t0: number }> = ({ t0 }) => {
             </g>
           ))}
         </g>
+        <Reloj x={540} y={1360} r={100} frac={interpolate(t, [T.flotar, T.bajar], [0, 0.9], clamp)} op={aparece(t, T.flotar)} color={C.cyan} />
         <Texto x={540} y={500} size={36} color={C.white} op={aparece(t, T.flotar)}>
           flotan varios minutos
         </Texto>

@@ -75,8 +75,15 @@ const Corte: React.FC<{ readonly t: number; readonly hi: number; readonly hd: nu
   return (
     <g>
       <path d="M 230 700 L 850 700 L 850 1380 L 230 1380 Z" fill="#3A2030" rx={40} />
-      {lado(-1, hi)}
-      {lado(1, hd)}
+      <defs>
+        <clipPath id="cavidad">
+          <rect x={232} y={700} width={616} height={680} />
+        </clipPath>
+      </defs>
+      <g clipPath="url(#cavidad)">
+        {lado(-1, hi)}
+        {lado(1, hd)}
+      </g>
       <rect x={526} y={700} width={28} height={680} rx={12} fill={MUCOSA} stroke="#B03A4A" strokeWidth={4} />
       <rect x={200} y={680} width={40} height={720} rx={16} fill={PIEL} />
       <rect x={840} y={680} width={40} height={720} rx={16} fill={PIEL} />
@@ -100,7 +107,7 @@ const Inicio: React.FC<{ readonly t: number; readonly q: number }> = ({ t, q }) 
   <>
     <Nariz ti={0.9} td={0.1} s={1.2} />
     <Particulas t={t % 1.2} d={0} x={624} y={1150} n={14} semilla={`r${Math.floor(t / 1.2)}`} angulo={90} apertura={40} velocidad={260} gravedad={0} vida={0.9} duracion={1} tam={6} colores={["#BFE8FF"]} />
-    <Texto x={300} y={1260} size={150} color={C.yellow} op={q}>
+    <Texto x={860} y={780} size={150} color={C.yellow} op={q}>
       ?
     </Texto>
   </>

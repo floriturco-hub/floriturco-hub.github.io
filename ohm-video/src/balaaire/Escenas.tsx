@@ -1,6 +1,6 @@
 import { interpolate, random } from "remotion";
 import { Destello, Onda, Particulas } from "../components/Efectos";
-import { BucleAbierto, Cifra, Flecha } from "../components/Piezas";
+import { BucleAbierto, Cifra, Cruz, Flecha } from "../components/Piezas";
 import { aparece, Flash, Lienzo, Texto } from "../components/Short";
 import { C, clamp, useT } from "../theme";
 
@@ -62,10 +62,10 @@ const Ciudad: React.FC<{ readonly luz?: number }> = ({ luz = 1 }) => (
 );
 
 const FUEGOS = [0.3, 1.1, 1.9, 2.7];
-const Fuegos: React.FC<{ readonly t: number; readonly base?: number }> = ({ t, base = 0 }) => (
+const Fuegos: React.FC<{ readonly t: number; readonly base?: number; readonly lados?: boolean }> = ({ t, base = 0, lados = false }) => (
   <>
     {FUEGOS.map((d, i) => (
-      <Particulas key={i} t={t} d={base + d} x={[260, 800, 480, 900][i]} y={[620, 560, 520, 700][i]} n={46} semilla={`fu${i}${base}`}
+      <Particulas key={i} t={t} d={base + d} x={(lados ? [170, 910, 230, 850] : [260, 800, 480, 900])[i]} y={(lados ? [760, 720, 960, 900] : [620, 560, 520, 700])[i]} n={46} semilla={`fu${i}${base}`}
         velocidad={420} gravedad={180} vida={1.3} duracion={0.05} tam={5} colores={[["#FF6A9A", "#FFD27A"], ["#5FC8FF", "#FFFFFF"], ["#3DFFA6", "#FFD27A"], ["#C080FF", "#FF6A9A"]][i]} />
     ))}
   </>
@@ -157,7 +157,7 @@ export const Vertical: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           {[-1, 0, 1].map((k) => (
             <Flecha key={k} x1={540 + k * 120} y1={y + 260} x2={540 + k * 120} y2={y + 120} color="#BFE8FF" grosor={6} />
           ))}
-          <Texto x={800} y={y + 200} size={30} color="#BFE8FF">
+          <Texto x={720} y={y + 200} size={30} color="#BFE8FF" anchor="start">
             el aire la frena
           </Texto>
         </g>
@@ -175,17 +175,29 @@ export const Inclinada: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   const t = useT(t0);
   const p = interpolate(t, [T.inclinada, T.lejos + 0.4], [0, 1], clamp);
   const x = 140 + 820 * p;
-  const y = 1350 - 900 * 4 * p * (1 - p);
-  const ang = (Math.atan2(-900 * 4 * (1 - 2 * p), 820) * 180) / Math.PI;
+  const y = 1350 - 640 * 4 * p * (1 - p);
+  const ang = (Math.atan2(-640 * 4 * (1 - 2 * p), 820) * 180) / Math.PI;
   const tray = new Array(40).fill(0).map((_, i) => {
     const u = (i / 39) * p;
-    return `${140 + 820 * u},${1350 - 900 * 4 * u * (1 - u)}`;
+    return `${140 + 820 * u},${1350 - 640 * 4 * u * (1 - u)}`;
   });
+  const vert = aparece(t, T.pero) * (1 - aparece(t, T.inclinada - 0.3));
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.pero, T.por], [1, 1.05])}>
         <rect x={-100} y={1350} width={1280} height={300} fill="#1A1438" />
         <polyline points={tray.join(" ")} fill="none" stroke={LATON} strokeWidth={5} strokeDasharray="16 12" opacity={0.7} filter="url(#brillo)" />
+        {/* casi nadie dispara perfectamente vertical */}
+        <g opacity={vert}>
+          <line x1={540} y1={1340} x2={540} y2={700} stroke={C.white} strokeWidth={6} strokeDasharray="18 14" opacity={0.7} />
+          <Texto x={540} y={660} size={34} color={C.white}>
+            perfectamente vertical
+          </Texto>
+          <Cruz x={540} y={1000} s={80} op={aparece(t, T.pero + 0.4)} />
+          {[-24, -12, 12, 24].map((g, i) => (
+            <line key={g} x1={540} y1={1340} x2={540 + 640 * Math.sin((g * Math.PI) / 180)} y2={1340 - 640 * Math.cos((g * Math.PI) / 180)} stroke={LATON} strokeWidth={6} strokeDasharray="18 14" opacity={aparece(t, T.pero + 1.2 + i * 0.2) * 0.8} />
+          ))}
+        </g>
         <g opacity={aparece(t, T.inclinada)}>
           <Bala x={x} y={y} r={ang} s={1.4} />
         </g>
@@ -211,7 +223,7 @@ export const AnoNuevo: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.por, T.siempre], [1, 1.05])}>
-        <Fuegos t={(t - T.por) % 3.2} base={0} />
+        <Fuegos t={(t - T.por) % 3.2} base={0} lados />
         <Ciudad />
         <Texto x={540} y={540} size={48} color={C.yellow} op={aparece(t, T.ano2)}>
           Año Nuevo

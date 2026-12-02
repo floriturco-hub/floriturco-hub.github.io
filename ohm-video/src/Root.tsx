@@ -43,6 +43,14 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { FuegoAzul, DURACION_FUEGO_AZUL_S } from "./fuegoazul/FuegoAzul";
+import { VacasCebra, DURACION_VACAS_CEBRA_S } from "./vacascebra/VacasCebra";
+import { WombatCubos, DURACION_WOMBAT_S } from "./wombat/WombatCubos";
+import { Moneda51, DURACION_MONEDA51_S } from "./moneda51/Moneda51";
+import { RanaCristal, DURACION_RANA_CRISTAL_S } from "./ranacristal/RanaCristal";
+import { EstacionesColombia, DURACION_ESTACIONES_S } from "./estaciones/EstacionesColombia";
+import { PiedrasNavegantes, DURACION_PIEDRAS_S } from "./piedras/PiedrasNavegantes";
+import { TomateAvion, DURACION_TOMATE_AVION_S } from "./tomateavion/TomateAvion";
 import { CicloNasal, DURACION_CICLO_NASAL_S } from "./ciclonasal/CicloNasal";
 import { TortillaCal, DURACION_TORTILLA_CAL_S } from "./tortilla/TortillaCal";
 import { HojasTe, DURACION_HOJAS_TE_S } from "./hojaste/HojasTe";
@@ -2592,6 +2600,70 @@ export const RemotionRoot: React.FC = () => {
         id="CicloNasal"
         component={CicloNasal}
         durationInFrames={Math.round(DURACION_CICLO_NASAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TomateAvion"
+        component={TomateAvion}
+        durationInFrames={Math.round(DURACION_TOMATE_AVION_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PiedrasNavegantes"
+        component={PiedrasNavegantes}
+        durationInFrames={Math.round(DURACION_PIEDRAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EstacionesColombia"
+        component={EstacionesColombia}
+        durationInFrames={Math.round(DURACION_ESTACIONES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RanaCristal"
+        component={RanaCristal}
+        durationInFrames={Math.round(DURACION_RANA_CRISTAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Moneda51"
+        component={Moneda51}
+        durationInFrames={Math.round(DURACION_MONEDA51_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="WombatCubos"
+        component={WombatCubos}
+        durationInFrames={Math.round(DURACION_WOMBAT_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VacasCebra"
+        component={VacasCebra}
+        durationInFrames={Math.round(DURACION_VACAS_CEBRA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FuegoAzul"
+        component={FuegoAzul}
+        durationInFrames={Math.round(DURACION_FUEGO_AZUL_S * 30)}
         fps={30}
         width={1080}
         height={1920}
