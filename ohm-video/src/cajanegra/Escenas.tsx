@@ -7,31 +7,31 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/cajanegra/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Registradores de vuelo (CVR y FDR): 3.400 G y 1.100 °C.
 export const T = {
-  naranja: 0, // naranja
-  accidente: 0, // accidente
-  buscan: 0, // buscan
-  final: 0, // final
-  realidad: 0, // realidad
-  franjas: 0, // franjas
-  restos: 0, // restos
-  mar: 0, // mar
-  dos: 0, // dos
-  voces: 0, // voces
-  datos: 0, // datos
-  altura: 0, // altura
-  mandos: 0, // mandos
-  cola: 0, // cola
-  choque: 0, // choque
-  agua: 0, // agua
-  baliza: 0, // baliza
-  semanas: 0, // semanas
-  aguanta2: 0, // aguanta
-  golpes: 0, // Golpes
-  gravedad: 0, // gravedad
-  fuego: 0, // fuego
-  grados: 0, // grados
-  asi: 0, // Así
-  fin: 0, // FIN
+  naranja: 1.10, // naranja
+  accidente: 2.52, // accidente
+  buscan: 3.76, // buscan
+  final: 5.42, // final
+  realidad: 7.62, // realidad
+  franjas: 9.48, // franjas
+  restos: 11.70, // restos
+  mar: 12.96, // mar
+  dos: 14.38, // dos
+  voces: 15.86, // voces
+  datos: 18.06, // datos
+  altura: 19.20, // altura
+  mandos: 21.44, // mandos
+  cola: 22.68, // cola
+  choque: 24.84, // choque
+  agua: 25.94, // agua
+  baliza: 26.50, // baliza
+  semanas: 27.76, // semanas
+  aguanta2: 30.06, // aguanta
+  golpes: 30.70, // Golpes
+  gravedad: 32.90, // gravedad
+  fuego: 33.56, // fuego
+  grados: 34.70, // grados
+  asi: 35.46, // Así
+  fin: 37.76, // FIN
 };
 
 const NARANJA = "#F87A1E";

@@ -7,29 +7,29 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/codigobarras/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Código EAN/UPC; primer escaneo: Troy, Ohio, 26 de junio de 1974.
 export const T = {
-  rayas: 0, // rayas
-  compras: 0, // compras
-  instante: 0, // instante
-  final: 0, // final
-  numeros: 0, // números
-  maquina: 0, // máquina
-  laser: 0, // láser
-  negras: 0, // negras
-  reflejan: 0, // reflejan
-  cada: 0, // Cada
-  grosor: 0, // grosor
-  primeros: 0, // primeros
-  empresa: 0, // empresa
-  producto: 0, // producto
-  ultimo: 0, // último
-  cuenta: 0, // cuenta
-  equivoca: 0, // equivoca
-  cuadra: 0, // cuadra
-  primero2: 0, // primero
-  supermercado: 0, // supermercado
-  chicles: 0, // chicles
-  eso: 0, // Eso
-  fin: 0, // FIN
+  rayas: 0.62, // rayas
+  compras: 2.76, // compras
+  instante: 4.80, // instante
+  final: 5.72, // final
+  numeros: 8.72, // números
+  maquina: 10.10, // máquina
+  laser: 11.02, // láser
+  negras: 13.26, // negras
+  reflejan: 15.94, // reflejan
+  cada: 16.66, // Cada
+  grosor: 19.80, // grosor
+  primeros: 20.64, // primeros
+  empresa: 23.74, // empresa
+  producto: 25.34, // producto
+  ultimo: 26.22, // último
+  cuenta: 28.06, // cuenta
+  equivoca: 29.92, // equivoca
+  cuadra: 31.42, // cuadra
+  primero2: 32.38, // primero
+  supermercado: 35.10, // supermercado
+  chicles: 37.66, // chicles
+  eso: 38.40, // Eso
+  fin: 39.64, // FIN
 };
 
 // Patrón de anchos (módulos) para un código de ejemplo

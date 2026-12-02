@@ -7,28 +7,28 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/perroscolor/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Visión dicromática del perro (conos para azul y amarillo).
 export const T = {
-  gris: 0, // gris
-  negro: 0, // negro
-  final: 0, // final
-  pasto: 0, // pasto
-  mito: 0, // mito
-  conos: 0, // conos
-  rojo: 0, // rojo
-  azul: 0, // azul
-  dos: 0, // dos
-  amarillo: 0, // amarillo
-  colores: 0, // colores
-  daltonica: 0, // daltónica
-  azules: 0, // azules
-  grisaceo: 0, // grisáceo
-  cambio: 0, // cambio
-  luz: 0, // luz
-  movimiento: 0, // movimiento
-  confunden2: 0, // confunden
-  pelota: 0, // pelota
-  tono: 0, // tono
-  perro2: 0, // perro
-  fin: 0, // FIN
+  gris: 0.96, // gris
+  negro: 3.96, // negro
+  final: 4.80, // final
+  pasto: 6.68, // pasto
+  mito: 7.90, // mito
+  conos: 10.06, // conos
+  rojo: 12.76, // rojo
+  azul: 14.10, // azul
+  dos: 15.82, // dos
+  amarillo: 18.14, // amarillo
+  colores: 19.70, // colores
+  daltonica: 21.74, // daltónica
+  azules: 25.16, // azules
+  grisaceo: 28.02, // grisáceo
+  cambio: 29.12, // cambio
+  luz: 30.82, // luz
+  movimiento: 31.96, // movimiento
+  confunden2: 33.58, // confunden
+  pelota: 34.68, // pelota
+  tono: 37.96, // tono
+  perro2: 38.76, // perro
+  fin: 40.12, // FIN
 };
 
 const Perro: React.FC<{ readonly x: number; readonly y: number; readonly s?: number; readonly t?: number }> = ({ x, y, s = 1, t = 0 }) => (

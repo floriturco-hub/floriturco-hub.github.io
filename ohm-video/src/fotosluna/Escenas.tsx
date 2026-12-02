@@ -7,29 +7,29 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/fotosluna/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Exposición corta en las fotos del programa Apolo.
 export const T = {
-  estrellas: 0, // estrellas
-  fotos: 0, // fotos
-  negro: 0, // negro
-  final: 0, // final
-  celular: 0, // celular
-  montaje: 0, // montaje
-  sencilla: 0, // sencilla
-  dia: 0, // día
-  trajes: 0, // trajes
-  sol: 0, // sol
-  aire: 0, // aire
-  quemadas: 0, // quemadas
-  exposicion: 0, // exposición
-  fraccion: 0, // fracción
-  debil: 0, // débil
-  grabada: 0, // grabada
-  estacion: 0, // Estación
-  prueba2: 0, // prueba
-  noche: 0, // noche
-  iluminada: 0, // iluminada
-  negro2: 0, // negro
-  eso: 0, // eso
-  fin: 0, // FIN
+  estrellas: 0.58, // estrellas
+  fotos: 1.82, // fotos
+  negro: 4.22, // negro
+  final: 5.80, // final
+  celular: 6.92, // celular
+  montaje: 9.88, // montaje
+  sencilla: 11.80, // sencilla
+  dia: 13.46, // día
+  trajes: 14.64, // trajes
+  sol: 16.04, // sol
+  aire: 17.34, // aire
+  quemadas: 19.26, // quemadas
+  exposicion: 21.18, // exposición
+  fraccion: 22.78, // fracción
+  debil: 25.16, // débil
+  grabada: 27.32, // grabada
+  estacion: 29.70, // Estación
+  prueba2: 31.10, // prueba
+  noche: 32.00, // noche
+  iluminada: 33.72, // iluminada
+  negro2: 35.56, // negro
+  eso: 36.46, // eso
+  fin: 37.62, // FIN
 };
 
 // Foto lunar: suelo gris iluminado, astronauta, cielo negro; estrellas = 0..1

@@ -7,26 +7,26 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/cerillo/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Fósforo de seguridad (Gustaf Erik Pasch, Suecia, 1844).
 export const T = {
-  cerillo: 0, // cerillo
-  raspas: 0, // raspas
-  fuego: 0, // fuego
-  final: 0, // final
-  cabeza: 0, // cabeza
-  clorato: 0, // clorato
-  azufre: 0, // azufre
-  mezcla: 0, // mezcla
-  tira: 0, // tira
-  rojo: 0, // rojo
-  vidrio: 0, // vidrio
-  raspar: 0, // raspar
-  blanco: 0, // blanco
-  chispa: 0, // chispa
-  madera: 0, // madera
-  solo2: 0, // solo
-  separados: 0, // separados
-  suecia: 0, // Suecia
-  asi: 0, // Así
-  fin: 0, // FIN
+  cerillo: 0.74, // cerillo
+  raspas: 1.70, // raspas
+  fuego: 4.02, // fuego
+  final: 4.88, // final
+  cabeza: 7.68, // cabeza
+  clorato: 8.78, // clorato
+  azufre: 11.30, // azufre
+  mezcla: 13.68, // mezcla
+  tira: 16.78, // tira
+  rojo: 18.34, // rojo
+  vidrio: 18.92, // vidrio
+  raspar: 20.10, // raspar
+  blanco: 24.50, // blanco
+  chispa: 26.94, // chispa
+  madera: 29.30, // madera
+  solo2: 30.64, // solo
+  separados: 34.70, // separados
+  suecia: 36.96, // Suecia
+  asi: 39.36, // Así
+  fin: 40.74, // FIN
 };
 
 const ROJO = "#C83A2A";

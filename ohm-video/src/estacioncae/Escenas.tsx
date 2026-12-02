@@ -7,26 +7,26 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/estacioncae/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Estación Espacial Internacional: ~420 t, ~400 km, ~28.000 km/h.
 export const T = {
-  espacial: 0, // Espacial
-  pesa: 0, // Pesa
-  toneladas: 0, // toneladas
-  kilometros: 0, // kilómetros
-  final: 0, // final
-  gravedad: 0, // gravedad
-  fuerte: 0, // fuerte
-  cayendo: 0, // cayendo
-  truco: 0, // truco
-  lado: 0, // lado
-  curva: 0, // curva
-  nunca: 0, // nunca
-  astronautas: 0, // astronautas
-  flotan: 0, // flotan
-  aire: 0, // aire
-  motores: 0, // motores
-  velocidad2: 0, // velocidad
-  hora: 0, // hora
-  eso: 0, // eso
-  fin: 0, // FIN
+  espacial: 1.06, // Espacial
+  pesa: 2.02, // Pesa
+  toneladas: 3.06, // toneladas
+  kilometros: 5.68, // kilómetros
+  final: 7.38, // final
+  gravedad: 10.06, // gravedad
+  fuerte: 11.00, // fuerte
+  cayendo: 15.88, // cayendo
+  truco: 17.80, // truco
+  lado: 18.86, // lado
+  curva: 21.84, // curva
+  nunca: 23.26, // nunca
+  astronautas: 25.12, // astronautas
+  flotan: 25.62, // flotan
+  aire: 28.96, // aire
+  motores: 31.26, // motores
+  velocidad2: 32.96, // velocidad
+  hora: 35.68, // hora
+  eso: 36.30, // eso
+  fin: 37.94, // FIN
 };
 
 const Estacion: React.FC<{ readonly x: number; readonly y: number; readonly s?: number; readonly r?: number }> = ({ x, y, s = 1, r = 0 }) => (

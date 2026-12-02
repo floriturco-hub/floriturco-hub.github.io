@@ -7,26 +7,26 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/dron/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Cuadricóptero: dos hélices en cada sentido; guiñada por diferencia de par.
 export const T = {
-  timon: 0, // timón
-  avion: 0, // avión
-  helicoptero: 0, // helicóptero
-  cuatro: 0, // cuatro
-  final: 0, // final
-  mismo: 0, // mismo
-  empuja: 0, // empuja
-  levanta: 0, // levanta
-  contrario: 0, // contrario
-  frasco: 0, // frasco
-  vueltas: 0, // vueltas
-  cancelan: 0, // cancelan
-  avanzar: 0, // avanzar
-  inclina: 0, // inclina
-  girar2: 0, // girar
-  acelera: 0, // Acelera
-  frena: 0, // frena
-  desequilibrio: 0, // desequilibrio
-  asi: 0, // Así
-  fin: 0, // FIN
+  timon: 1.06, // timón
+  avion: 2.08, // avión
+  helicoptero: 3.48, // helicóptero
+  cuatro: 6.80, // cuatro
+  final: 8.34, // final
+  mismo: 9.84, // sí mismo
+  empuja: 11.36, // empuja
+  levanta: 13.10, // levanta
+  contrario: 17.46, // contrario
+  frasco: 19.08, // frasco
+  vueltas: 21.98, // dé vueltas
+  cancelan: 26.68, // cancelan
+  avanzar: 27.76, // avanzar
+  inclina: 30.44, // inclina
+  girar2: 32.34, // girar
+  acelera: 33.00, // Acelera
+  frena: 34.98, // frena
+  desequilibrio: 36.42, // desequilibrio
+  asi: 38.58, // Así
+  fin: 39.94, // FIN
 };
 
 const HORARIO = C.cyan;

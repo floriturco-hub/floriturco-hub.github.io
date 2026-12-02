@@ -7,25 +7,25 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/termo/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Vaso de Dewar (1892); aislamiento multicapa en naves espaciales.
 export const T = {
-  termo: 0, // termo
-  cafe: 0, // café
-  tarde: 0, // tarde
-  final: 0, // final
-  tres: 0, // tres
-  tocando: 0, // tocando
-  aire: 0, // aire
-  radiacion: 0, // radiación
-  bloquea: 0, // bloquea
-  paredes: 0, // paredes
-  vacio: 0, // vacío
-  corrientes: 0, // corrientes
-  espejos: 0, // espejos
-  tapon: 0, // tapón
-  invento: 0, // inventó
-  naves2: 0, // naves
-  mantas: 0, // mantas
-  asi: 0, // Así
-  fin: 0, // FIN
+  termo: 1.14, // termo
+  cafe: 2.10, // café
+  tarde: 3.58, // tarde
+  final: 5.30, // final
+  tres: 9.46, // tres
+  tocando: 10.52, // tocando
+  aire: 11.80, // aire
+  radiacion: 13.02, // radiación
+  bloquea: 17.30, // bloquea
+  paredes: 19.10, // paredes
+  vacio: 22.38, // vacío
+  corrientes: 25.90, // con corrientes
+  espejos: 28.40, // espejos
+  tapon: 31.14, // tapón
+  invento: 33.22, // inventó
+  naves2: 36.64, // naves
+  mantas: 37.60, // mantas
+  asi: 41.14, // Así
+  fin: 42.68, // FIN
 };
 
 const CAFE = "#6A3A1A";

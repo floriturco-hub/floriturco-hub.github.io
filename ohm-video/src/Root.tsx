@@ -43,6 +43,15 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { PerrosColor, DURACION_PERROS_COLOR_S } from "./perroscolor/PerrosColor";
+import { FotosLuna, DURACION_FOTOS_LUNA_S } from "./fotosluna/FotosLuna";
+import { EstacionNoCae, DURACION_ESTACION_NO_CAE_S } from "./estacioncae/EstacionNoCae";
+import { DronGira, DURACION_DRON_GIRA_S } from "./dron/DronGira";
+import { Cerillo, DURACION_CERILLO_S } from "./cerillo/Cerillo";
+import { CajaNegra, DURACION_CAJA_NEGRA_S } from "./cajanegra/CajaNegra";
+import { CodigoBarras, DURACION_CODIGO_BARRAS_S } from "./codigobarras/CodigoBarras";
+import { TermoCalor, DURACION_TERMO_CALOR_S } from "./termo/TermoCalor";
+import { Velcro, DURACION_VELCRO_S } from "./velcro/Velcro";
 import { OlorLluvia, DURACION_OLOR_LLUVIA_S } from "./olorlluvia/OlorLluvia";
 import { VenasAzules, DURACION_VENAS_AZULES_S } from "./venas/VenasAzules";
 import { LenguaPoste, DURACION_LENGUA_POSTE_S } from "./lenguaposte/LenguaPoste";
@@ -3321,6 +3330,78 @@ export const RemotionRoot: React.FC = () => {
         id="OlorLluvia"
         component={OlorLluvia}
         durationInFrames={Math.round(DURACION_OLOR_LLUVIA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Velcro"
+        component={Velcro}
+        durationInFrames={Math.round(DURACION_VELCRO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TermoCalor"
+        component={TermoCalor}
+        durationInFrames={Math.round(DURACION_TERMO_CALOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CodigoBarras"
+        component={CodigoBarras}
+        durationInFrames={Math.round(DURACION_CODIGO_BARRAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CajaNegra"
+        component={CajaNegra}
+        durationInFrames={Math.round(DURACION_CAJA_NEGRA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Cerillo"
+        component={Cerillo}
+        durationInFrames={Math.round(DURACION_CERILLO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="DronGira"
+        component={DronGira}
+        durationInFrames={Math.round(DURACION_DRON_GIRA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EstacionNoCae"
+        component={EstacionNoCae}
+        durationInFrames={Math.round(DURACION_ESTACION_NO_CAE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FotosLuna"
+        component={FotosLuna}
+        durationInFrames={Math.round(DURACION_FOTOS_LUNA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PerrosColor"
+        component={PerrosColor}
+        durationInFrames={Math.round(DURACION_PERROS_COLOR_S * 30)}
         fps={30}
         width={1080}
         height={1920}

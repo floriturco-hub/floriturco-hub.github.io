@@ -7,31 +7,31 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/velcro/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). George de Mestral (Suiza, 1941) y los cadillos de bardana.
 export const T = {
-  velcro: 0, // velcro
-  juntas: 0, // juntas
-  separarlo: 0, // separarlo
-  ruido: 0, // ruido
-  final: 0, // final
-  perro: 0, // perro
-  pegamento: 0, // pegamento
-  ganchitos: 0, // ganchitos
-  lazos: 0, // lazos
-  presionarlas: 0, // presionarlas
-  enganchan: 0, // enganchan
-  aguanta: 0, // aguanta
-  tantos: 0, // tantos
-  peso: 0, // peso
-  tirar: 0, // tirar
-  doblan: 0, // doblan
-  cadena: 0, // cadena
-  paseo2: 0, // paseo
-  ingeniero: 0, // ingeniero
-  cazar: 0, // cazar
-  cadillos: 0, // cadillos
-  microscopio: 0, // microscopio
-  copio: 0, // copió
-  asi: 0, // Así
-  fin: 0, // FIN
+  velcro: 0.72, // velcro
+  juntas: 1.64, // juntas
+  separarlo: 3.56, // separarlo
+  ruido: 4.72, // ruido
+  final: 6.32, // final
+  perro: 7.64, // perro
+  pegamento: 9.42, // pegamento
+  ganchitos: 11.82, // ganchitos
+  lazos: 14.64, // lazos
+  presionarlas: 16.52, // presionarlas
+  enganchan: 18.00, // enganchan
+  aguanta: 19.98, // aguanta
+  tantos: 21.52, // tantos
+  peso: 23.46, // peso
+  tirar: 24.38, // tirar
+  doblan: 25.58, // doblan
+  cadena: 28.54, // cadena
+  paseo2: 30.44, // paseo
+  ingeniero: 32.94, // ingeniero
+  cazar: 35.22, // cazar
+  cadillos: 36.60, // cadillos
+  microscopio: 37.52, // microscopio
+  copio: 39.42, // copió
+  asi: 40.52, // Así
+  fin: 41.74, // FIN
 };
 
 const GANCHO = "#3A6AD8";
