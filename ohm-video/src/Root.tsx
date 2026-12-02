@@ -43,6 +43,11 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { AbejaMuere, DURACION_ABEJA_MUERE_S } from "./abejamuere/AbejaMuere";
+import { PajarosV, DURACION_PAJAROS_V_S } from "./pajarosv/PajarosV";
+import { DelfinDormir, DURACION_DELFIN_DORMIR_S } from "./delfindormir/DelfinDormir";
+import { Ronroneo, DURACION_RONRONEO_S } from "./ronroneo/Ronroneo";
+import { PinguinoPatas, DURACION_PINGUINO_PATAS_S } from "./pinguino/PinguinoPatas";
 import { AbejasHexagono, DURACION_ABEJAS_HEXAGONO_S } from "./abejashex/AbejasHexagono";
 import { MedusaInmortal, DURACION_MEDUSA_INMORTAL_S } from "./medusa/MedusaInmortal";
 import { Tardigrado, DURACION_TARDIGRADO_S } from "./tardigrado/Tardigrado";
@@ -4041,6 +4046,46 @@ export const RemotionRoot: React.FC = () => {
         id="AbejasHexagono"
         component={AbejasHexagono}
         durationInFrames={Math.round(DURACION_ABEJAS_HEXAGONO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PinguinoPatas"
+        component={PinguinoPatas}
+        durationInFrames={Math.round(DURACION_PINGUINO_PATAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Ronroneo"
+        component={Ronroneo}
+        durationInFrames={Math.round(DURACION_RONRONEO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="DelfinDormir"
+        component={DelfinDormir}
+        durationInFrames={Math.round(DURACION_DELFIN_DORMIR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PajarosV"
+        component={PajarosV}
+        durationInFrames={Math.round(DURACION_PAJAROS_V_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AbejaMuere"
+        component={AbejaMuere}
+        durationInFrames={Math.round(DURACION_ABEJA_MUERE_S * 30)}
         fps={30}
         width={1080}
         height={1920}
