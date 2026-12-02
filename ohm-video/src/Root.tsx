@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { CicloNasal, DURACION_CICLO_NASAL_S } from "./ciclonasal/CicloNasal";
+import { TortillaCal, DURACION_TORTILLA_CAL_S } from "./tortilla/TortillaCal";
+import { HojasTe, DURACION_HOJAS_TE_S } from "./hojaste/HojasTe";
+import { HuevoGira, DURACION_HUEVO_GIRA_S } from "./huevogira/HuevoGira";
+import { BasuraSol, DURACION_BASURA_SOL_S } from "./basurasol/BasuraSol";
+import { BalaAire, DURACION_BALA_AIRE_S } from "./balaaire/BalaAire";
+import { CoriolisEcuador, DURACION_CORIOLIS_S } from "./coriolis/CoriolisEcuador";
+import { InodoroAerosol, DURACION_INODORO_AEROSOL_S } from "./inodoroaerosol/InodoroAerosol";
+import { WasabiFalso, DURACION_WASABI_S } from "./wasabi/WasabiFalso";
+import { CocaMc, DURACION_COCAMC_S } from "./cocamc/CocaMc";
 import { AlertaSismica, DURACION_ALERTASISMICA_S } from "./alertasismica/AlertaSismica";
 import { Arrocera, DURACION_ARROCERA_S } from "./arrocera/Arrocera";
 import { PuntoCiego, DURACION_PUNTOCIEGO_S } from "./puntociego/PuntoCiego";
@@ -2502,6 +2512,86 @@ export const RemotionRoot: React.FC = () => {
         id="AlertaSismica"
         component={AlertaSismica}
         durationInFrames={Math.round(DURACION_ALERTASISMICA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CocaMc"
+        component={CocaMc}
+        durationInFrames={Math.round(DURACION_COCAMC_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="WasabiFalso"
+        component={WasabiFalso}
+        durationInFrames={Math.round(DURACION_WASABI_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="InodoroAerosol"
+        component={InodoroAerosol}
+        durationInFrames={Math.round(DURACION_INODORO_AEROSOL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CoriolisEcuador"
+        component={CoriolisEcuador}
+        durationInFrames={Math.round(DURACION_CORIOLIS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BalaAire"
+        component={BalaAire}
+        durationInFrames={Math.round(DURACION_BALA_AIRE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BasuraSol"
+        component={BasuraSol}
+        durationInFrames={Math.round(DURACION_BASURA_SOL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HuevoGira"
+        component={HuevoGira}
+        durationInFrames={Math.round(DURACION_HUEVO_GIRA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HojasTe"
+        component={HojasTe}
+        durationInFrames={Math.round(DURACION_HOJAS_TE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TortillaCal"
+        component={TortillaCal}
+        durationInFrames={Math.round(DURACION_TORTILLA_CAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CicloNasal"
+        component={CicloNasal}
+        durationInFrames={Math.round(DURACION_CICLO_NASAL_S * 30)}
         fps={30}
         width={1080}
         height={1920}
