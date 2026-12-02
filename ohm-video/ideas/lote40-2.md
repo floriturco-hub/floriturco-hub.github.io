@@ -9,36 +9,36 @@ Estado por video: guion → narración → Whisper → escenas → MP4 → Drive
 | # | Carpeta | MP4 | Composición | Estado |
 |---|---|---|---|---|
 | 1 | `huevosmarrones` | `huevos-marrones` | `HuevosMarrones` | MP4 + Drive (2026-12-02) |
-| 2 | `tomatesabor` | `tomate-sin-sabor` | `TomateSinSabor` | narración + escenas |
+| 2 | `tomatesabor` | `tomate-sin-sabor` | `TomateSinSabor` | MP4 + Drive (2026-12-02) |
 | 3 | `cocavidrio` | `coca-vidrio` | `CocaVidrio` | MP4 + Drive (2026-12-02) |
 | 4 | `apio` | `apio-calorias` | `ApioCalorias` | MP4 + Drive (2026-12-02) |
-| 5 | `aranas` | `aranas-dormir` | `AranasDormir` | narración + escenas |
-| 6 | `afeitar` | `afeitar-pelo` | `AfeitarPelo` | narración + escenas |
-| 7 | `pezmemoria` | `pez-memoria` | `PezMemoria` | narración + escenas |
-| 8 | `murcielagos` | `murcielagos-ciegos` | `MurcielagosCiegos` | narración + escenas |
-| 9 | `avestruz` | `avestruz-cabeza` | `AvestruzCabeza` | narración + escenas |
-| 10 | `cucaracha` | `cucaracha-bomba` | `CucarachaBomba` | narración + escenas |
-| 11 | `lunadesaparece` | `luna-desaparece` | `LunaDesaparece` | narración + escenas |
-| 12 | `agujeronegro` | `agujero-negro` | `AgujeroNegro` | narración + escenas |
-| 13 | `cucharada` | `cucharada-estrella` | `CucharadaEstrella` | narración + escenas |
-| 14 | `reactor` | `reactor-nadar` | `ReactorNadar` | narración + escenas |
-| 15 | `huracanbomba` | `huracan-bomba` | `HuracanBomba` | narración + escenas |
-| 16 | `volcanbasura` | `volcan-basura` | `VolcanBasura` | narración + escenas |
-| 17 | `arrozrecalentado` | `arroz-recalentado` | `ArrozRecalentado` | narración + escenas |
-| 18 | `parmesano` | `parmesano-cristales` | `ParmesanoCristales` | narración + escenas |
-| 19 | `tecolor` | `te-cambia-color` | `TeCambiaColor` | narración + escenas |
-| 20 | `hieloseco` | `hielo-seco` | `HieloSeco` | narración + escenas |
-| 21 | `mentos` | `mentos-coca` | `MentosCoca` | narración + escenas |
-| 22 | `papaverde` | `papa-verde` | `PapaVerde` | narración + escenas |
-| 23 | `aluminio` | `aluminio-lado` | `AluminioLado` | narración + escenas |
-| 24 | `salhervir` | `sal-hervir` | `SalHervir` | narración + escenas |
-| 25 | `botijo` | `botijo-frio` | `BotijoFrio` | narración + escenas |
-| 26 | `huesorisa` | `hueso-risa` | `HuesoRisa` | narración + escenas |
-| 27 | `cerebrohelado` | `cerebro-congelado` | `CerebroCongelado` | narración + escenas |
-| 28 | `menta` | `menta-fria` | `MentaFria` | narración + escenas |
-| 29 | `lenguaposte` | `lengua-poste` | `LenguaPoste` | narración + escenas |
-| 30 | `venas` | `venas-azules` | `VenasAzules` | narración + escenas |
-| 31 | `olorlluvia` | `olor-lluvia` | `OlorLluvia` | narración + escenas |
+| 5 | `aranas` | `aranas-dormir` | `AranasDormir` | MP4 + Drive (2026-12-02) |
+| 6 | `afeitar` | `afeitar-pelo` | `AfeitarPelo` | MP4 + Drive (2026-12-02) |
+| 7 | `pezmemoria` | `pez-memoria` | `PezMemoria` | MP4 + Drive (2026-12-02) |
+| 8 | `murcielagos` | `murcielagos-ciegos` | `MurcielagosCiegos` | MP4 + Drive (2026-12-02) |
+| 9 | `avestruz` | `avestruz-cabeza` | `AvestruzCabeza` | MP4 + Drive (2026-12-02) |
+| 10 | `cucaracha` | `cucaracha-bomba` | `CucarachaBomba` | MP4 + Drive (2026-12-02) |
+| 11 | `lunadesaparece` | `luna-desaparece` | `LunaDesaparece` | MP4 + Drive (2026-12-02) |
+| 12 | `agujeronegro` | `agujero-negro` | `AgujeroNegro` | MP4 + Drive (2026-12-02) |
+| 13 | `cucharada` | `cucharada-estrella` | `CucharadaEstrella` | MP4 + Drive (2026-12-02) |
+| 14 | `reactor` | `reactor-nadar` | `ReactorNadar` | MP4 + Drive (2026-12-02) |
+| 15 | `huracanbomba` | `huracan-bomba` | `HuracanBomba` | MP4 + Drive (2026-12-02) |
+| 16 | `volcanbasura` | `volcan-basura` | `VolcanBasura` | MP4 + Drive (2026-12-02) |
+| 17 | `arrozrecalentado` | `arroz-recalentado` | `ArrozRecalentado` | MP4 + Drive (2026-12-02) |
+| 18 | `parmesano` | `parmesano-cristales` | `ParmesanoCristales` | MP4 + Drive (2026-12-02) |
+| 19 | `tecolor` | `te-cambia-color` | `TeCambiaColor` | MP4 + Drive (2026-12-02) |
+| 20 | `hieloseco` | `hielo-seco` | `HieloSeco` | MP4 + Drive (2026-12-02) |
+| 21 | `mentos` | `mentos-coca` | `MentosCoca` | MP4 + Drive (2026-12-02) |
+| 22 | `papaverde` | `papa-verde` | `PapaVerde` | MP4 + Drive (2026-12-02) |
+| 23 | `aluminio` | `aluminio-lado` | `AluminioLado` | MP4 + Drive (2026-12-02) |
+| 24 | `salhervir` | `sal-hervir` | `SalHervir` | MP4 + Drive (2026-12-02) |
+| 25 | `botijo` | `botijo-frio` | `BotijoFrio` | MP4 + Drive (2026-12-02) |
+| 26 | `huesorisa` | `hueso-risa` | `HuesoRisa` | MP4 + Drive (2026-12-02) |
+| 27 | `cerebrohelado` | `cerebro-congelado` | `CerebroCongelado` | MP4 + Drive (2026-12-02) |
+| 28 | `menta` | `menta-fria` | `MentaFria` | MP4 + Drive (2026-12-02) |
+| 29 | `lenguaposte` | `lengua-poste` | `LenguaPoste` | MP4 + Drive (2026-12-02) |
+| 30 | `venas` | `venas-azules` | `VenasAzules` | MP4 + Drive (2026-12-02) |
+| 31 | `olorlluvia` | `olor-lluvia` | `OlorLluvia` | MP4 + Drive (2026-12-02) |
 | 32 | `velcro` | `velcro` | `Velcro` | escenas, sin narración |
 | 33 | `termo` | `termo-calor` | `TermoCalor` | escenas, sin narración |
 | 34 | `codigobarras` | `codigo-barras` | `CodigoBarras` | escenas, sin narración |
