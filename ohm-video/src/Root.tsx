@@ -43,6 +43,11 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { Yakhchal, DURACION_YAKHCHAL_S } from "./yakhchal/Yakhchal";
+import { TunelAzul, DURACION_TUNEL_AZUL_S } from "./tunelazul/TunelAzul";
+import { Oymyakon, DURACION_OYMYAKON_S } from "./oymyakon/Oymyakon";
+import { Sauna90, DURACION_SAUNA_90_S } from "./sauna/Sauna90";
+import { NazareOlas, DURACION_NAZARE_OLAS_S } from "./nazare/NazareOlas";
 import { SaharaVerde, DURACION_SAHARA_VERDE_S } from "./saharaverde/SaharaVerde";
 import { EverestCrece, DURACION_EVEREST_CRECE_S } from "./everest/EverestCrece";
 import { Geiser, DURACION_GEISER_S } from "./geiser/Geiser";
@@ -3924,6 +3929,46 @@ export const RemotionRoot: React.FC = () => {
         id="SaharaVerde"
         component={SaharaVerde}
         durationInFrames={Math.round(DURACION_SAHARA_VERDE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="NazareOlas"
+        component={NazareOlas}
+        durationInFrames={Math.round(DURACION_NAZARE_OLAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Sauna90"
+        component={Sauna90}
+        durationInFrames={Math.round(DURACION_SAUNA_90_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Oymyakon"
+        component={Oymyakon}
+        durationInFrames={Math.round(DURACION_OYMYAKON_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TunelAzul"
+        component={TunelAzul}
+        durationInFrames={Math.round(DURACION_TUNEL_AZUL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Yakhchal"
+        component={Yakhchal}
+        durationInFrames={Math.round(DURACION_YAKHCHAL_S * 30)}
         fps={30}
         width={1080}
         height={1920}
