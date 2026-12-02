@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { TodosSaltan, DURACION_TODOS_SALTAN_S } from "./todossaltan/TodosSaltan";
+import { GirasolSol, DURACION_GIRASOL_S } from "./girasol/GirasolSol";
+import { MurallaEspacio, DURACION_MURALLA_S } from "./muralla/MurallaEspacio";
+import { CamelloJoroba, DURACION_CAMELLO_S } from "./camello/CamelloJoroba";
+import { MonedaRascacielos, DURACION_MONEDA_ALTA_S } from "./monedaalta/MonedaRascacielos";
+import { ChicleTragado, DURACION_CHICLE_S } from "./chicle/ChicleTragado";
+import { EspinacaHierro, DURACION_ESPINACA_S } from "./espinaca/EspinacaHierro";
+import { Descafeinado, DURACION_DESCAFEINADO_S } from "./descafeinado/Descafeinado";
+import { TermostatoFalso, DURACION_TERMOSTATO_FALSO_S } from "./termofalso/TermostatoFalso";
+import { MosquitosExtintos, DURACION_MOSQUITOS_S } from "./mosquitos/MosquitosExtintos";
 import { SalmonTenido, DURACION_SALMON_S } from "./salmon/SalmonTenido";
 import { QuesoCelulosa, DURACION_QUESO_CELULOSA_S } from "./quesorallado/QuesoCelulosa";
 import { SurimiCangrejo, DURACION_SURIMI_S } from "./surimi/SurimiCangrejo";
@@ -2853,6 +2863,86 @@ export const RemotionRoot: React.FC = () => {
         id="SalmonTenido"
         component={SalmonTenido}
         durationInFrames={Math.round(DURACION_SALMON_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MosquitosExtintos"
+        component={MosquitosExtintos}
+        durationInFrames={Math.round(DURACION_MOSQUITOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TermostatoFalso"
+        component={TermostatoFalso}
+        durationInFrames={Math.round(DURACION_TERMOSTATO_FALSO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Descafeinado"
+        component={Descafeinado}
+        durationInFrames={Math.round(DURACION_DESCAFEINADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EspinacaHierro"
+        component={EspinacaHierro}
+        durationInFrames={Math.round(DURACION_ESPINACA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ChicleTragado"
+        component={ChicleTragado}
+        durationInFrames={Math.round(DURACION_CHICLE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MonedaRascacielos"
+        component={MonedaRascacielos}
+        durationInFrames={Math.round(DURACION_MONEDA_ALTA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CamelloJoroba"
+        component={CamelloJoroba}
+        durationInFrames={Math.round(DURACION_CAMELLO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MurallaEspacio"
+        component={MurallaEspacio}
+        durationInFrames={Math.round(DURACION_MURALLA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GirasolSol"
+        component={GirasolSol}
+        durationInFrames={Math.round(DURACION_GIRASOL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TodosSaltan"
+        component={TodosSaltan}
+        durationInFrames={Math.round(DURACION_TODOS_SALTAN_S * 30)}
         fps={30}
         width={1080}
         height={1920}

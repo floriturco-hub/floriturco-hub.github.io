@@ -140,7 +140,7 @@ export const Minerales: React.FC<{ readonly t0: number }> = ({ t0 }) => {
     <>
       <Lienzo zoom={interpolate(t, [T.dicen, T.demas], [1, 1.05])}>
         <g opacity={1 - aparece(t, T.cloruro - 0.3)}>
-          <Cifra x={540} y={900} texto="84" sub="minerales, según la etiqueta" op={aparece(t, T.minerales - 0.3)} color={ROSA} w={560} />
+          <Cifra x={540} y={900} texto="84" sub="minerales, según la etiqueta" op={aparece(t, T.dicen)} color={ROSA} w={560} />
         </g>
         <g opacity={aparece(t, T.cloruro - 0.3)}>
           <circle cx={540} cy={1000} r={260} fill={ROSA} opacity={0.4} />

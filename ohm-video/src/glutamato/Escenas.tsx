@@ -121,7 +121,7 @@ export const Ikeda: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.monosodico, T.umami], [1, 1.05])}>
-        <Cifra x={540} y={680} texto="1908" sub="Kikunae Ikeda, Japón" op={aparece(t, T.quimico - 0.3)} color={C.yellow} w={560} />
+        <Cifra x={540} y={680} texto="1908" sub="Kikunae Ikeda, Japón" op={aparece(t, T.monosodico)} color={C.yellow} w={560} />
         <Persona x={330} y={1300} s={1.2} color={C.purpleLight} op={aparece(t, T.ikeda - 0.2)} />
         <g opacity={aparece(t, T.algas - 0.3)}>
           <path d="M 560 1150 Q 740 1300 920 1150 Z" fill="#E9EEF5" />

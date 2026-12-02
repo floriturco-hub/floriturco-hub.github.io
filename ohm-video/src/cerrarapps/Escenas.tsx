@@ -36,7 +36,12 @@ const Telefono: React.FC<{ readonly x: number; readonly y: number; readonly s?: 
     <rect x={-170} y={-330} width={340} height={660} rx={46} fill="#1A1A24" stroke="#5A6070" strokeWidth={6} />
     <rect x={-150} y={-300} width={300} height={600} rx={30} fill="#0E1426" />
     <rect x={-40} y={-318} width={80} height={14} rx={7} fill="#2A2F3A" />
-    {children}
+    <defs>
+      <clipPath id={`pant${Math.round(x)}${Math.round(y)}`}>
+        <rect x={-150} y={-300} width={300} height={600} rx={30} />
+      </clipPath>
+    </defs>
+    <g clipPath={`url(#pant${Math.round(x)}${Math.round(y)})`}>{children}</g>
   </g>
 );
 
@@ -233,7 +238,7 @@ export const Correo: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <Texto x={540} y={620} size={52} color={C.yellow} op={aparece(t, T.apple2)}>
           2016
         </Texto>
-        <g opacity={aparece(t, T.correo - 0.3)}>
+        <g opacity={aparece(t, T.apple2 + 0.4)}>
           <rect x={140} y={720} width={800} height={520} rx={30} fill="#F2F4F8" />
           <path d="M 140 760 L 540 1000 L 940 760" fill="none" stroke="#C8CED8" strokeWidth={8} />
         </g>

@@ -34,7 +34,7 @@ const AMARILLO = "#F6D24A";
 // Plátano curvo; grueso = más ancho (Gros Michel)
 const Platano: React.FC<{ readonly x: number; readonly y: number; readonly s?: number; readonly r?: number; readonly grueso?: number; readonly color?: string }> = ({ x, y, s = 1, r = 0, grueso = 1, color = AMARILLO }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
-    <path d={`M -170 -40 Q 0 ${90 * grueso} 170 -40 Q 0 ${150 + 30 * grueso} -170 -40 Z`} fill={color} stroke="#C8A030" strokeWidth={4} />
+    <path d={`M -170 -40 Q 0 ${50 * grueso} 170 -40 Q 0 ${170 + 50 * grueso} -170 -40 Z`} fill={color} stroke="#C8A030" strokeWidth={4} />
     <path d="M -170 -40 l -22 -10 l 6 -16 l 24 12 Z" fill="#6A5020" />
     <path d="M 170 -40 l 10 -6 l 4 10 Z" fill="#3A2A10" />
     <path d={`M -120 0 Q 0 ${80 * grueso} 120 0`} stroke="#FFF2A0" strokeWidth={6} fill="none" opacity={0.6} />
@@ -137,6 +137,12 @@ export const GrosMichel: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.pero, T.anos], [1, 1.05])}>
+        <g opacity={aparece(t, T.pero) * (1 - aparece(t, T.variedad - 0.3))}>
+          <Caramelo x={540} y={1000} s={1.4} />
+          <Texto x={540} y={780} size={44} color={C.white}>
+            se parece más a...
+          </Texto>
+        </g>
         <g opacity={aparece(t, T.variedad - 0.3)}>
           <Platano x={540} y={980} s={1.5} r={-12} grueso={1.5} color="#F2C840" />
           <Tarjeta x={240} y={560} w={600} h={130}>

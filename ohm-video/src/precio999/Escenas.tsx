@@ -160,7 +160,7 @@ export const Experimento: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           Universidad de Chicago + MIT
         </Texto>
         {precios.map((p, i) => (
-          <g key={p} opacity={aparece(t, T.catalogos + i * 0.2)}>
+          <g key={p} opacity={aparece(t, T.universidad + i * 0.2)}>
             <rect x={70 + i * 330} y={720} width={280} height={420} rx={20} fill="#F2F4F8" />
             <rect x={70 + i * 330} y={720} width={280} height={60} rx={20} fill="#C8CED8" />
             <Vestido x={210 + i * 330} y={930} s={0.8} />
