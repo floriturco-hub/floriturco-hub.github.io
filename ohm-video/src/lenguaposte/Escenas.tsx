@@ -210,7 +210,7 @@ export const Agua: React.FC<{ readonly t0: number }> = ({ t0 }) => {
             return <circle key={i} cx={780 - 40 * u} cy={840 + u * 260} r={10} fill="#6AB8FF" opacity={1 - u * 0.5} />;
           })}
         </g>
-        <Texto x={540} y={680} size={40} color="#6AB8FF" op={aparece(t, T.agua)}>
+        <Texto x={540} y={1330} size={40} color="#6AB8FF" op={aparece(t, T.agua) * (1 - aparece(t, T.suelta))}>
           agua tibia sobre el metal
         </Texto>
         <Texto x={540} y={1420} size={40} color="#3DDC84" op={aparece(t, T.suelta)}>

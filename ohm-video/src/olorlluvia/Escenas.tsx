@@ -7,28 +7,28 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/olorlluvia/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Petricor: Bear y Thomas (Australia, 1964); aerosoles de gotas: MIT (2015).
 export const T = {
-  lluvia: 0, // lluvia
-  llover: 0, // llover
-  especial: 0, // especial
-  final: 0, // final
-  tiburon: 0, // tiburón
-  petricor: 0, // petricor
-  australia: 0, // Australia
-  aceites: 0, // aceites
-  plantas: 0, // plantas
-  acumulan: 0, // acumulan
-  geosmina: 0, // geosmina
-  bacterias: 0, // bacterias
-  gota: 0, // gota
-  burbujitas: 0, // burbujitas
-  revientan: 0, // revientan
-  moleculas: 0, // moléculas
-  nariz2: 0, // nariz
-  detectas: 0, // Detectas
-  minusculas: 0, // minúsculas
-  tiburon2: 0, // tiburón
-  eso: 0, // eso
-  fin: 0, // FIN
+  lluvia: 0.96, // lluvia
+  llover: 2.28, // llover
+  especial: 4.78, // especial
+  final: 5.88, // final
+  tiburon: 8.30, // tiburón
+  petricor: 11.08, // petricor
+  australia: 13.46, // Australia
+  aceites: 17.04, // aceites
+  plantas: 18.06, // plantas
+  acumulan: 19.62, // acumulan
+  geosmina: 21.78, // geosmina
+  bacterias: 23.82, // bacterias
+  gota: 25.58, // gota
+  burbujitas: 27.56, // burbujitas
+  revientan: 28.96, // revientan
+  moleculas: 30.82, // moléculas
+  nariz2: 32.00, // nariz
+  detectas: 32.66, // Detectas
+  minusculas: 34.48, // minúsculas
+  tiburon2: 37.22, // tiburón
+  eso: 38.10, // eso
+  fin: 39.42, // FIN
 };
 
 const TIERRA = "#8A6A4A";

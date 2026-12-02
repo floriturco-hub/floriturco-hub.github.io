@@ -43,6 +43,7 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { OlorLluvia, DURACION_OLOR_LLUVIA_S } from "./olorlluvia/OlorLluvia";
 import { VenasAzules, DURACION_VENAS_AZULES_S } from "./venas/VenasAzules";
 import { LenguaPoste, DURACION_LENGUA_POSTE_S } from "./lenguaposte/LenguaPoste";
 import { MentaFria, DURACION_MENTA_FRIA_S } from "./menta/MentaFria";
@@ -73,7 +74,6 @@ import { ApioCalorias, DURACION_APIO_CALORIAS_S } from "./apio/ApioCalorias";
 import { CocaVidrio, DURACION_COCA_VIDRIO_S } from "./cocavidrio/CocaVidrio";
 import { TomateSinSabor, DURACION_TOMATE_SIN_SABOR_S } from "./tomatesabor/TomateSinSabor";
 import { HuevosMarrones, DURACION_HUEVOS_MARRONES_S } from "./huevosmarrones/HuevosMarrones";
-import { PastaJugo, DURACION_PASTA_JUGO_S } from "./pastajugo/PastaJugo";
 import { LataConcava, DURACION_LATA_CONCAVA_S } from "./latacava/LataConcava";
 import { VentanasAvion, DURACION_VENTANAS_AVION_S } from "./ventanasavion/VentanasAvion";
 import { SemaforoSensor, DURACION_SEMAFORO_S } from "./semaforoespira/SemaforoSensor";
@@ -3078,14 +3078,6 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
-        id="PastaJugo"
-        component={PastaJugo}
-        durationInFrames={Math.round(DURACION_PASTA_JUGO_S * 30)}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-      <Composition
         id="HuevosMarrones"
         component={HuevosMarrones}
         durationInFrames={Math.round(DURACION_HUEVOS_MARRONES_S * 30)}
@@ -3321,6 +3313,14 @@ export const RemotionRoot: React.FC = () => {
         id="VenasAzules"
         component={VenasAzules}
         durationInFrames={Math.round(DURACION_VENAS_AZULES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OlorLluvia"
+        component={OlorLluvia}
+        durationInFrames={Math.round(DURACION_OLOR_LLUVIA_S * 30)}
         fps={30}
         width={1080}
         height={1920}

@@ -154,11 +154,17 @@ export const Compara: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <rect x={140} y={860} width={360} height={360} rx={24} fill={PIEL} />
         <rect x={580} y={860} width={360} height={360} rx={24} fill={PIEL} />
         <rect x={720} y={860} width={80} height={360} fill={VENA} opacity={0.4 + 0.5 * aparece(t, T.azulada)} />
-        <Texto x={320} y={1290} size={32} color={C.white}>
-          piel: vuelve más rojo
+        <Texto x={320} y={1280} size={32} color={C.white}>
+          piel:
         </Texto>
-        <Texto x={760} y={1290} size={32} color={C.white}>
-          vena: vuelve menos rojo
+        <Texto x={320} y={1325} size={28} color="#F2A0A0">
+          vuelve más rojo
+        </Texto>
+        <Texto x={760} y={1280} size={32} color={C.white}>
+          vena:
+        </Texto>
+        <Texto x={760} y={1325} size={28} color="#8AA8F8">
+          vuelve menos rojo
         </Texto>
         <Texto x={540} y={700} size={40} color={C.white} op={aparece(t, T.compara)}>
           tu cerebro compara...
