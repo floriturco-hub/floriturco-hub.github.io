@@ -135,13 +135,13 @@ export const Tira: React.FC<{ readonly t0: number }> = ({ t0 }) => {
 // D. Te estira y te aprieta hasta dejarte como un espagueti: espaguetización
 export const Espagueti: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   const t = useT(t0);
-  const e = interpolate(t, [T.estira, T.espagueti + 0.5], [1, 4], clamp);
+  const e = interpolate(t, [T.estira, T.espagueti + 0.5], [1, 2.8], clamp);
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.estira, T.pequeno], [1, 1.05])}>
         <Agujero x={540} y={1390} r={90} t={t} />
-        <Astronauta x={540} y={1000} s={0.9} estira={e} />
-        <Flecha x1={540} y1={720 - 40 * (e - 1)} x2={540} y2={640 - 40 * (e - 1)} color={C.yellow} op={aparece(t, T.estira)} />
+        <Astronauta x={540} y={1040} s={0.9} estira={e} />
+        <Flecha x1={860} y1={900} x2={860} y2={760} color={C.yellow} op={aparece(t, T.estira)} />
         <Flecha x1={340} y1={1000} x2={460} y2={1000} color={C.cyan} op={aparece(t, T.aprieta)} />
         <Flecha x1={740} y1={1000} x2={620} y2={1000} color={C.cyan} op={aparece(t, T.aprieta)} />
         <Tarjeta x={190} y={600} w={700} h={100} op={aparece(t, T.literalmente)}>
@@ -172,7 +172,7 @@ export const Tamano: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           </Texto>
         </g>
         <g opacity={aparece(t, T.gigante - 0.2)}>
-          <circle cx={800} cy={1500} r={420} fill="#000000" stroke="#F8A040" strokeWidth={10} />
+          <circle cx={830} cy={1430} r={300} fill="#000000" stroke="#F8A040" strokeWidth={10} />
           <Astronauta x={800} y={1000} s={0.5} />
           <Visto x={900} y={900} s={40} op={aparece(t, T.raro)} />
           <Texto x={800} y={760} size={32} color={C.white}>

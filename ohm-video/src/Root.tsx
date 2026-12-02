@@ -43,6 +43,14 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { HieloSeco, DURACION_HIELO_SECO_S } from "./hieloseco/HieloSeco";
+import { TeCambiaColor, DURACION_TE_CAMBIA_COLOR_S } from "./tecolor/TeCambiaColor";
+import { ParmesanoCristales, DURACION_PARMESANO_CRISTALES_S } from "./parmesano/ParmesanoCristales";
+import { ArrozRecalentado, DURACION_ARROZ_RECALENTADO_S } from "./arrozrecalentado/ArrozRecalentado";
+import { VolcanBasura, DURACION_VOLCAN_BASURA_S } from "./volcanbasura/VolcanBasura";
+import { HuracanBomba, DURACION_HURACAN_BOMBA_S } from "./huracanbomba/HuracanBomba";
+import { ReactorNadar, DURACION_REACTOR_NADAR_S } from "./reactor/ReactorNadar";
+import { CucharadaEstrella, DURACION_CUCHARADA_ESTRELLA_S } from "./cucharada/CucharadaEstrella";
 import { AgujeroNegro, DURACION_AGUJERO_NEGRO_S } from "./agujeronegro/AgujeroNegro";
 import { LunaDesaparece, DURACION_LUNA_DESAPARECE_S } from "./lunadesaparece/LunaDesaparece";
 import { CucarachaBomba, DURACION_CUCARACHA_BOMBA_S } from "./cucaracha/CucarachaBomba";
@@ -3159,6 +3167,70 @@ export const RemotionRoot: React.FC = () => {
         id="AgujeroNegro"
         component={AgujeroNegro}
         durationInFrames={Math.round(DURACION_AGUJERO_NEGRO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CucharadaEstrella"
+        component={CucharadaEstrella}
+        durationInFrames={Math.round(DURACION_CUCHARADA_ESTRELLA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReactorNadar"
+        component={ReactorNadar}
+        durationInFrames={Math.round(DURACION_REACTOR_NADAR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HuracanBomba"
+        component={HuracanBomba}
+        durationInFrames={Math.round(DURACION_HURACAN_BOMBA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VolcanBasura"
+        component={VolcanBasura}
+        durationInFrames={Math.round(DURACION_VOLCAN_BASURA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ArrozRecalentado"
+        component={ArrozRecalentado}
+        durationInFrames={Math.round(DURACION_ARROZ_RECALENTADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ParmesanoCristales"
+        component={ParmesanoCristales}
+        durationInFrames={Math.round(DURACION_PARMESANO_CRISTALES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TeCambiaColor"
+        component={TeCambiaColor}
+        durationInFrames={Math.round(DURACION_TE_CAMBIA_COLOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HieloSeco"
+        component={HieloSeco}
+        durationInFrames={Math.round(DURACION_HIELO_SECO_S * 30)}
         fps={30}
         width={1080}
         height={1920}

@@ -142,7 +142,7 @@ export const Corre: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           <line key={i} x1={240 - i * 30} y1={960 + i * 40} x2={100 - i * 30} y2={960 + i * 40} stroke="#FFFFFF" strokeWidth={6} opacity={0.6} />
         ))}
         <Cifra x={540} y={720} texto="70 km/h" sub="corriendo" op={aparece(t, T.setenta - 0.2)} color={C.yellow} w={420} />
-        <Texto x={760} y={1440} size={36} color={C.red} op={aparece(t, T.leon)}>
+        <Texto x={540} y={1440} size={36} color={C.red} op={aparece(t, T.leon)}>
           patadas que matan a un león
         </Texto>
       </Lienzo>

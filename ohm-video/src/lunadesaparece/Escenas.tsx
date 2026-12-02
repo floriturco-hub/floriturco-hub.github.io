@@ -228,7 +228,7 @@ export const Noches: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <Texto x={540} y={700} size={48} color={C.white} op={aparece(t, T.oscuras)}>
           noches mucho más oscuras
         </Texto>
-        <Texto x={540} y={1440} size={34} color={C.grey} op={aparece(t, T.brillante)}>
+        <Texto x={540} y={1180} size={36} color={C.white} op={aparece(t, T.brillante)}>
           siempre como una noche sin luna
         </Texto>
       </Lienzo>

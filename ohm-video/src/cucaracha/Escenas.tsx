@@ -241,7 +241,7 @@ export const Insectos: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           <Barra x={640} v={420} color={C.purpleLight} texto="escarabajo" cifra="más" />
         </g>
         <g opacity={aparece(t, T.avispas - 0.2)}>
-          <rect x={790} y={1340 - 760 * sube} width={140} height={760 * sube} rx={12} fill="#3DDC84" />
+          <rect x={790} y={1340 - 620 * sube} width={140} height={620 * sube} rx={12} fill="#3DDC84" />
           <Texto x={860} y={1400} size={28} color={C.white}>
             avispa
           </Texto>
@@ -250,7 +250,7 @@ export const Insectos: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           ¡cientos de veces más!
         </Texto>
       </Lienzo>
-      <Particulas t={t} d={T.cientos + 0.6} x={860} y={620} n={24} semilla="av" velocidad={280} gravedad={300} vida={0.8} duracion={0.2} colores={["#3DDC84", C.yellow]} />
+      <Particulas t={t} d={T.cientos + 0.6} x={860} y={720} n={24} semilla="av" velocidad={280} gravedad={300} vida={0.8} duracion={0.2} colores={["#3DDC84", C.yellow]} />
     </>
   );
 };

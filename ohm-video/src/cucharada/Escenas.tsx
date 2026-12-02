@@ -7,29 +7,29 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/cucharada/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Densidad de una estrella de neutrones: ~4×10¹⁷ kg/m³ (5 ml ≈ 2×10⁹ t).
 export const T = {
-  cucharada: 0, // cucharada
-  gris: 0, // gris
-  tierra: 0, // Tierra
-  final: 0, // final
-  materia: 0, // materia
-  neutrones: 0, // neutrones
-  gigante: 0, // gigante
-  explota: 0, // explota
-  colapsa: 0, // colapsa
-  masa: 0, // masa
-  sol: 0, // Sol
-  veinte: 0, // 20
-  ciudad: 0, // ciudad
-  atomos: 0, // átomos
-  vacio: 0, // vacío
-  pegados: 0, // pegados
-  cucharadita2: 0, // cucharadita
-  miles: 0, // miles
-  compararla: 0, // compararla
-  humanidad: 0, // humanidad
-  cuatro: 0, // cuatro
-  eso: 0, // Eso
-  fin: 0, // FIN
+  cucharada: 0.80, // cucharada
+  gris: 3.12, // gris
+  tierra: 4.72, // Tierra
+  final: 5.60, // final
+  materia: 7.96, // materia
+  neutrones: 9.22, // neutrones
+  gigante: 11.48, // gigante
+  explota: 11.88, // explota
+  colapsa: 13.06, // colapsa
+  masa: 14.08, // masa
+  sol: 15.04, // Sol
+  veinte: 16.90, // 20
+  ciudad: 18.90, // ciudad
+  atomos: 19.76, // átomos
+  vacio: 22.18, // vacío
+  pegados: 24.08, // pegados
+  cucharadita2: 26.80, // cucharadita
+  miles: 27.94, // miles
+  compararla: 30.76, // compararla
+  humanidad: 32.82, // humanidad
+  cuatro: 34.04, // cuatro
+  eso: 35.36, // Eso
+  fin: 36.82, // FIN
 };
 
 const GRIS = "#A8B4D8";
@@ -92,8 +92,8 @@ export const Estrella: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.materia, T.masa], [1, 1.05])}>
-        <circle cx={540} cy={1040} r={300 * (ex > 0.5 ? col : 1)} fill={ex > 0.5 ? "#C8E0FF" : "#F87A3A"} filter="url(#brillo)" opacity={aparece(t, T.gigante - 0.3)} />
-        <circle cx={540} cy={1040} r={(200 + 260 * ex) * (1 - aparece(t, T.colapsa + 0.6))} fill="none" stroke="#F8C848" strokeWidth={30} opacity={ex * 0.7} />
+        <circle cx={540} cy={1040} r={260 * (ex > 0.5 ? col : 1)} fill={ex > 0.5 ? "#C8E0FF" : "#F87A3A"} filter="url(#brillo)" opacity={aparece(t, T.materia)} />
+        <circle cx={540} cy={1040} r={(160 + 160 * ex) * (1 - aparece(t, T.colapsa + 0.6))} fill="none" stroke="#F8C848" strokeWidth={30} opacity={ex * 0.7} />
         <Texto x={540} y={680} size={44} color={C.cyan} op={aparece(t, T.neutrones)}>
           estrella de neutrones
         </Texto>

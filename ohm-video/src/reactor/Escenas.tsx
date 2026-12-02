@@ -7,29 +7,29 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/reactor/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Inspirado en «What If?» (Randall Munroe): piscina de combustible gastado.
 export const T = {
-  nuclear: 0, // nuclear
-  centrales: 0, // centrales
-  combustible: 0, // combustible
-  profundas: 0, // profundas
-  final: 0, // final
-  agua: 0, // agua
-  escudo: 0, // escudo
-  frena: 0, // frena
-  trabajadores: 0, // trabajadores
-  borde: 0, // borde
-  nadaras: 0, // nadaras
-  superficie: 0, // superficie
-  calle: 0, // calle
-  peligro: 0, // peligro
-  bucear: 0, // bucear
-  mortal: 0, // mortal
-  azul2: 0, // azul
-  particulas: 0, // partículas
-  rapido: 0, // rápido
-  brillo: 0, // brillo
-  cherenkov: 0, // Cherenkov
-  si: 0, // Sí
-  fin: 0, // FIN
+  nuclear: 1.26, // nuclear
+  centrales: 2.48, // centrales
+  combustible: 3.74, // combustible
+  profundas: 6.14, // profundas
+  final: 7.30, // final
+  agua: 9.78, // agua
+  escudo: 10.38, // escudo
+  frena: 12.70, // frena
+  trabajadores: 15.52, // trabajadores
+  borde: 17.04, // borde
+  nadaras: 17.92, // nadaras
+  superficie: 18.44, // superficie
+  calle: 21.50, // calle
+  peligro: 22.28, // peligro
+  bucear: 22.94, // bucear
+  mortal: 25.94, // mortal
+  azul2: 28.18, // azul
+  particulas: 29.02, // partículas
+  rapido: 30.72, // rápido
+  brillo: 33.36, // brillo
+  cherenkov: 35.14, // Cherenkov
+  si: 36.16, // Sí
+  fin: 38.16, // FIN
 };
 
 const AGUA = "#1E6AC8";
@@ -119,8 +119,8 @@ export const Escudo: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           return <circle key={k} cx={300 + k * 100} cy={y} r={14 * (1 - u)} fill={C.yellow} opacity={(1 - u) * aparece(t, T.escudo)} />;
         })}
         <g opacity={aparece(t, T.trabajadores)}>
-          <Persona x={220} y={730} s={0.6} color={C.yellow} />
-          <Visto x={320} y={660} s={36} />
+          <Persona x={880} y={730} s={0.6} color={C.yellow} />
+          <Visto x={970} y={660} s={36} />
         </g>
         <Texto x={540} y={660} size={40} color={C.cyan} op={aparece(t, T.escudo)}>
           el agua: un escudo
@@ -179,8 +179,7 @@ export const Fondo: React.FC<{ readonly t0: number }> = ({ t0 }) => {
 // F. Partículas más rápidas que la luz en el agua: radiación de Cherenkov
 export const Cherenkov: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   const t = useT(t0);
-  const u = ((t - T.particulas) * 0.5) % 1;
-  const px = 160 + 760 * Math.max(0, u);
+  const px = 160 + 760 * Math.min(1, Math.max(0, (t - T.particulas) * 0.4));
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.azul2, T.si], [1, 1.06])}>
