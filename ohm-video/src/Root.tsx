@@ -43,6 +43,21 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { CancionPegada, DURACION_CANCION_PEGADA_S } from "./cancion/CancionPegada";
+import { OlorCasa, DURACION_OLOR_CASA_S } from "./olorcasa/OlorCasa";
+import { DejaVu, DURACION_DEJA_VU_S } from "./dejavu/DejaVu";
+import { BostezoContagio, DURACION_BOSTEZO_CONTAGIO_S } from "./bostezo/BostezoContagio";
+import { FlatoCorrer, DURACION_FLATO_CORRER_S } from "./flato/FlatoCorrer";
+import { VibracionFantasma, DURACION_VIBRACION_FANTASMA_S } from "./vibracion/VibracionFantasma";
+import { BaguetteCortes, DURACION_BAGUETTE_CORTES_S } from "./baguette/BaguetteCortes";
+import { TeflonPegado, DURACION_TEFLON_PEGADO_S } from "./teflon/TeflonPegado";
+import { SinDormir, DURACION_SIN_DORMIR_S } from "./sindormir/SinDormir";
+import { Sonambulo, DURACION_SONAMBULO_S } from "./sonambulo/Sonambulo";
+import { UnasMuerto, DURACION_UNAS_MUERTO_S } from "./unasmuerto/UnasMuerto";
+import { LeerOscuras, DURACION_LEER_OSCURAS_S } from "./leeroscuras/LeerOscuras";
+import { CerebroDiez, DURACION_CEREBRO_DIEZ_S } from "./cerebro10/CerebroDiez";
+import { CarneRoja, DURACION_CARNE_ROJA_S } from "./carne/CarneRoja";
+import { HeladoCastor, DURACION_HELADO_CASTOR_S } from "./castor/HeladoCastor";
 import { PerrosColor, DURACION_PERROS_COLOR_S } from "./perroscolor/PerrosColor";
 import { FotosLuna, DURACION_FOTOS_LUNA_S } from "./fotosluna/FotosLuna";
 import { EstacionNoCae, DURACION_ESTACION_NO_CAE_S } from "./estacioncae/EstacionNoCae";
@@ -3402,6 +3417,126 @@ export const RemotionRoot: React.FC = () => {
         id="PerrosColor"
         component={PerrosColor}
         durationInFrames={Math.round(DURACION_PERROS_COLOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HeladoCastor"
+        component={HeladoCastor}
+        durationInFrames={Math.round(DURACION_HELADO_CASTOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CarneRoja"
+        component={CarneRoja}
+        durationInFrames={Math.round(DURACION_CARNE_ROJA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CerebroDiez"
+        component={CerebroDiez}
+        durationInFrames={Math.round(DURACION_CEREBRO_DIEZ_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LeerOscuras"
+        component={LeerOscuras}
+        durationInFrames={Math.round(DURACION_LEER_OSCURAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="UnasMuerto"
+        component={UnasMuerto}
+        durationInFrames={Math.round(DURACION_UNAS_MUERTO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Sonambulo"
+        component={Sonambulo}
+        durationInFrames={Math.round(DURACION_SONAMBULO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SinDormir"
+        component={SinDormir}
+        durationInFrames={Math.round(DURACION_SIN_DORMIR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TeflonPegado"
+        component={TeflonPegado}
+        durationInFrames={Math.round(DURACION_TEFLON_PEGADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BaguetteCortes"
+        component={BaguetteCortes}
+        durationInFrames={Math.round(DURACION_BAGUETTE_CORTES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VibracionFantasma"
+        component={VibracionFantasma}
+        durationInFrames={Math.round(DURACION_VIBRACION_FANTASMA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FlatoCorrer"
+        component={FlatoCorrer}
+        durationInFrames={Math.round(DURACION_FLATO_CORRER_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BostezoContagio"
+        component={BostezoContagio}
+        durationInFrames={Math.round(DURACION_BOSTEZO_CONTAGIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="DejaVu"
+        component={DejaVu}
+        durationInFrames={Math.round(DURACION_DEJA_VU_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OlorCasa"
+        component={OlorCasa}
+        durationInFrames={Math.round(DURACION_OLOR_CASA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CancionPegada"
+        component={CancionPegada}
+        durationInFrames={Math.round(DURACION_CANCION_PEGADA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
