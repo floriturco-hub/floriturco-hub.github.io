@@ -209,18 +209,18 @@ export const Light: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.light2, T.eso], [1, 1.06])}>
-        <Botella x={300} y={1260} s={0.75} chorro={0.5 * ch} t={t} tapa={C.red} />
-        <Botella x={780} y={1260} s={0.75} chorro={0.85 * ch} t={t + 1} tapa="#C8CED8" />
+        <Botella x={300} y={1260} s={0.75} chorro={0.45 * ch} t={t} tapa={C.red} />
+        <Botella x={780} y={1260} s={0.75} chorro={0.75 * ch} t={t + 1} tapa="#C8CED8" />
         <Texto x={300} y={1490} size={32} color={C.red}>
           normal
         </Texto>
         <Texto x={780} y={1490} size={32} color="#C8CED8">
           light
         </Texto>
-        <Texto x={540} y={1060} size={30} color={C.yellow} op={aparece(t, T.edulcorante)}>
+        <Texto x={540} y={680} size={38} color={C.yellow} op={aparece(t, T.edulcorante)}>
           edulcorante: + burbujas
         </Texto>
-        <Texto x={540} y={1110} size={30} color={C.cyan} op={aparece(t, T.pegajosa)}>
+        <Texto x={540} y={735} size={34} color={C.cyan} op={aparece(t, T.pegajosa)}>
           sin azúcar pegajosa
         </Texto>
       </Lienzo>

@@ -7,27 +7,27 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/botijo/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Enfriamiento por evaporación: botijo (España) y matka (India).
 export const T = {
-  botijo: 0, // botijo
-  barro: 0, // barro
-  electricidad: 0, // electricidad
-  fresca: 0, // fresca
-  final: 0, // final
-  esmaltado: 0, // esmaltado
-  poros: 0, // poros
-  filtra: 0, // filtra
-  superficie: 0, // superficie
-  evaporarse: 0, // evaporarse
-  calor: 0, // calor
-  sudor: 0, // sudor
-  adentro: 0, // adentro
-  seco: 0, // seco
-  grados: 0, // grados
-  espana: 0, // España
-  india2: 0, // India
-  matka: 0, // matka
-  modo: 0, // modo
-  asi: 0, // Así
-  fin: 0, // FIN
+  botijo: 0.74, // botijo
+  barro: 2.30, // barro
+  electricidad: 3.04, // electricidad
+  fresca: 5.06, // fresca
+  final: 6.52, // final
+  esmaltado: 9.46, // esmaltado
+  poros: 10.52, // poros
+  filtra: 12.76, // filtra
+  superficie: 14.28, // superficie
+  evaporarse: 15.76, // evaporarse
+  calor: 17.40, // calor
+  sudor: 18.52, // sudor
+  adentro: 21.50, // adentro
+  seco: 24.04, // seco
+  grados: 26.60, // grados
+  espana: 28.84, // España
+  india2: 31.30, // India
+  matka: 32.74, // matka
+  modo: 36.04, // modo
+  asi: 36.66, // Así
+  fin: 37.94, // FIN
 };
 
 const BARRO = "#C8784A";

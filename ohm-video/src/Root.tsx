@@ -43,6 +43,9 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { CerebroCongelado, DURACION_CEREBRO_CONGELADO_S } from "./cerebrohelado/CerebroCongelado";
+import { HuesoRisa, DURACION_HUESO_RISA_S } from "./huesorisa/HuesoRisa";
+import { BotijoFrio, DURACION_BOTIJO_FRIO_S } from "./botijo/BotijoFrio";
 import { SalHervir, DURACION_SAL_HERVIR_S } from "./salhervir/SalHervir";
 import { AluminioLado, DURACION_ALUMINIO_LADO_S } from "./aluminio/AluminioLado";
 import { PapaVerde, DURACION_PAPA_VERDE_S } from "./papaverde/PapaVerde";
@@ -3267,6 +3270,30 @@ export const RemotionRoot: React.FC = () => {
         id="SalHervir"
         component={SalHervir}
         durationInFrames={Math.round(DURACION_SAL_HERVIR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BotijoFrio"
+        component={BotijoFrio}
+        durationInFrames={Math.round(DURACION_BOTIJO_FRIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HuesoRisa"
+        component={HuesoRisa}
+        durationInFrames={Math.round(DURACION_HUESO_RISA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CerebroCongelado"
+        component={CerebroCongelado}
+        durationInFrames={Math.round(DURACION_CEREBRO_CONGELADO_S * 30)}
         fps={30}
         width={1080}
         height={1920}

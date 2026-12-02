@@ -84,7 +84,7 @@ export const Bucle: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.unos, T.verdad], [1, 1.05])}>
-        <g opacity={aparece(t, T.comida - 0.2)}>
+        <g opacity={aparece(t, T.unos)}>
           <Lamina x={300} y={1000} w={340} color={BRILLO} texto="brillo adentro" tc={C.white} />
           <ellipse cx={300} cy={1010} rx={90} ry={50} fill="#C86A3A" />
         </g>
@@ -158,8 +158,8 @@ export const Antiadherente: React.FC<{ readonly t0: number }> = ({ t0 }) => {
       <Lienzo zoom={interpolate(t, [T.excepcion, T.caras2], [1, 1.05])}>
         <Lamina x={540} y={1040} w={480} color={MATE} texto="" tc={C.white} />
         <g opacity={aparece(t, T.cara)}>
-          <rect x={330} y={960} width={420} height={70} rx={14} fill={C.card} stroke={C.yellow} strokeWidth={4} />
-          <Texto x={540} y={1008} size={30} color={C.yellow}>
+          <rect x={280} y={960} width={520} height={70} rx={14} fill={C.card} stroke={C.yellow} strokeWidth={4} />
+          <Texto x={540} y={1006} size={28} color={C.yellow}>
             esta cara: hacia la comida
           </Texto>
           <ellipse cx={540} cy={1340} rx={140} ry={60} fill="#C86A3A" />
@@ -183,7 +183,7 @@ export const Rodillos: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.caras2, T.importa], [1, 1.06])}>
-        <g opacity={aparece(t, T.rodillos - 0.3)}>
+        <g opacity={aparece(t, T.caras2)}>
           <g transform={`translate(540 880) rotate(${t * 120})`}>
             <circle r={110} fill="#C8CED8" />
             <rect x={-6} y={-100} width={12} height={200} fill="#8A90A4" />

@@ -7,31 +7,31 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/huesorisa/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Nervio cubital (ulnar) en el surco del codo.
 export const T = {
-  calambre: 0, // calambre
-  golpeas: 0, // golpeas
-  corrientazo: 0, // corrientazo
-  menique: 0, // meñique
-  final: 0, // final
-  gracioso: 0, // gracioso
-  nervio: 0, // nervio
-  cubital: 0, // cubital
-  anular: 0, // anular
-  protegido: 0, // protegido
-  codo2: 0, // codo
-  canal: 0, // canal
-  piel: 0, // piel
-  golpearlo: 0, // golpearlo
-  aplastas: 0, // aplastas
-  senal: 0, // señal
-  cerebro: 0, // cerebro
-  mano: 0, // mano
-  hormigueo: 0, // hormigueo
-  nombre: 0, // nombre
-  funny: 0, // funny
-  humero: 0, // húmero
-  humor: 0, // humor
-  eso: 0, // eso
-  fin: 0, // FIN
+  calambre: 0.86, // calambre
+  golpeas: 1.86, // golpeas
+  corrientazo: 3.98, // corrientazo
+  menique: 5.16, // meñique
+  final: 6.00, // final
+  gracioso: 8.68, // gracioso
+  nervio: 10.24, // nervio
+  cubital: 10.52, // cubital
+  anular: 13.58, // anular
+  protegido: 15.36, // protegido
+  codo2: 17.12, // codo
+  canal: 18.00, // canal
+  piel: 19.86, // piel
+  golpearlo: 21.60, // golpearlo
+  aplastas: 22.12, // aplastas
+  senal: 25.32, // señal
+  cerebro: 26.14, // cerebro
+  mano: 27.34, // mano
+  hormigueo: 28.42, // hormigueo
+  nombre: 29.98, // nombre
+  funny: 31.06, // funny
+  humero: 33.82, // húmero
+  humor: 35.22, // humor
+  eso: 36.10, // eso
+  fin: 37.48, // FIN
 };
 
 const PIEL = "#E8B48E";

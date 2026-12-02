@@ -7,31 +7,31 @@ import { C, clamp, useT } from "../theme";
 // Instantes clave (s) de public/audio/cerebrohelado/narracion.wav (voz x1,1), sacados con Whisper.
 // Calidad alta (estilo.md §11). Ganglioneuralgia esfenopalatina («cerebro congelado»).
 export const T = {
-  duele: 0, // duele
-  granizado: 0, // granizado
-  punzada: 0, // punzada
-  frente: 0, // frente
-  final: 0, // final
-  frio: 0, // frío
-  paladar: 0, // paladar
-  vasos: 0, // vasos
-  contraen: 0, // contraen
-  dilatan: 0, // dilatan
-  brusco: 0, // brusco
-  nervio: 0, // nervio
-  trigemino: 0, // trigémino
-  frente2: 0, // frente
-  confunde: 0, // confunde
-  boca: 0, // boca
-  congelado: 0, // congelado
-  enfria: 0, // enfría
-  minuto: 0, // minuto
-  truco2: 0, // truco
-  pega: 0, // Pega
-  tibio: 0, // tibio
-  calientas: 0, // calientas
-  eso: 0, // eso
-  fin: 0, // FIN
+  duele: 0.76, // duele
+  granizado: 2.02, // granizado
+  punzada: 3.94, // punzada
+  frente: 4.66, // frente
+  final: 5.50, // final
+  frio: 7.74, // frío
+  paladar: 8.86, // paladar
+  vasos: 10.16, // vasos
+  contraen: 12.36, // contraen
+  dilatan: 14.56, // dilatan
+  brusco: 16.42, // brusco
+  nervio: 17.50, // nervio
+  trigemino: 18.62, // trigémino
+  frente2: 20.94, // frente
+  confunde: 22.18, // confunde
+  boca: 24.84, // boca
+  congelado: 26.72, // congelado
+  enfria: 28.52, // enfría
+  minuto: 29.94, // minuto
+  truco2: 30.94, // truco
+  pega: 31.58, // Pega
+  tibio: 33.36, // tibio
+  calientas: 34.04, // calientas
+  eso: 36.56, // eso
+  fin: 37.74, // FIN
 };
 
 const PIEL = "#E8B48E";
