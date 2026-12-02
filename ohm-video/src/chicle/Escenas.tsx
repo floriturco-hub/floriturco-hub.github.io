@@ -118,7 +118,7 @@ export const Goma: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.base, T.intestino], [1, 1.05])}>
-        <path d="M 360 760 Q 300 900 380 1060 Q 480 1240 680 1180 Q 820 1120 780 960 Q 740 820 600 860 Q 480 900 460 760 Z" fill="#E88A9A" opacity={aparece(t, T.digerir - 0.4)} />
+        <path d="M 360 760 Q 300 900 380 1060 Q 480 1240 680 1180 Q 820 1120 780 960 Q 740 820 600 860 Q 480 900 460 760 Z" fill="#E88A9A" opacity={aparece(t, T.base)} />
         <Chicle x={580} y={1020} s={1.5} />
         <Texto x={540} y={640} size={44} color={ROSA} op={aparece(t, T.goma)}>
           goma base
