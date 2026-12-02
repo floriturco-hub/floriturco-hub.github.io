@@ -227,13 +227,18 @@ export const Nariz: React.FC<{ readonly t0: number }> = ({ t0 }) => {
     <>
       <Lienzo zoom={interpolate(t, [T.nariz2, T.eso], [1, 1.06])}>
         <g opacity={aparece(t, T.detectas - 0.2)} transform="translate(300 1000)">
-          <path d="M -40 -160 Q 40 -40 80 60 Q 60 100 0 90 Q -30 80 -40 60" stroke="#E8B48E" strokeWidth={30} fill="none" strokeLinecap="round" />
+          <path d="M -140 -200 Q -40 -240 40 -180 L 50 -120 L 110 -40 L 50 -20 L 60 40 L 40 60 L 50 120 Q -60 200 -140 120 Z" fill="#E8B48E" />
+          <path d="M -140 -200 Q -40 -250 50 -170 Q -40 -200 -140 -120 Z" fill="#3A2A20" />
+          <circle cx={10} cy={-110} r={10} fill="#2A2020" />
+          {[0, 1, 2].map((i) => (
+            <path key={i} d={`M ${180 - i * 30} ${-60 + 10 * Math.sin(t * 3 + i)} q -20 -15 -40 0`} stroke={AROMA} strokeWidth={6} fill="none" opacity={0.7} />
+          ))}
           <circle cx={10} cy={240} r={12} fill={AROMA} />
           <Texto x={0} y={330} size={32} color={AROMA}>
             tú: geosmina
           </Texto>
         </g>
-        <g opacity={aparece(t, T.tiburon2 - 0.2)} transform="translate(780 1000)">
+        <g opacity={aparece(t, T.minusculas + 0.6)} transform="translate(780 1000)">
           <path d="M -160 0 Q -40 -80 120 -10 L 180 -50 L 170 20 L 120 10 Q -40 80 -160 0 Z" fill="#7A8AA8" />
           <path d="M -20 -50 L 10 -110 L 30 -44 Z" fill="#7A8AA8" />
           <circle cx={-110} cy={-6} r={8} fill="#1A1A1A" />
