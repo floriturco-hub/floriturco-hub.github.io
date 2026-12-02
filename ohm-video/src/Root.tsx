@@ -43,6 +43,12 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { PinaGelatina, DURACION_PINA_GELATINA_S } from "./pinagelatina/PinaGelatina";
+import { GuinnessBurbujas, DURACION_GUINNESS_S } from "./guinness/GuinnessBurbujas";
+import { GloboFuego, DURACION_GLOBO_FUEGO_S } from "./globofuego/GloboFuego";
+import { MayonesaCorta, DURACION_MAYONESA_S } from "./mayonesa/MayonesaCorta";
+import { CerealJunta, DURACION_CEREAL_S } from "./cereal/CerealJunta";
+import { ManchaCafe, DURACION_MANCHA_CAFE_S } from "./manchacafe/ManchaCafe";
 import { TodosSaltan, DURACION_TODOS_SALTAN_S } from "./todossaltan/TodosSaltan";
 import { GirasolSol, DURACION_GIRASOL_S } from "./girasol/GirasolSol";
 import { MurallaEspacio, DURACION_MURALLA_S } from "./muralla/MurallaEspacio";
@@ -2943,6 +2949,54 @@ export const RemotionRoot: React.FC = () => {
         id="TodosSaltan"
         component={TodosSaltan}
         durationInFrames={Math.round(DURACION_TODOS_SALTAN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ManchaCafe"
+        component={ManchaCafe}
+        durationInFrames={Math.round(DURACION_MANCHA_CAFE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CerealJunta"
+        component={CerealJunta}
+        durationInFrames={Math.round(DURACION_CEREAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MayonesaCorta"
+        component={MayonesaCorta}
+        durationInFrames={Math.round(DURACION_MAYONESA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GloboFuego"
+        component={GloboFuego}
+        durationInFrames={Math.round(DURACION_GLOBO_FUEGO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GuinnessBurbujas"
+        component={GuinnessBurbujas}
+        durationInFrames={Math.round(DURACION_GUINNESS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PinaGelatina"
+        component={PinaGelatina}
+        durationInFrames={Math.round(DURACION_PINA_GELATINA_S * 30)}
         fps={30}
         width={1080}
         height={1920}

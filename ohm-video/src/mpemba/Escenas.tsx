@@ -193,7 +193,7 @@ export const Mpemba: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.estudiante2, T.eso], [1, 1.05])}>
-        <Cifra x={540} y={680} texto="1963" sub="Erasto Mpemba, Tanzania" op={aparece(t, T.erasto - 0.3)} color={C.yellow} w={580} />
+        <Cifra x={540} y={680} texto="1963" sub="Erasto Mpemba, Tanzania" op={aparece(t, T.estudiante2 + 0.3)} color={C.yellow} w={580} />
         <Persona x={300} y={1300} s={1.1} color="#8A6A4A" op={aparece(t, T.erasto)} />
         <g opacity={aparece(t, T.helado - 0.3)}>
           <path d="M 640 1060 L 840 1060 L 800 1330 L 680 1330 Z" fill="#E9F2FF" opacity={0.3} stroke="#FFFFFF" strokeWidth={4} />
