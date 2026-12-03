@@ -5,6 +5,8 @@
 
 Flujo igual que el lote 4 (`herramientas/tts2.sh`, `eleven_v4`, voz Pablo, `atempo=1.1`; `Short calidad="alta"`, `SIN_LOGO`). Guiones de ≤690 caracteres.
 
+**Drive: pendiente.** La Action «Subir videos a Drive» falló el 2026-12-03 (18:33 UTC) con `invalid_grant` («Token has been expired or revoked»): hay que regenerar el secreto `GDRIVE_REFRESH_TOKEN` y relanzarla con los 60 nombres de la columna MP4. Los MP4 y los TXT (`drive/<nombre>.txt`) ya están en la rama.
+
 | # | Carpeta | MP4 | Composición | Estado |
 |---|---|---|---|---|
 | 1 | `orejascalientes` | `orejas-calientes` | `OrejasCalientes` | MP4 |
