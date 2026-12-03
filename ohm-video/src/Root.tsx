@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { Momias, DURACION_MOMIAS_S } from "./momias/Momias";
+import { CarreteraMusical, DURACION_CARRETERAMUSICAL_S } from "./carreteramusical/CarreteraMusical";
+import { ShinkansenPajaro, DURACION_SHINKANSENPAJARO_S } from "./shinkansenpajaro/ShinkansenPajaro";
+import { BurjViento, DURACION_BURJVIENTO_S } from "./burjviento/BurjViento";
+import { AislamientoSismico, DURACION_AISLAMIENTOSISMICO_S } from "./aislamientosismi/AislamientoSismico";
+import { MachuPicchu, DURACION_MACHUPICCHU_S } from "./machupicchu/MachuPicchu";
+import { PiramidesArena, DURACION_PIRAMIDESARENA_S } from "./piramidesarena/PiramidesArena";
+import { EiffelCrece, DURACION_EIFFELCRECE_S } from "./eiffelcrece/EiffelCrece";
+import { AmsterdamCasas, DURACION_AMSTERDAMCASAS_S } from "./amsterdamcasas/AmsterdamCasas";
+import { HolandaMar, DURACION_HOLANDAMAR_S } from "./holandamar/HolandaMar";
 import { VeneciaPilotes, DURACION_VENECIAPILOTES_S } from "./veneciapilotes/VeneciaPilotes";
 import { CdmxHunde, DURACION_CDMXHUNDE_S } from "./cdmxhunde/CdmxHunde";
 import { ArenaPie, DURACION_ARENAPIE_S } from "./arenapie/ArenaPie";
@@ -4689,6 +4699,86 @@ export const RemotionRoot: React.FC = () => {
         id="VeneciaPilotes"
         component={VeneciaPilotes}
         durationInFrames={Math.round(DURACION_VENECIAPILOTES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HolandaMar"
+        component={HolandaMar}
+        durationInFrames={Math.round(DURACION_HOLANDAMAR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AmsterdamCasas"
+        component={AmsterdamCasas}
+        durationInFrames={Math.round(DURACION_AMSTERDAMCASAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EiffelCrece"
+        component={EiffelCrece}
+        durationInFrames={Math.round(DURACION_EIFFELCRECE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PiramidesArena"
+        component={PiramidesArena}
+        durationInFrames={Math.round(DURACION_PIRAMIDESARENA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MachuPicchu"
+        component={MachuPicchu}
+        durationInFrames={Math.round(DURACION_MACHUPICCHU_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AislamientoSismico"
+        component={AislamientoSismico}
+        durationInFrames={Math.round(DURACION_AISLAMIENTOSISMICO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BurjViento"
+        component={BurjViento}
+        durationInFrames={Math.round(DURACION_BURJVIENTO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ShinkansenPajaro"
+        component={ShinkansenPajaro}
+        durationInFrames={Math.round(DURACION_SHINKANSENPAJARO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CarreteraMusical"
+        component={CarreteraMusical}
+        durationInFrames={Math.round(DURACION_CARRETERAMUSICAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Momias"
+        component={Momias}
+        durationInFrames={Math.round(DURACION_MOMIAS_S * 30)}
         fps={30}
         width={1080}
         height={1920}

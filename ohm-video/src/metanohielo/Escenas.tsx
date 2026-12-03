@@ -175,7 +175,7 @@ export const Fuego: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.yf, T.eso], [1, 1.06])}>
-        <g transform={`translate(${sacudida(t, T.enciende)} 0)`}>
+        <g transform={`translate(${sacudida(t, T.enciende).dx} 0)`}>
           <rect x={-60} y={1100} width={1200} height={420} fill={HIELO} />
           {[0, 1, 2].map((f) => (
             <ellipse key={f} cx={540} cy={1180 + f * 40} rx={90 - f * 10} ry={26} fill={BURBUJA} opacity={0.9 - f * 0.2} />

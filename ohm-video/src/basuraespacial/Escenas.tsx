@@ -127,7 +127,7 @@ export const Velocidad: React.FC<{ readonly t0: number }> = ({ t0 }) => {
             ×10 una bala
           </Texto>
         </g>
-        <g opacity={aparece(t, T.mota)} transform={`translate(${sacudida(t, T.ventana)} 0)`}>
+        <g opacity={aparece(t, T.mota)} transform={`translate(${sacudida(t, T.ventana).dx} 0)`}>
           <circle cx={540} cy={1200} r={170} fill="#5AA0E0" opacity={0.35} stroke={C.white} strokeWidth={14} />
           <circle cx={interpolate(t, [T.mota, T.ventana], [100, 540], clamp)} cy={interpolate(t, [T.mota, T.ventana], [950, 1200], clamp)} r={6} fill={C.white} opacity={1 - golpe} />
           <g opacity={golpe}>

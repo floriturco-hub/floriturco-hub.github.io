@@ -162,7 +162,7 @@ export const Resorte: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   const k = interpolate(t, [T.volver, T.ys], [1, 0.2], clamp);
   return (
     <Lienzo zoom={interpolate(t, [T.volver, T.ys], [1, 1.05])}>
-      <g transform={`translate(${sacudida(t, T.brutal)} 0)`}>
+      <g transform={`translate(${sacudida(t, T.brutal).dx} 0)`}>
         <rect x={-60} y={560} width={1200} height={960} fill={FONDO} />
         <Rana t={t} l={k} mosca={false} />
         <g transform={`translate(${430 + k * 520} ${1090 - 60 * k})`}>

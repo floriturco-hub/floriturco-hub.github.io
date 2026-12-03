@@ -167,7 +167,7 @@ export const Disparo: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.suelta, T.yh], [1, 1.05])}>
-        <g transform={`translate(${sacudida(t, T.suelta)} 0)`}>
+        <g transform={`translate(${sacudida(t, T.suelta).dx} 0)`}>
           <rect x={-60} y={560} width={1200} height={960} fill={FONDO} />
           <Fruto x={300} y={1000} ang={60} hincha={1} suelto={vuelo * 0.6} t={t} />
           {Array.from({ length: 12 }, (_, i) => {

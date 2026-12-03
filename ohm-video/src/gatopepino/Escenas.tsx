@@ -183,7 +183,7 @@ export const NoHacer: React.FC<{ readonly t0: number }> = ({ t0 }) => {
           <ellipse cx={300} cy={1290} rx={80} ry={24} fill="#5A7AD8" />
           <ellipse cx={300} cy={1280} rx={60} ry={14} fill="#8A5A3A" />
         </g>
-        <g transform={`translate(${sacudida(t, T.estres)} 0)`}>
+        <g transform={`translate(${sacudida(t, T.estres).dx} 0)`}>
           <Gato x={480} y={1200} t={t} s={0.9} />
         </g>
         <Texto x={540} y={650} size={44} color={C.yellow} op={aparece(t, T.yp)}>

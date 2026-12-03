@@ -122,7 +122,7 @@ export const Proteinas: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.pecorino, T.almidon], [1, 1.05])}>
-        <g transform={`translate(${sacudida(t, T.rompe)} 0)`}>
+        <g transform={`translate(${sacudida(t, T.rompe).dx} 0)`}>
           <Texto x={540} y={660} size={42} color={C.white} op={aparece(t, T.pecorino)}>
             proteínas del pecorino
           </Texto>

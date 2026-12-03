@@ -68,7 +68,7 @@ export const Gancho: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [0, T.chile], [1.12, 1])}>
-        <g transform={`translate(${sacudida(t, 0.2)} 0)`}>
+        <g transform={`translate(${sacudida(t, 0.2).dx} 0)`}>
           <Inicio t={t} q={interpolate(t, [0.6, 0.9], [0, 1], clamp)} />
         </g>
       </Lienzo>
@@ -110,7 +110,7 @@ export const Fecha: React.FC<{ readonly t0: number }> = ({ t0 }) => {
         <Texto x={540} y={900} size={50} color={C.cyan} op={aparece(t, T.valdivia)}>
           Valdivia
         </Texto>
-        <g opacity={aparece(t, T.magnitud)} transform={`translate(${sacudida(t, T.magnitud)} 0)`}>
+        <g opacity={aparece(t, T.magnitud)} transform={`translate(${sacudida(t, T.magnitud).dx} 0)`}>
           <Texto x={540} y={1250} size={220} color={ROJO}>
             9,5
           </Texto>
@@ -133,7 +133,7 @@ export const Placas: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.frente, T.suelo], [1, 1.05])}>
-        <g transform={`translate(${sacudida(t, T.solto)} 0)`}>
+        <g transform={`translate(${sacudida(t, T.solto).dx} 0)`}>
           <rect x={-60} y={560} width={1200} height={400} fill="#2A6AA8" />
           <path d={`M -60 960 L 600 960 L ${1140 - desliz} ${1400 + desliz * 0.6} L -60 1520 Z`} fill="#6A5A4A" />
           <path d={`M 560 ${960 - tension * 30 * (1 - suelta)} L 1140 860 L 1140 1520 L ${1100 - desliz} 1520 L 600 1000 Z`} fill="#8A6A3A" />

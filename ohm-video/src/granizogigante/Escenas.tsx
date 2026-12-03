@@ -72,7 +72,7 @@ export const Bucle: React.FC<{ readonly t0: number }> = ({ t0 }) => {
     <>
       <Lienzo zoom={interpolate(t, [T.tormentas, T.gotita], [1, 1.05])}>
         <rect x={-60} y={560} width={1200} height={960} fill={NUBE} />
-        <g transform={`translate(${sacudida(t, golpe)} 0)`}>
+        <g transform={`translate(${sacudida(t, golpe).dx} 0)`}>
           <path d="M 200 1380 L 300 1240 L 760 1240 L 880 1380 Z" fill="#8AB0D0" opacity={0.6} stroke="#C8D8E8" strokeWidth={8} />
           <g opacity={aparece(t, golpe)}>
             {[0, 1, 2, 3, 4].map((i) => (
