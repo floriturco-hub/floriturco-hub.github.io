@@ -43,6 +43,15 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { LamerRocas, DURACION_LAMERROCAS_S } from "./lamerrocas/LamerRocas";
+import { CucharaSal, DURACION_CUCHARASAL_S } from "./cucharasal/CucharaSal";
+import { PatitosFila, DURACION_PATITOSFILA_S } from "./patitosfila/PatitosFila";
+import { TruchaMuerta, DURACION_TRUCHAMUERTA_S } from "./truchamuerta/TruchaMuerta";
+import { MaydaySos, DURACION_MAYDAYSOS_S } from "./maydaysos/MaydaySos";
+import { SesentaMinutos, DURACION_SESENTAMINUTOS_S } from "./sesentaminutos/SesentaMinutos";
+import { PilotosComida, DURACION_PILOTOSCOMIDA_S } from "./pilotoscomida/PilotosComida";
+import { ParacaidasAvion, DURACION_PARACAIDASAVION_S } from "./paracaidasavion/ParacaidasAvion";
+import { QuirofanoVerde, DURACION_QUIROFANOVERDE_S } from "./quirofanoverde/QuirofanoVerde";
 import { Momias, DURACION_MOMIAS_S } from "./momias/Momias";
 import { CarreteraMusical, DURACION_CARRETERAMUSICAL_S } from "./carreteramusical/CarreteraMusical";
 import { ShinkansenPajaro, DURACION_SHINKANSENPAJARO_S } from "./shinkansenpajaro/ShinkansenPajaro";
@@ -4779,6 +4788,78 @@ export const RemotionRoot: React.FC = () => {
         id="Momias"
         component={Momias}
         durationInFrames={Math.round(DURACION_MOMIAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="QuirofanoVerde"
+        component={QuirofanoVerde}
+        durationInFrames={Math.round(DURACION_QUIROFANOVERDE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ParacaidasAvion"
+        component={ParacaidasAvion}
+        durationInFrames={Math.round(DURACION_PARACAIDASAVION_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PilotosComida"
+        component={PilotosComida}
+        durationInFrames={Math.round(DURACION_PILOTOSCOMIDA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SesentaMinutos"
+        component={SesentaMinutos}
+        durationInFrames={Math.round(DURACION_SESENTAMINUTOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MaydaySos"
+        component={MaydaySos}
+        durationInFrames={Math.round(DURACION_MAYDAYSOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TruchaMuerta"
+        component={TruchaMuerta}
+        durationInFrames={Math.round(DURACION_TRUCHAMUERTA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PatitosFila"
+        component={PatitosFila}
+        durationInFrames={Math.round(DURACION_PATITOSFILA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CucharaSal"
+        component={CucharaSal}
+        durationInFrames={Math.round(DURACION_CUCHARASAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LamerRocas"
+        component={LamerRocas}
+        durationInFrames={Math.round(DURACION_LAMERROCAS_S * 30)}
         fps={30}
         width={1080}
         height={1920}
