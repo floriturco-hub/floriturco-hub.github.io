@@ -30,9 +30,14 @@ def peticion(url, metodo="GET", datos=None, cabeceras=None, token=None):
     if token:
         cab["Authorization"] = f"Bearer {token}"
     req = urllib.request.Request(url, data=datos, method=metodo, headers=cab)
-    with urllib.request.urlopen(req) as r:
-        cuerpo = r.read()
-        return json.loads(cuerpo) if cuerpo else {}
+    try:
+        with urllib.request.urlopen(req) as r:
+            cuerpo = r.read()
+            return json.loads(cuerpo) if cuerpo else {}
+    except urllib.error.HTTPError as e:
+        # muestra el motivo de Google (p. ej. storageQuotaExceeded) antes de fallar
+        print(f"  ERROR {e.code} en {metodo}: {e.read().decode(errors='replace')[:600]}")
+        raise
 
 
 def token_acceso():
