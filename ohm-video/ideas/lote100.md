@@ -63,49 +63,49 @@ Créditos de ElevenLabs: ~900 por video; además se regeneraron 31 narraciones (
 | 52 | `origami` | `origami-espacio` | `OrigamiEspacio` | MP4 + Drive |
 | 53 | `lapizespacio` | `lapiz-espacio` | `LapizEspacio` | MP4 + Drive |
 | 54 | `libroviejo` | `libro-viejo` | `LibroViejo` | MP4 + Drive |
-| 55 | `canocristales` | `cano-cristales` | `CanoCristales` | MP4 |
-| 56 | `uyuni` | `uyuni-espejo` | `UyuniEspejo` | MP4 |
-| 57 | `pororoca` | `pororoca` | `Pororoca` | MP4 |
-| 58 | `atrapanieblas` | `atrapanieblas` | `Atrapanieblas` | MP4 |
-| 59 | `saltoangel` | `salto-angel` | `SaltoAngel` | MP4 |
-| 60 | `peritomoreno` | `perito-moreno` | `PeritoMoreno` | MP4 |
-| 61 | `dunas` | `dunas-cantan` | `DunasCantan` | MP4 |
-| 62 | `glaciarsangra` | `glaciar-sangra` | `GlaciarSangra` | MP4 |
-| 63 | `darvaza` | `crater-darvaza` | `CraterDarvaza` | MP4 |
-| 64 | `bahiabrilla` | `bahia-brilla` | `BahiaBrilla` | MP4 |
-| 65 | `geiser` | `geiser` | `Geiser` | MP4 |
-| 66 | `everest` | `everest-crece` | `EverestCrece` | MP4 |
-| 67 | `saharaverde` | `sahara-verde` | `SaharaVerde` | MP4 |
-| 68 | `nazare` | `nazare-olas` | `NazareOlas` | MP4 |
-| 69 | `sauna` | `sauna-90` | `Sauna90` | MP4 |
-| 70 | `oymyakon` | `oymyakon` | `Oymyakon` | MP4 |
-| 71 | `tunelazul` | `tunel-azul` | `TunelAzul` | MP4 |
-| 72 | `yakhchal` | `yakhchal` | `Yakhchal` | MP4 |
-| 73 | `cigarras` | `cigarras-17` | `Cigarras17` | MP4 |
-| 74 | `luciernagas` | `luciernagas-sincronia` | `LuciernagasSincronia` | MP4 |
-| 75 | `pulpo` | `pulpo-corazones` | `PulpoCorazones` | MP4 |
-| 76 | `jirafa` | `jirafa-mareo` | `JirafaMareo` | MP4 |
-| 77 | `basilisco` | `basilisco` | `Basilisco` | MP4 |
-| 78 | `tardigrado` | `tardigrado` | `Tardigrado` | MP4 |
-| 79 | `medusa` | `medusa-inmortal` | `MedusaInmortal` | MP4 |
-| 80 | `abejashex` | `abejas-hexagono` | `AbejasHexagono` | MP4 |
-| 81 | `pinguino` | `pinguino-patas` | `PinguinoPatas` | MP4 |
-| 82 | `ronroneo` | `ronroneo` | `Ronroneo` | MP4 |
-| 83 | `delfindormir` | `delfin-dormir` | `DelfinDormir` | MP4 |
-| 84 | `pajarosv` | `pajaros-v` | `PajarosV` | escenas + narración, falta render |
-| 85 | `abejamuere` | `abeja-muere` | `AbejaMuere` | escenas + narración, falta render |
-| 86 | `gecko` | `gecko-techo` | `GeckoTecho` | escenas + narración, falta render |
-| 87 | `pulga` | `pulga-salto` | `PulgaSalto` | escenas + narración, falta render |
-| 88 | `escarabajo` | `escarabajo-bombardero` | `EscarabajoBombardero` | escenas + narración, falta render |
-| 89 | `ajolote` | `ajolote` | `Ajolote` | escenas + narración, falta render |
-| 90 | `colibri` | `colibri` | `Colibri` | escenas + narración, falta render |
-| 91 | `osopolar` | `oso-polar` | `OsoPolar` | escenas + narración, falta render |
-| 92 | `monarca` | `mariposa-monarca` | `MariposaMonarca` | escenas + narración, falta render |
-| 93 | `llorarespacio` | `llorar-espacio` | `LlorarEspacio` | escenas + narración, falta render |
-| 94 | `plumamartillo` | `pluma-martillo` | `PlumaMartillo` | escenas + narración, falta render |
-| 95 | `venusdia` | `venus-dia` | `VenusDia` | escenas + narración, falta render |
-| 96 | `cieloviol` | `cielo-violeta` | `CieloVioleta` | escenas + narración, falta render |
-| 97 | `bisiesto` | `bisiesto` | `Bisiesto` | escenas + narración, falta render |
-| 98 | `concretoromano` | `concreto-romano` | `ConcretoRomano` | escenas + narración, falta render |
-| 99 | `salidaverde` | `salida-verde` | `SalidaVerde` | escenas + narración, falta render |
-| 100 | `qwerty` | `teclado-qwerty` | `TecladoQwerty` | escenas + narración, falta render |
+| 55 | `canocristales` | `cano-cristales` | `CanoCristales` | MP4 + Drive |
+| 56 | `uyuni` | `uyuni-espejo` | `UyuniEspejo` | MP4 + Drive |
+| 57 | `pororoca` | `pororoca` | `Pororoca` | MP4 + Drive |
+| 58 | `atrapanieblas` | `atrapanieblas` | `Atrapanieblas` | MP4 + Drive |
+| 59 | `saltoangel` | `salto-angel` | `SaltoAngel` | MP4 + Drive |
+| 60 | `peritomoreno` | `perito-moreno` | `PeritoMoreno` | MP4 + Drive |
+| 61 | `dunas` | `dunas-cantan` | `DunasCantan` | MP4 + Drive |
+| 62 | `glaciarsangra` | `glaciar-sangra` | `GlaciarSangra` | MP4 + Drive |
+| 63 | `darvaza` | `crater-darvaza` | `CraterDarvaza` | MP4 + Drive |
+| 64 | `bahiabrilla` | `bahia-brilla` | `BahiaBrilla` | MP4 + Drive |
+| 65 | `geiser` | `geiser` | `Geiser` | MP4 + Drive |
+| 66 | `everest` | `everest-crece` | `EverestCrece` | MP4 + Drive |
+| 67 | `saharaverde` | `sahara-verde` | `SaharaVerde` | MP4 + Drive |
+| 68 | `nazare` | `nazare-olas` | `NazareOlas` | MP4 + Drive |
+| 69 | `sauna` | `sauna-90` | `Sauna90` | MP4 + Drive |
+| 70 | `oymyakon` | `oymyakon` | `Oymyakon` | MP4 + Drive |
+| 71 | `tunelazul` | `tunel-azul` | `TunelAzul` | MP4 + Drive |
+| 72 | `yakhchal` | `yakhchal` | `Yakhchal` | MP4 + Drive |
+| 73 | `cigarras` | `cigarras-17` | `Cigarras17` | MP4 + Drive |
+| 74 | `luciernagas` | `luciernagas-sincronia` | `LuciernagasSincronia` | MP4 + Drive |
+| 75 | `pulpo` | `pulpo-corazones` | `PulpoCorazones` | MP4 + Drive |
+| 76 | `jirafa` | `jirafa-mareo` | `JirafaMareo` | MP4 + Drive |
+| 77 | `basilisco` | `basilisco` | `Basilisco` | MP4 + Drive |
+| 78 | `tardigrado` | `tardigrado` | `Tardigrado` | MP4 + Drive |
+| 79 | `medusa` | `medusa-inmortal` | `MedusaInmortal` | MP4 + Drive |
+| 80 | `abejashex` | `abejas-hexagono` | `AbejasHexagono` | MP4 + Drive |
+| 81 | `pinguino` | `pinguino-patas` | `PinguinoPatas` | MP4 + Drive |
+| 82 | `ronroneo` | `ronroneo` | `Ronroneo` | MP4 + Drive |
+| 83 | `delfindormir` | `delfin-dormir` | `DelfinDormir` | MP4 + Drive |
+| 84 | `pajarosv` | `pajaros-v` | `PajarosV` | MP4 |
+| 85 | `abejamuere` | `abeja-muere` | `AbejaMuere` | MP4 |
+| 86 | `gecko` | `gecko-techo` | `GeckoTecho` | MP4 |
+| 87 | `pulga` | `pulga-salto` | `PulgaSalto` | MP4 |
+| 88 | `escarabajo` | `escarabajo-bombardero` | `EscarabajoBombardero` | MP4 |
+| 89 | `ajolote` | `ajolote` | `Ajolote` | MP4 |
+| 90 | `colibri` | `colibri` | `Colibri` | MP4 |
+| 91 | `osopolar` | `oso-polar` | `OsoPolar` | MP4 |
+| 92 | `monarca` | `mariposa-monarca` | `MariposaMonarca` | MP4 |
+| 93 | `llorarespacio` | `llorar-espacio` | `LlorarEspacio` | MP4 |
+| 94 | `plumamartillo` | `pluma-martillo` | `PlumaMartillo` | MP4 |
+| 95 | `venusdia` | `venus-dia` | `VenusDia` | MP4 |
+| 96 | `cieloviol` | `cielo-violeta` | `CieloVioleta` | MP4 |
+| 97 | `bisiesto` | `bisiesto` | `Bisiesto` | MP4 |
+| 98 | `concretoromano` | `concreto-romano` | `ConcretoRomano` | MP4 |
+| 99 | `salidaverde` | `salida-verde` | `SalidaVerde` | MP4 |
+| 100 | `qwerty` | `teclado-qwerty` | `TecladoQwerty` | MP4 |
