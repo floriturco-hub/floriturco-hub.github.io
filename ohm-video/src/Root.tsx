@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { CenoteRio, DURACION_CENOTERIO_S } from "./cenoterio/CenoteRio";
+import { OlorNuevo, DURACION_OLORNUEVO_S } from "./olornuevo/OlorNuevo";
+import { ParedMueve, DURACION_PAREDMUEVE_S } from "./paredmueve/ParedMueve";
+import { VestidoAzul, DURACION_VESTIDOAZUL_S } from "./vestidoazul/VestidoAzul";
+import { MesasIguales, DURACION_MESASIGUALES_S } from "./mesasiguales/MesasIguales";
+import { OjosBebes, DURACION_OJOSBEBES_S } from "./ojosbebes/OjosBebes";
+import { RemolachaOrina, DURACION_REMOLACHAORINA_S } from "./remolachaorina/RemolachaOrina";
+import { EsparragoOrina, DURACION_ESPARRAGOORINA_S } from "./esparragoorina/EsparragoOrina";
+import { CacioPepe, DURACION_CACIOPEPE_S } from "./caciopepe/CacioPepe";
+import { HuevoEquinoccio, DURACION_HUEVOEQUINOCCIO_S } from "./huevoequinoccio/HuevoEquinoccio";
 import { PerroNorte, DURACION_PERRONORTE_S } from "./perronorte/PerroNorte";
 import { LagoRosa, DURACION_LAGOROSA_S } from "./lagorosa/LagoRosa";
 import { TecladoQwerty, DURACION_TECLADO_QWERTY_S } from "./qwerty/TecladoQwerty";
@@ -4239,6 +4249,86 @@ export const RemotionRoot: React.FC = () => {
         id="PerroNorte"
         component={PerroNorte}
         durationInFrames={Math.round(DURACION_PERRONORTE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HuevoEquinoccio"
+        component={HuevoEquinoccio}
+        durationInFrames={Math.round(DURACION_HUEVOEQUINOCCIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CacioPepe"
+        component={CacioPepe}
+        durationInFrames={Math.round(DURACION_CACIOPEPE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EsparragoOrina"
+        component={EsparragoOrina}
+        durationInFrames={Math.round(DURACION_ESPARRAGOORINA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RemolachaOrina"
+        component={RemolachaOrina}
+        durationInFrames={Math.round(DURACION_REMOLACHAORINA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OjosBebes"
+        component={OjosBebes}
+        durationInFrames={Math.round(DURACION_OJOSBEBES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MesasIguales"
+        component={MesasIguales}
+        durationInFrames={Math.round(DURACION_MESASIGUALES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VestidoAzul"
+        component={VestidoAzul}
+        durationInFrames={Math.round(DURACION_VESTIDOAZUL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ParedMueve"
+        component={ParedMueve}
+        durationInFrames={Math.round(DURACION_PAREDMUEVE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OlorNuevo"
+        component={OlorNuevo}
+        durationInFrames={Math.round(DURACION_OLORNUEVO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CenoteRio"
+        component={CenoteRio}
+        durationInFrames={Math.round(DURACION_CENOTERIO_S * 30)}
         fps={30}
         width={1080}
         height={1920}
