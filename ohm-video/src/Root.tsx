@@ -43,6 +43,21 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { AguaMarBeber, DURACION_AGUAMARBEBER_S } from "./aguamarbeber/AguaMarBeber";
+import { Oxigeno5s, DURACION_OXIGENO5S_S } from "./oxigeno5s/Oxigeno5s";
+import { SillaGas, DURACION_SILLAGAS_S } from "./sillagas/SillaGas";
+import { ImanNevera, DURACION_IMANNEVERA_S } from "./imannevera/ImanNevera";
+import { FrascoTapa, DURACION_FRASCOTAPA_S } from "./frascotapa/FrascoTapa";
+import { TenisOjal, DURACION_TENISOJAL_S } from "./tenisojal/TenisOjal";
+import { JeanBolsillo, DURACION_JEANBOLSILLO_S } from "./jeanbolsillo/JeanBolsillo";
+import { BoliTapa, DURACION_BOLITAPA_S } from "./bolitapa/BoliTapa";
+import { AnillaLata, DURACION_ANILLALATA_S } from "./anillalata/AnillaLata";
+import { PinoInvierno, DURACION_PINOINVIERNO_S } from "./pinoinvierno/PinoInvierno";
+import { BengalaChispas, DURACION_BENGALACHISPAS_S } from "./bengalachispas/BengalaChispas";
+import { RenosOjos, DURACION_RENOSOJOS_S } from "./renosojos/RenosOjos";
+import { FuegosColores, DURACION_FUEGOSCOLORES_S } from "./fuegoscolores/FuegosColores";
+import { Nochebuena, DURACION_NOCHEBUENA_S } from "./nochebuena/Nochebuena";
+import { LucesNavidad, DURACION_LUCESNAVIDAD_S } from "./lucesnavidad/LucesNavidad";
 import { OjosRojosFoto, DURACION_OJOSROJOSFOTO_S } from "./ojosrojosfoto/OjosRojosFoto";
 import { Zurdos, DURACION_ZURDOS_S } from "./zurdos/Zurdos";
 import { OmbligoPelusa, DURACION_OMBLIGOPELUSA_S } from "./ombligopelusa/OmbligoPelusa";
@@ -5139,6 +5154,126 @@ export const RemotionRoot: React.FC = () => {
         id="OjosRojosFoto"
         component={OjosRojosFoto}
         durationInFrames={Math.round(DURACION_OJOSROJOSFOTO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LucesNavidad"
+        component={LucesNavidad}
+        durationInFrames={Math.round(DURACION_LUCESNAVIDAD_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Nochebuena"
+        component={Nochebuena}
+        durationInFrames={Math.round(DURACION_NOCHEBUENA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FuegosColores"
+        component={FuegosColores}
+        durationInFrames={Math.round(DURACION_FUEGOSCOLORES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RenosOjos"
+        component={RenosOjos}
+        durationInFrames={Math.round(DURACION_RENOSOJOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BengalaChispas"
+        component={BengalaChispas}
+        durationInFrames={Math.round(DURACION_BENGALACHISPAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PinoInvierno"
+        component={PinoInvierno}
+        durationInFrames={Math.round(DURACION_PINOINVIERNO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AnillaLata"
+        component={AnillaLata}
+        durationInFrames={Math.round(DURACION_ANILLALATA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BoliTapa"
+        component={BoliTapa}
+        durationInFrames={Math.round(DURACION_BOLITAPA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="JeanBolsillo"
+        component={JeanBolsillo}
+        durationInFrames={Math.round(DURACION_JEANBOLSILLO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TenisOjal"
+        component={TenisOjal}
+        durationInFrames={Math.round(DURACION_TENISOJAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FrascoTapa"
+        component={FrascoTapa}
+        durationInFrames={Math.round(DURACION_FRASCOTAPA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ImanNevera"
+        component={ImanNevera}
+        durationInFrames={Math.round(DURACION_IMANNEVERA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SillaGas"
+        component={SillaGas}
+        durationInFrames={Math.round(DURACION_SILLAGAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Oxigeno5s"
+        component={Oxigeno5s}
+        durationInFrames={Math.round(DURACION_OXIGENO5S_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AguaMarBeber"
+        component={AguaMarBeber}
+        durationInFrames={Math.round(DURACION_AGUAMARBEBER_S * 30)}
         fps={30}
         width={1080}
         height={1920}
