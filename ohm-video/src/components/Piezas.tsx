@@ -115,3 +115,12 @@ export const Cifra: React.FC<{ readonly x: number; readonly y: number; readonly 
     ) : null}
   </g>
 );
+
+// Emoji grande centrado (fuente Noto Color Emoji del sistema); `rot` en grados
+export const Emoji: React.FC<{ readonly x: number; readonly y: number; readonly s?: number; readonly op?: number; readonly rot?: number; readonly children: React.ReactNode }> = ({
+  x, y, s = 160, op = 1, rot = 0, children,
+}) => (
+  <text x={x} y={y} fontSize={s} textAnchor="middle" dominantBaseline="central" opacity={op} transform={rot ? `rotate(${rot} ${x} ${y})` : undefined}>
+    {children}
+  </text>
+);

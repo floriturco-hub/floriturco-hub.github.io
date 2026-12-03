@@ -43,6 +43,66 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { HormigaZombi, DURACION_HORMIGAZOMBI_S } from "./hormigazombi/HormigaZombi";
+import { VidrioTemplado, DURACION_VIDRIOTEMPLADO_S } from "./vidriotemplado/VidrioTemplado";
+import { ChocolateBlanco, DURACION_CHOCOLATEBLANCO_S } from "./chocolateblanco/ChocolateBlanco";
+import { Atrapamoscas, DURACION_ATRAPAMOSCAS_S } from "./atrapamoscas/Atrapamoscas";
+import { HongoGigante, DURACION_HONGOGIGANTE_S } from "./hongogigante/HongoGigante";
+import { PlantasGritan, DURACION_PLANTASGRITAN_S } from "./plantasgritan/PlantasGritan";
+import { PlatanoRadiactivo, DURACION_PLATANORADIACTIVO_S } from "./platanoradiactivo/PlatanoRadiactivo";
+import { LluviaDiamantes, DURACION_LLUVIADIAMANTES_S } from "./lluviadiamantes/LluviaDiamantes";
+import { SaturnoFlota, DURACION_SATURNOFLOTA_S } from "./saturnoflota/SaturnoFlota";
+import { GotaRupert, DURACION_GOTARUPERT_S } from "./gotarupert/GotaRupert";
+import { UvaPlasma, DURACION_UVAPLASMA_S } from "./uvaplasma/UvaPlasma";
+import { TeclasFJ, DURACION_TECLASFJ_S } from "./teclasfj/TeclasFJ";
+import { BotonesCamisa, DURACION_BOTONESCAMISA_S } from "./botonescamisa/BotonesCamisa";
+import { EspejoAscensor, DURACION_ESPEJOASCENSOR_S } from "./espejoascensor/EspejoAscensor";
+import { Anticitera, DURACION_ANTICITERA_S } from "./anticitera/Anticitera";
+import { FuegoGriego, DURACION_FUEGOGRIEGO_S } from "./fuegogriego/FuegoGriego";
+import { TormentaSolar, DURACION_TORMENTASOLAR_S } from "./tormentasolar/TormentaSolar";
+import { Tunguska, DURACION_TUNGUSKA_S } from "./tunguska/Tunguska";
+import { Krakatoa, DURACION_KRAKATOA_S } from "./krakatoa/Krakatoa";
+import { AnoSinVerano, DURACION_ANOSINVERANO_S } from "./anosinverano/AnoSinVerano";
+import { BombillaCentenaria, DURACION_BOMBILLACENTENARIA_S } from "./bombillacentenaria/BombillaCentenaria";
+import { PhineasGage, DURACION_PHINEASGAGE_S } from "./phineasgage/PhineasGage";
+import { EdisonBombilla, DURACION_EDISONBOMBILLA_S } from "./edisonbombilla/EdisonBombilla";
+import { NewtonManzana, DURACION_NEWTONMANZANA_S } from "./newtonmanzana/NewtonManzana";
+import { DoncellaHierro, DURACION_DONCELLAHIERRO_S } from "./doncellahierro/DoncellaHierro";
+import { GuerraCorta, DURACION_GUERRACORTA_S } from "./guerracorta/GuerraCorta";
+import { MamutPiramides, DURACION_MAMUTPIRAMIDES_S } from "./mamutpiramides/MamutPiramides";
+import { TiburonArboles, DURACION_TIBURONARBOLES_S } from "./tiburonarboles/TiburonArboles";
+import { OxfordAztecas, DURACION_OXFORDAZTECAS_S } from "./oxfordaztecas/OxfordAztecas";
+import { CleopatraTiempo, DURACION_CLEOPATRATIEMPO_S } from "./cleopatratiempo/CleopatraTiempo";
+import { BallenaExplota, DURACION_BALLENAEXPLOTA_S } from "./ballenaexplota/BallenaExplota";
+import { AbejaBaile, DURACION_ABEJABAILE_S } from "./abejabaile/AbejaBaile";
+import { ArdillaBellotas, DURACION_ARDILLABELLOTAS_S } from "./ardillabellotas/ArdillaBellotas";
+import { GalloCanta, DURACION_GALLOCANTA_S } from "./gallocanta/GalloCanta";
+import { LombrizCortada, DURACION_LOMBRIZCORTADA_S } from "./lombrizcortada/LombrizCortada";
+import { MoscaPatas, DURACION_MOSCAPATAS_S } from "./moscapatas/MoscaPatas";
+import { HipopotamoSudor, DURACION_HIPOPOTAMOSUDOR_S } from "./hipopotamosudor/HipopotamoSudor";
+import { ElefantePies, DURACION_ELEFANTEPIES_S } from "./elefantepies/ElefantePies";
+import { KoalaHuellas, DURACION_KOALAHUELLAS_S } from "./koalahuellas/KoalaHuellas";
+import { Ornitorrinco, DURACION_ORNITORRINCO_S } from "./ornitorrinco/Ornitorrinco";
+import { CamaronMantis, DURACION_CAMARONMANTIS_S } from "./camaronmantis/CamaronMantis";
+import { NarvalColmillo, DURACION_NARVALCOLMILLO_S } from "./narvalcolmillo/NarvalColmillo";
+import { LapaDientes, DURACION_LAPADIENTES_S } from "./lapadientes/LapaDientes";
+import { PerroCola, DURACION_PERROCOLA_S } from "./perrocola/PerroCola";
+import { GatoCajas, DURACION_GATOCAJAS_S } from "./gatocajas/GatoCajas";
+import { FrioResfriado, DURACION_FRIORESFRIADO_S } from "./frioresfriado/FrioResfriado";
+import { AzucarNinos, DURACION_AZUCARNINOS_S } from "./azucarninos/AzucarNinos";
+import { OchoVasos, DURACION_OCHOVASOS_S } from "./ochovasos/OchoVasos";
+import { PecasSol, DURACION_PECASSOL_S } from "./pecassol/PecasSol";
+import { MoretonColores, DURACION_MORETONCOLORES_S } from "./moretoncolores/MoretonColores";
+import { LenguaMapa, DURACION_LENGUAMAPA_S } from "./lenguamapa/LenguaMapa";
+import { FuerzaHisterica, DURACION_FUERZAHISTERICA_S } from "./fuerzahisterica/FuerzaHisterica";
+import { MareoVueltas, DURACION_MAREOVUELTAS_S } from "./mareovueltas/MareoVueltas";
+import { PiernaDormida, DURACION_PIERNADORMIDA_S } from "./piernadormida/PiernaDormida";
+import { CebollaLlorar, DURACION_CEBOLLALLORAR_S } from "./cebollallorar/CebollaLlorar";
+import { ParpadoTiembla, DURACION_PARPADOTIEMBLA_S } from "./parpadotiembla/ParpadoTiembla";
+import { CanasEstres, DURACION_CANASESTRES_S } from "./canasestres/CanasEstres";
+import { SacudidaSueno, DURACION_SACUDIDASUENO_S } from "./sacudidasueno/SacudidaSueno";
+import { EscalofrioPis, DURACION_ESCALOFRIOPIS_S } from "./escalofriopis/EscalofrioPis";
+import { OrejasCalientes, DURACION_OREJASCALIENTES_S } from "./orejascalientes/OrejasCalientes";
 import { OirTemperatura, DURACION_OIRTEMPERATURA_S } from "./oirtemperatura/OirTemperatura";
 import { PalomasMisiles, DURACION_PALOMASMISILES_S } from "./palomasmisiles/PalomasMisiles";
 import { DiasPerdidos, DURACION_DIASPERDIDOS_S } from "./diasperdidos/DiasPerdidos";
@@ -5553,6 +5613,486 @@ export const RemotionRoot: React.FC = () => {
         id="OirTemperatura"
         component={OirTemperatura}
         durationInFrames={Math.round(DURACION_OIRTEMPERATURA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OrejasCalientes"
+        component={OrejasCalientes}
+        durationInFrames={Math.round(DURACION_OREJASCALIENTES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EscalofrioPis"
+        component={EscalofrioPis}
+        durationInFrames={Math.round(DURACION_ESCALOFRIOPIS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SacudidaSueno"
+        component={SacudidaSueno}
+        durationInFrames={Math.round(DURACION_SACUDIDASUENO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CanasEstres"
+        component={CanasEstres}
+        durationInFrames={Math.round(DURACION_CANASESTRES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ParpadoTiembla"
+        component={ParpadoTiembla}
+        durationInFrames={Math.round(DURACION_PARPADOTIEMBLA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CebollaLlorar"
+        component={CebollaLlorar}
+        durationInFrames={Math.round(DURACION_CEBOLLALLORAR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PiernaDormida"
+        component={PiernaDormida}
+        durationInFrames={Math.round(DURACION_PIERNADORMIDA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MareoVueltas"
+        component={MareoVueltas}
+        durationInFrames={Math.round(DURACION_MAREOVUELTAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FuerzaHisterica"
+        component={FuerzaHisterica}
+        durationInFrames={Math.round(DURACION_FUERZAHISTERICA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LenguaMapa"
+        component={LenguaMapa}
+        durationInFrames={Math.round(DURACION_LENGUAMAPA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MoretonColores"
+        component={MoretonColores}
+        durationInFrames={Math.round(DURACION_MORETONCOLORES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PecasSol"
+        component={PecasSol}
+        durationInFrames={Math.round(DURACION_PECASSOL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OchoVasos"
+        component={OchoVasos}
+        durationInFrames={Math.round(DURACION_OCHOVASOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AzucarNinos"
+        component={AzucarNinos}
+        durationInFrames={Math.round(DURACION_AZUCARNINOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FrioResfriado"
+        component={FrioResfriado}
+        durationInFrames={Math.round(DURACION_FRIORESFRIADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GatoCajas"
+        component={GatoCajas}
+        durationInFrames={Math.round(DURACION_GATOCAJAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PerroCola"
+        component={PerroCola}
+        durationInFrames={Math.round(DURACION_PERROCOLA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LapaDientes"
+        component={LapaDientes}
+        durationInFrames={Math.round(DURACION_LAPADIENTES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="NarvalColmillo"
+        component={NarvalColmillo}
+        durationInFrames={Math.round(DURACION_NARVALCOLMILLO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CamaronMantis"
+        component={CamaronMantis}
+        durationInFrames={Math.round(DURACION_CAMARONMANTIS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Ornitorrinco"
+        component={Ornitorrinco}
+        durationInFrames={Math.round(DURACION_ORNITORRINCO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="KoalaHuellas"
+        component={KoalaHuellas}
+        durationInFrames={Math.round(DURACION_KOALAHUELLAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ElefantePies"
+        component={ElefantePies}
+        durationInFrames={Math.round(DURACION_ELEFANTEPIES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HipopotamoSudor"
+        component={HipopotamoSudor}
+        durationInFrames={Math.round(DURACION_HIPOPOTAMOSUDOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MoscaPatas"
+        component={MoscaPatas}
+        durationInFrames={Math.round(DURACION_MOSCAPATAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LombrizCortada"
+        component={LombrizCortada}
+        durationInFrames={Math.round(DURACION_LOMBRIZCORTADA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GalloCanta"
+        component={GalloCanta}
+        durationInFrames={Math.round(DURACION_GALLOCANTA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ArdillaBellotas"
+        component={ArdillaBellotas}
+        durationInFrames={Math.round(DURACION_ARDILLABELLOTAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AbejaBaile"
+        component={AbejaBaile}
+        durationInFrames={Math.round(DURACION_ABEJABAILE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BallenaExplota"
+        component={BallenaExplota}
+        durationInFrames={Math.round(DURACION_BALLENAEXPLOTA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CleopatraTiempo"
+        component={CleopatraTiempo}
+        durationInFrames={Math.round(DURACION_CLEOPATRATIEMPO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OxfordAztecas"
+        component={OxfordAztecas}
+        durationInFrames={Math.round(DURACION_OXFORDAZTECAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TiburonArboles"
+        component={TiburonArboles}
+        durationInFrames={Math.round(DURACION_TIBURONARBOLES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MamutPiramides"
+        component={MamutPiramides}
+        durationInFrames={Math.round(DURACION_MAMUTPIRAMIDES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GuerraCorta"
+        component={GuerraCorta}
+        durationInFrames={Math.round(DURACION_GUERRACORTA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="DoncellaHierro"
+        component={DoncellaHierro}
+        durationInFrames={Math.round(DURACION_DONCELLAHIERRO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="NewtonManzana"
+        component={NewtonManzana}
+        durationInFrames={Math.round(DURACION_NEWTONMANZANA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EdisonBombilla"
+        component={EdisonBombilla}
+        durationInFrames={Math.round(DURACION_EDISONBOMBILLA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PhineasGage"
+        component={PhineasGage}
+        durationInFrames={Math.round(DURACION_PHINEASGAGE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BombillaCentenaria"
+        component={BombillaCentenaria}
+        durationInFrames={Math.round(DURACION_BOMBILLACENTENARIA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AnoSinVerano"
+        component={AnoSinVerano}
+        durationInFrames={Math.round(DURACION_ANOSINVERANO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Krakatoa"
+        component={Krakatoa}
+        durationInFrames={Math.round(DURACION_KRAKATOA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Tunguska"
+        component={Tunguska}
+        durationInFrames={Math.round(DURACION_TUNGUSKA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TormentaSolar"
+        component={TormentaSolar}
+        durationInFrames={Math.round(DURACION_TORMENTASOLAR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FuegoGriego"
+        component={FuegoGriego}
+        durationInFrames={Math.round(DURACION_FUEGOGRIEGO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Anticitera"
+        component={Anticitera}
+        durationInFrames={Math.round(DURACION_ANTICITERA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EspejoAscensor"
+        component={EspejoAscensor}
+        durationInFrames={Math.round(DURACION_ESPEJOASCENSOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BotonesCamisa"
+        component={BotonesCamisa}
+        durationInFrames={Math.round(DURACION_BOTONESCAMISA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TeclasFJ"
+        component={TeclasFJ}
+        durationInFrames={Math.round(DURACION_TECLASFJ_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="UvaPlasma"
+        component={UvaPlasma}
+        durationInFrames={Math.round(DURACION_UVAPLASMA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GotaRupert"
+        component={GotaRupert}
+        durationInFrames={Math.round(DURACION_GOTARUPERT_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SaturnoFlota"
+        component={SaturnoFlota}
+        durationInFrames={Math.round(DURACION_SATURNOFLOTA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LluviaDiamantes"
+        component={LluviaDiamantes}
+        durationInFrames={Math.round(DURACION_LLUVIADIAMANTES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PlatanoRadiactivo"
+        component={PlatanoRadiactivo}
+        durationInFrames={Math.round(DURACION_PLATANORADIACTIVO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PlantasGritan"
+        component={PlantasGritan}
+        durationInFrames={Math.round(DURACION_PLANTASGRITAN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HongoGigante"
+        component={HongoGigante}
+        durationInFrames={Math.round(DURACION_HONGOGIGANTE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Atrapamoscas"
+        component={Atrapamoscas}
+        durationInFrames={Math.round(DURACION_ATRAPAMOSCAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ChocolateBlanco"
+        component={ChocolateBlanco}
+        durationInFrames={Math.round(DURACION_CHOCOLATEBLANCO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VidrioTemplado"
+        component={VidrioTemplado}
+        durationInFrames={Math.round(DURACION_VIDRIOTEMPLADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HormigaZombi"
+        component={HormigaZombi}
+        durationInFrames={Math.round(DURACION_HORMIGAZOMBI_S * 30)}
         fps={30}
         width={1080}
         height={1920}
