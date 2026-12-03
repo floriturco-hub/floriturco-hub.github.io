@@ -16,7 +16,7 @@ Flujo igual que el lote 3 (`herramientas/tts2.sh` con marcas de tiempo de Eleven
 | 3 | `fuegoscolores` | `fuegos-colores` | `FuegosColores` | MP4 (falta Drive) |
 | 4 | `renosojos` | `renos-ojos` | `RenosOjos` | MP4 (falta Drive) |
 | 5 | `bengalachispas` | `bengala-chispas` | `BengalaChispas` | MP4 (falta Drive) |
-| 6 | `pinoinvierno` | `pino-invierno` | `PinoInvierno` | en render |
+| 6 | `pinoinvierno` | `pino-invierno` | `PinoInvierno` | MP4 (falta Drive) |
 | 7 | `anillalata` | `anilla-lata` | `AnillaLata` | MP4 (falta Drive) |
 | 8 | `bolitapa` | `boli-tapa` | `BoliTapa` | MP4 (falta Drive) |
 | 9 | `jeanbolsillo` | `jean-bolsillo` | `JeanBolsillo` | MP4 (falta Drive) |
@@ -50,12 +50,12 @@ Flujo igual que el lote 3 (`herramientas/tts2.sh` con marcas de tiempo de Eleven
 | 37 | `einsteinreprobo` | `einstein-reprobo` | `EinsteinReprobo` | MP4 (falta Drive) |
 | 38 | `tierraplanacolon` | `tierra-plana-colon` | `TierraPlanaColon` | MP4 (falta Drive) |
 | 39 | `efectomandela` | `efecto-mandela` | `EfectoMandela` | MP4 (falta Drive) |
-| 40 | `gallinamike` | `gallina-mike` | `GallinaMike` | en render |
-| 41 | `guerraemus` | `guerra-emus` | `GuerraEmus` | en render |
-| 42 | `plagabaile` | `plaga-baile` | `PlagaBaile` | en render |
-| 43 | `melazaboston` | `melaza-boston` | `MelazaBoston` | en render |
-| 44 | `diasperdidos` | `dias-perdidos` | `DiasPerdidos` | en render |
-| 45 | `palomasmisiles` | `palomas-misiles` | `PalomasMisiles` | en render |
-| 46 | `oirtemperatura` | `oir-temperatura` | `OirTemperatura` | en render |
+| 40 | `gallinamike` | `gallina-mike` | `GallinaMike` | MP4 (falta Drive) |
+| 41 | `guerraemus` | `guerra-emus` | `GuerraEmus` | MP4 (falta Drive) |
+| 42 | `plagabaile` | `plaga-baile` | `PlagaBaile` | MP4 (falta Drive) |
+| 43 | `melazaboston` | `melaza-boston` | `MelazaBoston` | MP4 (falta Drive) |
+| 44 | `diasperdidos` | `dias-perdidos` | `DiasPerdidos` | MP4 (falta Drive) |
+| 45 | `palomasmisiles` | `palomas-misiles` | `PalomasMisiles` | MP4 (falta Drive) |
+| 46 | `oirtemperatura` | `oir-temperatura` | `OirTemperatura` | MP4 (falta Drive) |
 | — | `sacudidasueno` | `sacudida-sueno` | — | guion sin narrar (sin saldo) |
 | — | `escalofriopis` | `escalofrio-pis` | — | guion sin narrar (sin saldo) |
