@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { OjosRojosFoto, DURACION_OJOSROJOSFOTO_S } from "./ojosrojosfoto/OjosRojosFoto";
+import { Zurdos, DURACION_ZURDOS_S } from "./zurdos/Zurdos";
+import { OmbligoPelusa, DURACION_OMBLIGOPELUSA_S } from "./ombligopelusa/OmbligoPelusa";
+import { CosquillasSolo, DURACION_COSQUILLASSOLO_S } from "./cosquillassolo/CosquillasSolo";
+import { RayoVerde, DURACION_RAYOVERDE_S } from "./rayoverde/RayoVerde";
+import { RelampagoVolcan, DURACION_RELAMPAGOVOLCAN_S } from "./relampagovolcan/RelampagoVolcan";
+import { CoposSeis, DURACION_COPOSSEIS_S } from "./coposseis/CoposSeis";
+import { NieveSilencio, DURACION_NIEVESILENCIO_S } from "./nievesilencio/NieveSilencio";
+import { GpsRelatividad, DURACION_GPSRELATIVIDAD_S } from "./gpsrelatividad/GpsRelatividad";
+import { CieloOscuro, DURACION_CIELOOSCURO_S } from "./cielooscuro/CieloOscuro";
 import { ElefanteSalta, DURACION_ELEFANTESALTA_S } from "./elefantesalta/ElefanteSalta";
 import { KiwiHuevo, DURACION_KIWIHUEVO_S } from "./kiwihuevo/KiwiHuevo";
 import { CocodriloLagrimas, DURACION_COCODRILOLAGRIMAS_S } from "./cocodrilolagrim/CocodriloLagrimas";
@@ -5049,6 +5059,86 @@ export const RemotionRoot: React.FC = () => {
         id="ElefanteSalta"
         component={ElefanteSalta}
         durationInFrames={Math.round(DURACION_ELEFANTESALTA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CieloOscuro"
+        component={CieloOscuro}
+        durationInFrames={Math.round(DURACION_CIELOOSCURO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GpsRelatividad"
+        component={GpsRelatividad}
+        durationInFrames={Math.round(DURACION_GPSRELATIVIDAD_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="NieveSilencio"
+        component={NieveSilencio}
+        durationInFrames={Math.round(DURACION_NIEVESILENCIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CoposSeis"
+        component={CoposSeis}
+        durationInFrames={Math.round(DURACION_COPOSSEIS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RelampagoVolcan"
+        component={RelampagoVolcan}
+        durationInFrames={Math.round(DURACION_RELAMPAGOVOLCAN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RayoVerde"
+        component={RayoVerde}
+        durationInFrames={Math.round(DURACION_RAYOVERDE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CosquillasSolo"
+        component={CosquillasSolo}
+        durationInFrames={Math.round(DURACION_COSQUILLASSOLO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OmbligoPelusa"
+        component={OmbligoPelusa}
+        durationInFrames={Math.round(DURACION_OMBLIGOPELUSA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Zurdos"
+        component={Zurdos}
+        durationInFrames={Math.round(DURACION_ZURDOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OjosRojosFoto"
+        component={OjosRojosFoto}
+        durationInFrames={Math.round(DURACION_OJOSROJOSFOTO_S * 30)}
         fps={30}
         width={1080}
         height={1920}
