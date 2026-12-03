@@ -103,8 +103,11 @@ export const Pescadores: React.FC<{ readonly t0: number }> = ({ t0 }) => {
   return (
     <>
       <Lienzo zoom={interpolate(t, [T.siglos, T.normalmente], [1, 1.05])}>
-        <rect x={-60} y={1000} width={1200} height={520} fill={calor > 0.5 ? "#2A6AA8" : MAR} />
-        <rect x={-60} y={1000} width={1200} height={520} fill="#FF6A3A" opacity={calor * 0.35} />
+        <rect x={-60} y={1000} width={1200} height={520} fill={MAR} />
+        <rect x={-60} y={1000} width={1200} height={160} fill="#E2502A" opacity={calor * 0.75} />
+        <Texto x={880} y={1110} size={32} color={C.white} op={calor}>
+          mar caliente
+        </Texto>
         <g transform={`translate(540 ${990 + 8 * Math.sin(t * 2)})`} opacity={aparece(t, T.pescadores)}>
           <path d="M -160 0 L 160 0 L 120 60 L -120 60 Z" fill="#8A5A3A" />
           <line x1={0} y1={0} x2={0} y2={-160} stroke="#5A3A2A" strokeWidth={8} />

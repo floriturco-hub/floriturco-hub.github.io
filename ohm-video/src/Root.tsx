@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { Eclipse2027, DURACION_ECLIPSE2027_S } from "./eclipse2027/Eclipse2027";
+import { EstrellaMuerta, DURACION_ESTRELLAMUERTA_S } from "./estrellamuerta/EstrellaMuerta";
+import { MontanaFrio, DURACION_MONTANAFRIO_S } from "./montanafrio/MontanaFrio";
+import { OrinaEspacio, DURACION_ORINAESPACIO_S } from "./orinaespacio/OrinaEspacio";
+import { HormigaAgricultora, DURACION_HORMIGAAGRICULTO_S } from "./hormigaagriculto/HormigaAgricultora";
+import { DelfinRosado, DURACION_DELFINROSADO_S } from "./delfinrosado/DelfinRosado";
+import { Perezoso, DURACION_PEREZOSO_S } from "./perezoso/Perezoso";
+import { Arbol40Frutas, DURACION_ARBOL40FRUTAS_S } from "./arbol40frutas/Arbol40Frutas";
+import { FrijolSaltarin, DURACION_FRIJOLSALTARIN_S } from "./frijolsaltarin/FrijolSaltarin";
+import { ColMofeta, DURACION_COLMOFETA_S } from "./colmofeta/ColMofeta";
 import { LenguaRana, DURACION_LENGUARANA_S } from "./lenguarana/LenguaRana";
 import { Capullo, DURACION_CAPULLO_S } from "./capullo/Capullo";
 import { DienteLeon, DURACION_DIENTELEON_S } from "./dienteleon/DienteLeon";
@@ -4509,6 +4519,86 @@ export const RemotionRoot: React.FC = () => {
         id="LenguaRana"
         component={LenguaRana}
         durationInFrames={Math.round(DURACION_LENGUARANA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ColMofeta"
+        component={ColMofeta}
+        durationInFrames={Math.round(DURACION_COLMOFETA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FrijolSaltarin"
+        component={FrijolSaltarin}
+        durationInFrames={Math.round(DURACION_FRIJOLSALTARIN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Arbol40Frutas"
+        component={Arbol40Frutas}
+        durationInFrames={Math.round(DURACION_ARBOL40FRUTAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Perezoso"
+        component={Perezoso}
+        durationInFrames={Math.round(DURACION_PEREZOSO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="DelfinRosado"
+        component={DelfinRosado}
+        durationInFrames={Math.round(DURACION_DELFINROSADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HormigaAgricultora"
+        component={HormigaAgricultora}
+        durationInFrames={Math.round(DURACION_HORMIGAAGRICULTO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OrinaEspacio"
+        component={OrinaEspacio}
+        durationInFrames={Math.round(DURACION_ORINAESPACIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MontanaFrio"
+        component={MontanaFrio}
+        durationInFrames={Math.round(DURACION_MONTANAFRIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EstrellaMuerta"
+        component={EstrellaMuerta}
+        durationInFrames={Math.round(DURACION_ESTRELLAMUERTA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Eclipse2027"
+        component={Eclipse2027}
+        durationInFrames={Math.round(DURACION_ECLIPSE2027_S * 30)}
         fps={30}
         width={1080}
         height={1920}
