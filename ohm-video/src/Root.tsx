@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { LenguaRana, DURACION_LENGUARANA_S } from "./lenguarana/LenguaRana";
+import { Capullo, DURACION_CAPULLO_S } from "./capullo/Capullo";
+import { DienteLeon, DURACION_DIENTELEON_S } from "./dienteleon/DienteLeon";
+import { PepinoExplosivo, DURACION_PEPINOEXPLOSIVO_S } from "./pepinoexplosivo/PepinoExplosivo";
+import { GatoPepino, DURACION_GATOPEPINO_S } from "./gatopepino/GatoPepino";
+import { SalmonRio, DURACION_SALMONRIO_S } from "./salmonrio/SalmonRio";
+import { PezSangreTransparente, DURACION_PEZSANGRETRANSPA_S } from "./pezsangretranspa/PezSangreTransparente";
+import { AranaRed, DURACION_ARANARED_S } from "./aranared/AranaRed";
+import { HormigaCaida, DURACION_HORMIGACAIDA_S } from "./hormigacaida/HormigaCaida";
+import { TortugaCloaca, DURACION_TORTUGACLOACA_S } from "./tortugacloaca/TortugaCloaca";
 import { TorresViento, DURACION_TORRESVIENTO_S } from "./torresviento/TorresViento";
 import { TerremotoChile, DURACION_TERREMOTOCHILE_S } from "./terremotochile/TerremotoChile";
 import { ElNino, DURACION_ELNINO_S } from "./elnino/ElNino";
@@ -4419,6 +4429,86 @@ export const RemotionRoot: React.FC = () => {
         id="TorresViento"
         component={TorresViento}
         durationInFrames={Math.round(DURACION_TORRESVIENTO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TortugaCloaca"
+        component={TortugaCloaca}
+        durationInFrames={Math.round(DURACION_TORTUGACLOACA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HormigaCaida"
+        component={HormigaCaida}
+        durationInFrames={Math.round(DURACION_HORMIGACAIDA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AranaRed"
+        component={AranaRed}
+        durationInFrames={Math.round(DURACION_ARANARED_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PezSangreTransparente"
+        component={PezSangreTransparente}
+        durationInFrames={Math.round(DURACION_PEZSANGRETRANSPA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SalmonRio"
+        component={SalmonRio}
+        durationInFrames={Math.round(DURACION_SALMONRIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GatoPepino"
+        component={GatoPepino}
+        durationInFrames={Math.round(DURACION_GATOPEPINO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PepinoExplosivo"
+        component={PepinoExplosivo}
+        durationInFrames={Math.round(DURACION_PEPINOEXPLOSIVO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="DienteLeon"
+        component={DienteLeon}
+        durationInFrames={Math.round(DURACION_DIENTELEON_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Capullo"
+        component={Capullo}
+        durationInFrames={Math.round(DURACION_CAPULLO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LenguaRana"
+        component={LenguaRana}
+        durationInFrames={Math.round(DURACION_LENGUARANA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
