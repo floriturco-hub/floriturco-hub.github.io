@@ -43,6 +43,9 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { Fugu, DURACION_FUGU_S } from "./fugu/Fugu";
+import { BambuCrece, DURACION_BAMBUCRECE_S } from "./bambucrece/BambuCrece";
+import { SecuoyaFuego, DURACION_SECUOYAFUEGO_S } from "./secuoyafuego/SecuoyaFuego";
 import { ArbolDragon, DURACION_ARBOLDRAGON_S } from "./arboldragon/ArbolDragon";
 import { BosqueTorcido, DURACION_BOSQUETORCIDO_S } from "./bosquetorcido/BosqueTorcido";
 import { Derinkuyu, DURACION_DERINKUYU_S } from "./derinkuyu/Derinkuyu";
@@ -4959,6 +4962,30 @@ export const RemotionRoot: React.FC = () => {
         id="ArbolDragon"
         component={ArbolDragon}
         durationInFrames={Math.round(DURACION_ARBOLDRAGON_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SecuoyaFuego"
+        component={SecuoyaFuego}
+        durationInFrames={Math.round(DURACION_SECUOYAFUEGO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BambuCrece"
+        component={BambuCrece}
+        durationInFrames={Math.round(DURACION_BAMBUCRECE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Fugu"
+        component={Fugu}
+        durationInFrames={Math.round(DURACION_FUGU_S * 30)}
         fps={30}
         width={1080}
         height={1920}
