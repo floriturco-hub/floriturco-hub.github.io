@@ -23,7 +23,7 @@ export const T = {
   sombra: 28.80, // sombra
   niebla: 33.96, // niebla
   tronco: 36.44, // tronco
-  eso: 0, // eso
+  eso: 37.20, // Así
   fin: 39.13, // FIN
 };
 

@@ -43,6 +43,7 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { ArbolDragon, DURACION_ARBOLDRAGON_S } from "./arboldragon/ArbolDragon";
 import { BosqueTorcido, DURACION_BOSQUETORCIDO_S } from "./bosquetorcido/BosqueTorcido";
 import { Derinkuyu, DURACION_DERINKUYU_S } from "./derinkuyu/Derinkuyu";
 import { MoaiCaminan, DURACION_MOAICAMINAN_S } from "./moaicaminan/MoaiCaminan";
@@ -4950,6 +4951,14 @@ export const RemotionRoot: React.FC = () => {
         id="BosqueTorcido"
         component={BosqueTorcido}
         durationInFrames={Math.round(DURACION_BOSQUETORCIDO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ArbolDragon"
+        component={ArbolDragon}
+        durationInFrames={Math.round(DURACION_ARBOLDRAGON_S * 30)}
         fps={30}
         width={1080}
         height={1920}
