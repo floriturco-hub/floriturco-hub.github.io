@@ -1,7 +1,7 @@
 # Banco de ideas vol. 9 (lote 4, 2026-12-03)
 
 Ideas del lote 4: mitos famosos, historia rara, animales y ciencia cotidiana.
-Las hechas llevan ✅; las ⏳ tienen el guion en `guion/<carpeta>/guion.txt` pero falta narrarlas (se acabó el saldo de ElevenLabs).
+Las hechas llevan ✅ (`escalofrio-pis` y `sacudida-sueno` se narraron en el lote 5).
 
 - ✅ **`luces-navidad`** — «¿Por qué se apagan todas juntas?» · ¿Por qué se apagan todas las luces de Navidad si falla una? 🎄💡 · #Navidad #Electricidad
 - ✅ **`nochebuena`** — «¿Por qué esta planta se pone roja?» · ¿Por qué la flor de Nochebuena se pone roja en Navidad? 🌺🎄 · #Navidad #Plantas
@@ -49,5 +49,5 @@ Las hechas llevan ✅; las ⏳ tienen el guion en `guion/<carpeta>/guion.txt` pe
 - ✅ **`dias-perdidos`** — «¿Dónde quedaron estos diez días?» · ¿Por qué desaparecieron 10 días del calendario en 1582? 📅🤯 · #Historia #Calendario
 - ✅ **`palomas-misiles`** — «¿Palomas guiando misiles?» · ¿Palomas que guiaban misiles? 🐦🚀 · #Historia #Animales
 - ✅ **`oir-temperatura`** — «¿Puedes oír la temperatura?» · ¿Puedes oír si el agua está fría o caliente? 👂💧 · #Sonido #Curiosidades
-- ⏳ **`sacudida-sueno`** — «¿Por qué sientes que te caes?» · ¿Por qué sientes que te caes al dormirte? 😴⬇️ · #Sueño #Cerebro
-- ⏳ **`escalofrio-pis`** — «¿Por qué tiemblas al orinar?» · ¿Por qué te da un escalofrío al orinar? 🚽🥶 · #Cuerpo #Curiosidades
+- ✅ **`sacudida-sueno`** — «¿Por qué sientes que te caes?» · ¿Por qué sientes que te caes al dormirte? 😴⬇️ · #Sueño #Cerebro
+- ✅ **`escalofrio-pis`** — «¿Por qué tiemblas al orinar?» · ¿Por qué te da un escalofrío al orinar? 🚽🥶 · #Cuerpo #Curiosidades

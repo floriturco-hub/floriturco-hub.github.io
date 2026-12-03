@@ -1,0 +1,64 @@
+# Banco de ideas vol. 10 (lote 5, 2026-12-03)
+
+Ideas del lote 5 (pedido del 2026-12-03: «Realiza 60 videos»): cuerpo humano, mitos, animales raros, historia, espacio, plantas y ciencia cotidiana.
+Investigadas al acabarse los bancos anteriores y comprobadas contra el repo y Drive para no repetir. Todas hechas (✅).
+`escalofrio-pis` y `sacudida-sueno` vienen de `banco-vol9.md` (allí estaban sin narrar).
+
+- ✅ **`orejas-calientes`** — «¿Por qué te arden las orejas?» · ¿Por qué te arden las orejas? 👂🔥 · #Cuerpo
+- ✅ **`canas-estres`** — «¿El estrés te saca canas?» · ¿El estrés de verdad saca canas? 👩‍🦳😰 · #Cuerpo #Estrés
+- ✅ **`parpado-tiembla`** — «¿Por qué te tiembla el párpado?» · ¿Por qué te tiembla el párpado? 👁️⚡ · #Cuerpo #Salud
+- ✅ **`cebolla-llorar`** — «¿Por qué la cebolla te hace llorar?» · ¿Por qué la cebolla te hace llorar? 🧅😭 · #Cocina #Química
+- ✅ **`pierna-dormida`** — «¿Por qué se te duerme la pierna?» · ¿Por qué se te duerme la pierna? 🦵⚡ · #Cuerpo
+- ✅ **`mareo-vueltas`** — «¿Por qué te mareas al girar?» · ¿Por qué te mareas al dar vueltas? 🌀😵 · #Cuerpo
+- ✅ **`fuerza-histerica`** — «¿Una madre puede levantar un auto?» · ¿Una madre puede levantar un auto con adrenalina? 🚗💪 · #Cuerpo #Adrenalina
+- ✅ **`lengua-mapa`** — «¿Tu lengua tiene zonas de sabor?» · ¿El mapa de los sabores de la lengua es falso? 👅🗺️ · #Mitos #Cuerpo
+- ✅ **`moreton-colores`** — «¿Por qué un moretón cambia de color?» · ¿Por qué los moretones cambian de color? 🟣🟢🟡 · #Cuerpo #Salud
+- ✅ **`pecas-sol`** — «¿Por qué el sol te saca pecas?» · ¿Por qué el sol te saca pecas? ☀️🙂 · #Piel #Cuerpo
+- ✅ **`ocho-vasos`** — «¿De verdad necesitas ocho vasos?» · ¿De verdad hay que beber 8 vasos de agua al día? 💧🥤 · #Salud #Mitos
+- ✅ **`azucar-ninos`** — «¿El azúcar pone hiperactivos a los niños?» · ¿El azúcar pone hiperactivos a los niños? 🍬🧒 · #Mitos #Niños
+- ✅ **`frio-resfriado`** — «¿El frío te resfría?» · ¿El frío te resfría? 🥶🤧 · #Salud #Mitos
+- ✅ **`gato-cajas`** — «¿Por qué los gatos aman las cajas?» · ¿Por qué a los gatos les encantan las cajas? 🐱📦 · #Gatos #Animales
+- ✅ **`perro-cola`** — «¿Tu perro mueve la cola feliz?» · ¿Un perro que mueve la cola siempre está feliz? 🐶 · #Perros #Animales
+- ✅ **`lapa-dientes`** — «¿El material natural más resistente?» · ¿Cuál es el material natural más resistente? 🐌🦷 · #Animales #Materiales
+- ✅ **`narval-colmillo`** — «¿Para qué sirve el cuerno del narval?» · ¿Para qué sirve el cuerno del narval? 🐋🦄 · #Animales #Océano
+- ✅ **`camaron-mantis`** — «¿Un camarón puede romper un cristal?» · ¿Un camarón que puede romper un cristal? 🦐💥 · #Animales
+- ✅ **`ornitorrinco`** — «¿Qué animal es este?» · ¿El ornitorrinco parecía una broma? 🦆🦫 · #Animales #Australia
+- ✅ **`koala-huellas`** — «¿Un koala podría engañar a la policía?» · ¿Un koala podría engañar a la policía? 🐨🔍 · #Animales #Australia
+- ✅ **`elefante-pies`** — «¿Los elefantes oyen con los pies?» · ¿Los elefantes oyen con los pies? 🐘👣 · #Animales #Sonido
+- ✅ **`hipopotamo-sudor`** — «¿El hipopótamo suda sangre?» · ¿El hipopótamo suda sangre? 🦛🔴 · #Animales #África
+- ✅ **`mosca-patas`** — «¿Por qué se frota las patas?» · ¿Por qué las moscas se frotan las patas? 🪰 · #Insectos #Animales
+- ✅ **`lombriz-cortada`** — «¿Si cortas una lombriz, salen dos?» · ¿Si cortas una lombriz salen dos? 🪱✂️ · #Animales #Mitos
+- ✅ **`gallo-canta`** — «¿Por qué el gallo madruga tanto?» · ¿Por qué el gallo canta antes del amanecer? 🐓🌅 · #Animales #Aves
+- ✅ **`ardilla-bellotas`** — «¿Las ardillas plantan bosques?» · ¿Las ardillas plantan bosques sin querer? 🐿️🌳 · #Animales #Naturaleza
+- ✅ **`abeja-baile`** — «¿Las abejas hablan bailando?» · ¿Las abejas se comunican bailando? 🐝💃 · #Abejas #Animales
+- ✅ **`ballena-explota`** — «¿Por qué explotaron una ballena?» · ¿Por qué volaron una ballena con dinamita? 🐋💥 · #Historia #Ballenas
+- ✅ **`cleopatra-tiempo`** — «¿Cleopatra está más cerca de nosotros?» · ¿Cleopatra vivió más cerca de la Luna que de las pirámides? 👑🚀 · #Historia #Egipto
+- ✅ **`oxford-aztecas`** — «¿Oxford, más antigua que los aztecas?» · ¿Oxford es más antigua que el Imperio azteca? 🎓🏛️ · #Historia #Aztecas
+- ✅ **`tiburon-arboles`** — «¿Tiburones más viejos que los árboles?» · ¿Los tiburones son más antiguos que los árboles? 🦈🌳 · #Tiburones #Evolución
+- ✅ **`mamut-piramides`** — «¿Mamuts en tiempos de las pirámides?» · ¿Había mamuts cuando se construyeron las pirámides? 🦣🔺 · #Historia #Mamuts
+- ✅ **`guerra-corta`** — «¿Cuánto duró la guerra más corta?» · ¿Cuál fue la guerra más corta de la historia? ⚔️⏱️ · #Historia #Guerra
+- ✅ **`doncella-hierro`** — «¿La doncella de hierro existió?» · ¿La doncella de hierro existió de verdad? ⚙️🗡️ · #Historia #Mitos
+- ✅ **`newton-manzana`** — «¿La manzana golpeó a Newton?» · ¿De verdad una manzana golpeó a Newton? 🍎🧠 · #Newton #Gravedad
+- ✅ **`edison-bombilla`** — «¿Edison inventó la bombilla?» · ¿Edison inventó la bombilla? 💡🤔 · #Historia #Inventos
+- ✅ **`phineas-gage`** — «¿Cómo sobrevivió a esto?» · ¿Cómo sobrevivió Phineas Gage con una barra en la cabeza? 🧠🔩 · #Cerebro #Historia
+- ✅ **`bombilla-centenaria`** — «¿Por qué nunca se funde?» · ¿Una bombilla encendida desde 1901? 💡⏳ · #Historia #Inventos
+- ✅ **`ano-sin-verano`** — «¿Cómo pudo nevar en pleno verano?» · ¿El año en que no hubo verano? ❄️🌋 · #Historia #Volcanes
+- ✅ **`krakatoa`** — «¿El sonido más fuerte jamás oído?» · ¿El sonido más fuerte de la historia? 🌋🔊 · #Volcanes #Sonido
+- ✅ **`tunguska`** — «¿Qué derribó ochenta millones de árboles?» · ¿Qué derribó 80 millones de árboles en Siberia? ☄️🌲 · #Espacio #Historia
+- ✅ **`tormenta-solar`** — «¿Auroras boreales en Colombia?» · ¿Qué pasaría si se repite la tormenta solar de 1859? ☀️⚡ · #Sol #Espacio
+- ✅ **`fuego-griego`** — «¿Fuego que ardía en el agua?» · ¿Qué era el fuego griego que ardía en el agua? 🔥🌊 · #Historia #Química
+- ✅ **`anticitera`** — «¿Una computadora de la antigüedad?» · ¿Una computadora de hace 2.000 años? ⚙️🏺 · #Historia #Grecia
+- ✅ **`espejo-ascensor`** — «¿Por qué los ascensores tienen espejos?» · ¿Por qué los ascensores tienen espejos? 🛗🪞 · #Diseño
+- ✅ **`botones-camisa`** — «¿Botones del lado contrario?» · ¿Por qué las camisas de mujer tienen los botones al otro lado? 👚👔 · #Historia #Ropa
+- ✅ **`teclas-fj`** — «¿Para qué son esas rayitas?» · ¿Para qué son las rayitas de las teclas F y J? ⌨️🤔 · #Tecnología
+- ✅ **`uva-plasma`** — «¿Cómo hace fuego una uva?» · ¿Por qué una uva hace plasma en el microondas? 🍇⚡ · #Plasma
+- ✅ **`gota-rupert`** — «¿Por qué este vidrio aguanta martillazos?» · ¿La gota de vidrio que aguanta un martillazo? 🔨💧 · #Vidrio
+- ✅ **`saturno-flota`** — «¿Saturno flotaría en el agua?» · ¿Saturno flotaría en el agua? 🪐🛁 · #Espacio #Saturno
+- ✅ **`lluvia-diamantes`** — «¿Dónde llueven diamantes?» · ¿En qué planetas llueven diamantes? 💎🌧️ · #Espacio #Neptuno
+- ✅ **`platano-radiactivo`** — «¿El plátano es radiactivo?» · ¿El plátano es radiactivo? 🍌☢️ · #Química #Radiación
+- ✅ **`plantas-gritan`** — «¿Las plantas gritan?» · ¿Las plantas gritan cuando sufren? 🌱🔊 · #Plantas
+- ✅ **`hongo-gigante`** — «¿El ser vivo más grande?» · ¿El ser vivo más grande del mundo es un hongo? 🍄🌲 · #Hongos #Naturaleza
+- ✅ **`atrapamoscas`** — «¿Cómo sabe que cazó algo?» · ¿Cómo cuenta la venus atrapamoscas? 🪴🪰 · #Plantas #Naturaleza
+- ✅ **`chocolate-blanco`** — «¿El chocolate blanco es chocolate?» · ¿El chocolate blanco es chocolate de verdad? 🍫🤍 · #Chocolate #Química
+- ✅ **`vidrio-templado`** — «¿Por qué se rompe en cubitos?» · ¿Por qué el vidrio del auto se rompe en cubitos? 🚗🧊 · #Autos
+- ✅ **`hormiga-zombi`** — «¿Un hongo que crea zombis?» · ¿El hongo que convierte hormigas en zombis? 🐜🍄 · #Hongos #TheLastOfUs

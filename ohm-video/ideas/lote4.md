@@ -57,5 +57,5 @@ Flujo igual que el lote 3 (`herramientas/tts2.sh` con marcas de tiempo de Eleven
 | 44 | `diasperdidos` | `dias-perdidos` | `DiasPerdidos` | MP4 + Drive |
 | 45 | `palomasmisiles` | `palomas-misiles` | `PalomasMisiles` | MP4 + Drive |
 | 46 | `oirtemperatura` | `oir-temperatura` | `OirTemperatura` | MP4 + Drive |
-| — | `sacudidasueno` | `sacudida-sueno` | — | guion sin narrar (sin saldo) |
-| — | `escalofriopis` | `escalofrio-pis` | — | guion sin narrar (sin saldo) |
+| — | `sacudidasueno` | `sacudida-sueno` | `SacudidaSueno` | hecho en el lote 5 (ver `lote5.md`) |
+| — | `escalofriopis` | `escalofrio-pis` | `EscalofrioPis` | hecho en el lote 5 (ver `lote5.md`) |
