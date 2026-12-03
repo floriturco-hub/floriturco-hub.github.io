@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { BosqueTorcido, DURACION_BOSQUETORCIDO_S } from "./bosquetorcido/BosqueTorcido";
+import { Derinkuyu, DURACION_DERINKUYU_S } from "./derinkuyu/Derinkuyu";
+import { MoaiCaminan, DURACION_MOAICAMINAN_S } from "./moaicaminan/MoaiCaminan";
+import { NazcaLineas, DURACION_NAZCALINEAS_S } from "./nazcalineas/NazcaLineas";
+import { ChichenEco, DURACION_CHICHENECO_S } from "./chicheneco/ChichenEco";
+import { LluviaPeces, DURACION_LLUVIAPECES_S } from "./lluviapeces/LluviaPeces";
+import { IslaSerpientes, DURACION_ISLASERPIENTES_S } from "./islaserpientes/IslaSerpientes";
+import { OjoSahara, DURACION_OJOSAHARA_S } from "./ojosahara/OjoSahara";
+import { LagoNyos, DURACION_LAGONYOS_S } from "./lagonyos/LagoNyos";
+import { RioHierve, DURACION_RIOHIERVE_S } from "./riohierve/RioHierve";
 import { LamerRocas, DURACION_LAMERROCAS_S } from "./lamerrocas/LamerRocas";
 import { CucharaSal, DURACION_CUCHARASAL_S } from "./cucharasal/CucharaSal";
 import { PatitosFila, DURACION_PATITOSFILA_S } from "./patitosfila/PatitosFila";
@@ -4860,6 +4870,86 @@ export const RemotionRoot: React.FC = () => {
         id="LamerRocas"
         component={LamerRocas}
         durationInFrames={Math.round(DURACION_LAMERROCAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RioHierve"
+        component={RioHierve}
+        durationInFrames={Math.round(DURACION_RIOHIERVE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LagoNyos"
+        component={LagoNyos}
+        durationInFrames={Math.round(DURACION_LAGONYOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OjoSahara"
+        component={OjoSahara}
+        durationInFrames={Math.round(DURACION_OJOSAHARA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="IslaSerpientes"
+        component={IslaSerpientes}
+        durationInFrames={Math.round(DURACION_ISLASERPIENTES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LluviaPeces"
+        component={LluviaPeces}
+        durationInFrames={Math.round(DURACION_LLUVIAPECES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ChichenEco"
+        component={ChichenEco}
+        durationInFrames={Math.round(DURACION_CHICHENECO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="NazcaLineas"
+        component={NazcaLineas}
+        durationInFrames={Math.round(DURACION_NAZCALINEAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MoaiCaminan"
+        component={MoaiCaminan}
+        durationInFrames={Math.round(DURACION_MOAICAMINAN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Derinkuyu"
+        component={Derinkuyu}
+        durationInFrames={Math.round(DURACION_DERINKUYU_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BosqueTorcido"
+        component={BosqueTorcido}
+        durationInFrames={Math.round(DURACION_BOSQUETORCIDO_S * 30)}
         fps={30}
         width={1080}
         height={1920}
