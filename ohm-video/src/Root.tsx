@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { TorresViento, DURACION_TORRESVIENTO_S } from "./torresviento/TorresViento";
+import { TerremotoChile, DURACION_TERREMOTOCHILE_S } from "./terremotochile/TerremotoChile";
+import { ElNino, DURACION_ELNINO_S } from "./elnino/ElNino";
+import { PueblosBlancos, DURACION_PUEBLOSBLANCOS_S } from "./pueblosblancos/PueblosBlancos";
+import { EspejosPueblo, DURACION_ESPEJOSPUEBLO_S } from "./espejospueblo/EspejosPueblo";
+import { PanVolcan, DURACION_PANVOLCAN_S } from "./panvolcan/PanVolcan";
+import { Lencois, DURACION_LENCOIS_S } from "./lencois/Lencois";
+import { RioTinto, DURACION_RIOTINTO_S } from "./riotinto/RioTinto";
+import { MetanoHielo, DURACION_METANOHIELO_S } from "./metanohielo/MetanoHielo";
+import { DesiertoFlorido, DURACION_DESIERTOFLORIDO_S } from "./desiertoflorido/DesiertoFlorido";
 import { CenoteRio, DURACION_CENOTERIO_S } from "./cenoterio/CenoteRio";
 import { OlorNuevo, DURACION_OLORNUEVO_S } from "./olornuevo/OlorNuevo";
 import { ParedMueve, DURACION_PAREDMUEVE_S } from "./paredmueve/ParedMueve";
@@ -4329,6 +4339,86 @@ export const RemotionRoot: React.FC = () => {
         id="CenoteRio"
         component={CenoteRio}
         durationInFrames={Math.round(DURACION_CENOTERIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="DesiertoFlorido"
+        component={DesiertoFlorido}
+        durationInFrames={Math.round(DURACION_DESIERTOFLORIDO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MetanoHielo"
+        component={MetanoHielo}
+        durationInFrames={Math.round(DURACION_METANOHIELO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RioTinto"
+        component={RioTinto}
+        durationInFrames={Math.round(DURACION_RIOTINTO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Lencois"
+        component={Lencois}
+        durationInFrames={Math.round(DURACION_LENCOIS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PanVolcan"
+        component={PanVolcan}
+        durationInFrames={Math.round(DURACION_PANVOLCAN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EspejosPueblo"
+        component={EspejosPueblo}
+        durationInFrames={Math.round(DURACION_ESPEJOSPUEBLO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PueblosBlancos"
+        component={PueblosBlancos}
+        durationInFrames={Math.round(DURACION_PUEBLOSBLANCOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ElNino"
+        component={ElNino}
+        durationInFrames={Math.round(DURACION_ELNINO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TerremotoChile"
+        component={TerremotoChile}
+        durationInFrames={Math.round(DURACION_TERREMOTOCHILE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TorresViento"
+        component={TorresViento}
+        durationInFrames={Math.round(DURACION_TORRESVIENTO_S * 30)}
         fps={30}
         width={1080}
         height={1920}
