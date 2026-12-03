@@ -43,6 +43,8 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { PerroNorte, DURACION_PERRONORTE_S } from "./perronorte/PerroNorte";
+import { LagoRosa, DURACION_LAGOROSA_S } from "./lagorosa/LagoRosa";
 import { TecladoQwerty, DURACION_TECLADO_QWERTY_S } from "./qwerty/TecladoQwerty";
 import { SalidaVerde, DURACION_SALIDA_VERDE_S } from "./salidaverde/SalidaVerde";
 import { ConcretoRomano, DURACION_CONCRETO_ROMANO_S } from "./concretoromano/ConcretoRomano";
@@ -4221,6 +4223,22 @@ export const RemotionRoot: React.FC = () => {
         id="TecladoQwerty"
         component={TecladoQwerty}
         durationInFrames={Math.round(DURACION_TECLADO_QWERTY_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LagoRosa"
+        component={LagoRosa}
+        durationInFrames={Math.round(DURACION_LAGOROSA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PerroNorte"
+        component={PerroNorte}
+        durationInFrames={Math.round(DURACION_PERRONORTE_S * 30)}
         fps={30}
         width={1080}
         height={1920}

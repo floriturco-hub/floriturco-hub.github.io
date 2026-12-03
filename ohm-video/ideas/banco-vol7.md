@@ -268,7 +268,7 @@ _Fenómenos muy visuales y poco explicados en español. Varios son de Latinoamé
 - ✅ **`glaciar-sangra`** — «¿Por qué este glaciar sangra?» · *Al final verás:* la vida escondida debajo · Agua salada con hierro que se oxida al salir. · 🇦🇶 Antártida
 - ✅ **`crater-darvaza`** — «¿Por qué arde este cráter?» · *Al final verás:* quién lo encendió · Según la versión más contada, geólogos soviéticos prendieron el gas en los años 70 y nunca se apagó. · 🇹🇲 Turkmenistán
 - **`metano-hielo`** — «¿Burbujas congeladas que arden?» · *Al final verás:* qué pasa si les acercas fuego · Metano atrapado en el hielo del lago Abraham. · 🇨🇦 Canadá
-- **`lago-rosa`** — «¿Por qué este lago es rosa?» · *Al final verás:* si te puedes bañar en él · Algas y bacterias que aman la sal. · 🇦🇺 Australia
+- ✅ **`lago-rosa`** — «¿Por qué este lago es rosa?» · *Al final verás:* si te puedes bañar en él · Algas y bacterias que aman la sal. · 🇦🇺 Australia
 - **`rio-tinto`** — «¿Un río de Marte en España?» · *Al final verás:* por qué lo estudia la NASA · Agua ácida y roja con microbios extremos. · 🇪🇸 España
 - ✅ **`bahia-brilla`** — «¿Por qué este mar brilla?» · *Al final verás:* el bicho que enciende la luz · Microalgas que destellan cuando se mueve el agua. · 🇵🇷 Puerto Rico
 - ✅ **`fuego-azul`** — «¿Por qué este volcán arde azul?» · *Al final verás:* los mineros que trabajan ahí · Azufre que se quema al salir; volcán Kawah Ijen. · 🇮🇩 Indonesia
@@ -307,7 +307,7 @@ _La planta carnívora fue de lo más visto (1.662 vistas, 44 %). Animales con un
 - **`pez-sangre-transparente`** — «¿Un pez con sangre transparente?» · *Al final verás:* cómo vive sin hemoglobina · El agua antártica tiene mucho oxígeno. · 🇦🇶 Antártida
 - ✅ **`pinguino-patas`** — «¿Por qué sus patas no congelan?» · *Al final verás:* su intercambiador de calor · La sangre caliente que baja calienta la fría que sube. · 🇦🇶 Antártida
 - **`salmon-rio`** — «¿Cómo encuentra su río natal?» · *Al final verás:* la brújula magnética · Lo reconoce por el olor. · 🇨🇦 Canadá · 🇨🇱 Chile
-- **`perro-norte`** — «¿Tu perro mira al norte?» · *Al final verás:* el estudio con 70 perros · Al hacer sus necesidades prefieren alinearse norte-sur (Chequia y Alemania, 2013). · 🇨🇿 Chequia · 🇩🇪 Alemania
+- ✅ **`perro-norte`** — «¿Tu perro mira al norte?» · *Al final verás:* el estudio con 70 perros · Al hacer sus necesidades prefieren alinearse norte-sur (Chequia y Alemania, 2013). · 🇨🇿 Chequia · 🇩🇪 Alemania
 - ✅ **`ronroneo`** — «¿Cómo ronronea un gato?» · *Al final verás:* lo que descubrieron en Viena · Unas almohadillas en sus cuerdas vocales permiten tonos muy graves. · 🇦🇹 Austria
 - **`gato-pepino`** — «¿Por qué le teme al pepino?» · *Al final verás:* por qué no deberías asustarlo · Es la sorpresa ante algo inesperado a su espalda. · 🌍
 - ✅ **`delfin-dormir`** — «¿Cómo duerme un delfín sin ahogarse?» · *Al final verás:* el ojo que deja abierto · Duerme con medio cerebro. · 🌍

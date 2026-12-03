@@ -5,7 +5,7 @@ Los 9 pendientes del segundo lote de 40 (`ideas/lote40-2.md`) + 91 ideas nuevas 
 
 Flujo: guion (`guion/<c>/guion.txt`) → `bash herramientas/tts2.sh <c>` (narración `eleven_v4`, voz Pablo, `atempo=1.1`, y `narracion.json` desde las marcas de tiempo de ElevenLabs, sin Whisper) → `Escenas.tsx` con `T` → `python3 herramientas/tfill.py <c>` → `python3 herramientas/comp.py '<json>'` (`Short calidad="alta"`, `SIN_LOGO`) → `bash herramientas/render.sh <Comp> <mp4>` (−14 LUFS) → TXT en `drive/<mp4>.txt` → Action «Subir videos a Drive».
 
-Créditos de ElevenLabs: ~900 por video; además se regeneraron 31 narraciones (~8.000 créditos) al pasar de Whisper a `tts2.sh`.
+Créditos de ElevenLabs: ~250 por video (~0,40 por carácter con `eleven_v4`; medido en `ideas/prueba-costes.md`); además se regeneraron 31 narraciones (~8.000 créditos) al pasar de Whisper a `tts2.sh`.
 
 | # | Carpeta | MP4 | Composición | Estado |
 |---|---|---|---|---|
