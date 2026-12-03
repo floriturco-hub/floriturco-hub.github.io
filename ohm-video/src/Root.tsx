@@ -43,6 +43,13 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { ElefanteSalta, DURACION_ELEFANTESALTA_S } from "./elefantesalta/ElefanteSalta";
+import { KiwiHuevo, DURACION_KIWIHUEVO_S } from "./kiwihuevo/KiwiHuevo";
+import { CocodriloLagrimas, DURACION_COCODRILOLAGRIMAS_S } from "./cocodrilolagrim/CocodriloLagrimas";
+import { CuervosCaras, DURACION_CUERVOSCARAS_S } from "./cuervoscaras/CuervosCaras";
+import { HormigasBalsa, DURACION_HORMIGASBALSA_S } from "./hormigasbalsa/HormigasBalsa";
+import { NutriasManos, DURACION_NUTRIASMANOS_S } from "./nutriasmanos/NutriasManos";
+import { RanaCongelada, DURACION_RANACONGELADA_S } from "./ranacongelada/RanaCongelada";
 import { Fugu, DURACION_FUGU_S } from "./fugu/Fugu";
 import { BambuCrece, DURACION_BAMBUCRECE_S } from "./bambucrece/BambuCrece";
 import { SecuoyaFuego, DURACION_SECUOYAFUEGO_S } from "./secuoyafuego/SecuoyaFuego";
@@ -4986,6 +4993,62 @@ export const RemotionRoot: React.FC = () => {
         id="Fugu"
         component={Fugu}
         durationInFrames={Math.round(DURACION_FUGU_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RanaCongelada"
+        component={RanaCongelada}
+        durationInFrames={Math.round(DURACION_RANACONGELADA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="NutriasManos"
+        component={NutriasManos}
+        durationInFrames={Math.round(DURACION_NUTRIASMANOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HormigasBalsa"
+        component={HormigasBalsa}
+        durationInFrames={Math.round(DURACION_HORMIGASBALSA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CuervosCaras"
+        component={CuervosCaras}
+        durationInFrames={Math.round(DURACION_CUERVOSCARAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CocodriloLagrimas"
+        component={CocodriloLagrimas}
+        durationInFrames={Math.round(DURACION_COCODRILOLAGRIMAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="KiwiHuevo"
+        component={KiwiHuevo}
+        durationInFrames={Math.round(DURACION_KIWIHUEVO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ElefanteSalta"
+        component={ElefanteSalta}
+        durationInFrames={Math.round(DURACION_ELEFANTESALTA_S * 30)}
         fps={30}
         width={1080}
         height={1920}
