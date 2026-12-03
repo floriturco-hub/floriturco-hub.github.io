@@ -16,7 +16,7 @@ export const T = {
   junto: 18.22, // juntó
   hueso: 20.14, // hueso
   primavera: 23.20, // primavera
-  yc: 25.31, // ¿Y
+  yc: 26.18, // ¿Y
   injertos: 27.42, // injertos
   yema: 28.95, // yema
   corte: 30.69, // corte

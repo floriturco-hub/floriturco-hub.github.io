@@ -21,7 +21,7 @@ export const T = {
   potable: 28.87, // potable
   recicla: 30.47, // recicla
   noventa: 31.42, // noventa
-  yc: 31.86, // ¿Y
+  yc: 33.45, // ¿Y
   bromean: 35.05, // bromean
   manana: 37.38, // mañana
   asi: 38.11, // Así

@@ -13,7 +13,8 @@ for line in m.group(1).split('\n'):
     k,w=mm.group(1),mm.group(2).strip()
     if w=='FIN': out.append(f'  {k}: {ws[-1]["end"]:.2f}, // FIN'); continue
     j=i
-    while j<len(ws) and not n(ws[j]['word']).startswith(n(w)): j+=1
+    q=w.startswith('¿')  # «¿Y» solo casa con una palabra que empiece por «¿», no con la conjunción «y»
+    while j<len(ws) and not (n(ws[j]['word']).startswith(n(w)) and (not q or ws[j]['word'].strip().startswith('¿'))): j+=1
     if j==len(ws): bad.append(k); out.append(line); continue
     out.append(f'  {k}: {ws[j]["start"]:.2f}, // {w}'); i=j+1
 src=src[:m.start(1)]+'\n'.join(out)+src[m.end(1):]

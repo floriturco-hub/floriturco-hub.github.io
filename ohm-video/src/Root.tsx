@@ -43,6 +43,16 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { VeneciaPilotes, DURACION_VENECIAPILOTES_S } from "./veneciapilotes/VeneciaPilotes";
+import { CdmxHunde, DURACION_CDMXHUNDE_S } from "./cdmxhunde/CdmxHunde";
+import { ArenaPie, DURACION_ARENAPIE_S } from "./arenapie/ArenaPie";
+import { MarSalado, DURACION_MARSALADO_S } from "./marsalado/MarSalado";
+import { ArcoirisCirculo, DURACION_ARCOIRISCIRCULO_S } from "./arcoiriscirculo/ArcoirisCirculo";
+import { GranizoGigante, DURACION_GRANIZOGIGANTE_S } from "./granizogigante/GranizoGigante";
+import { LunaSangre, DURACION_LUNASANGRE_S } from "./lunasangre/LunaSangre";
+import { MeteoritoFrio, DURACION_METEORITOFRIO_S } from "./meteoritofrio/MeteoritoFrio";
+import { BasuraEspacial, DURACION_BASURAESPACIAL_S } from "./basuraespacial/BasuraEspacial";
+import { CoheteEcuador, DURACION_COHETEECUADOR_S } from "./coheteecuador/CoheteEcuador";
 import { Eclipse2027, DURACION_ECLIPSE2027_S } from "./eclipse2027/Eclipse2027";
 import { EstrellaMuerta, DURACION_ESTRELLAMUERTA_S } from "./estrellamuerta/EstrellaMuerta";
 import { MontanaFrio, DURACION_MONTANAFRIO_S } from "./montanafrio/MontanaFrio";
@@ -4599,6 +4609,86 @@ export const RemotionRoot: React.FC = () => {
         id="Eclipse2027"
         component={Eclipse2027}
         durationInFrames={Math.round(DURACION_ECLIPSE2027_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CoheteEcuador"
+        component={CoheteEcuador}
+        durationInFrames={Math.round(DURACION_COHETEECUADOR_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BasuraEspacial"
+        component={BasuraEspacial}
+        durationInFrames={Math.round(DURACION_BASURAESPACIAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MeteoritoFrio"
+        component={MeteoritoFrio}
+        durationInFrames={Math.round(DURACION_METEORITOFRIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LunaSangre"
+        component={LunaSangre}
+        durationInFrames={Math.round(DURACION_LUNASANGRE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GranizoGigante"
+        component={GranizoGigante}
+        durationInFrames={Math.round(DURACION_GRANIZOGIGANTE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ArcoirisCirculo"
+        component={ArcoirisCirculo}
+        durationInFrames={Math.round(DURACION_ARCOIRISCIRCULO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MarSalado"
+        component={MarSalado}
+        durationInFrames={Math.round(DURACION_MARSALADO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ArenaPie"
+        component={ArenaPie}
+        durationInFrames={Math.round(DURACION_ARENAPIE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CdmxHunde"
+        component={CdmxHunde}
+        durationInFrames={Math.round(DURACION_CDMXHUNDE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VeneciaPilotes"
+        component={VeneciaPilotes}
+        durationInFrames={Math.round(DURACION_VENECIAPILOTES_S * 30)}
         fps={30}
         width={1080}
         height={1920}

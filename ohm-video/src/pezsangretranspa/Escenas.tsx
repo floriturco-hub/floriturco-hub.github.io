@@ -21,7 +21,7 @@ export const T = {
   disuelve: 24.58, // disuelve
   ademas: 27.05, // Además
   mueve: 27.78, // mueve
-  yc: 28.44, // ¿Y
+  yc: 30.47, // ¿Y
   disuelto: 32.95, // disuelto
   corazon: 35.85, // corazón
   vasos: 37.13, // vasos

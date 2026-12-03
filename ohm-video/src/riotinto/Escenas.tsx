@@ -22,7 +22,7 @@ export const T = {
   vida: 24.95, // vida
   microbios: 25.53, // microbios
   comen: 26.62, // comen
-  yn: 27.27, // ¿Y
+  yn: 29.89, // ¿Y
   marte2: 30.98, // Marte
   minerales: 31.56, // minerales
   buscar: 34.04, // buscar
