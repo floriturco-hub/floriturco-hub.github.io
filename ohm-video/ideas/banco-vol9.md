@@ -1,0 +1,53 @@
+# Banco de ideas vol. 9 (lote 4, 2026-12-03)
+
+Ideas del lote 4: mitos famosos, historia rara, animales y ciencia cotidiana.
+Las hechas llevan ✅; las ⏳ tienen el guion en `guion/<carpeta>/guion.txt` pero falta narrarlas (se acabó el saldo de ElevenLabs).
+
+- ✅ **`luces-navidad`** — «¿Por qué se apagan todas juntas?» · ¿Por qué se apagan todas las luces de Navidad si falla una? 🎄💡 · #Navidad #Electricidad
+- ✅ **`nochebuena`** — «¿Por qué esta planta se pone roja?» · ¿Por qué la flor de Nochebuena se pone roja en Navidad? 🌺🎄 · #Navidad #Plantas
+- ✅ **`fuegos-colores`** — «¿De dónde sale este color?» · ¿De dónde salen los colores de los fuegos artificiales? 🎆🧪 · #AñoNuevo #Química
+- ✅ **`renos-ojos`** — «¿Por qué sus ojos cambian de color?» · ¿Por qué los ojos de los renos cambian de color? 🦌👁️ · #Renos #Navidad
+- ✅ **`bengala-chispas`** — «¿Por qué esta chispa no quema?» · ¿Por qué las chispas de una bengala no queman? ✨🎇 · #AñoNuevo #Fuego
+- ✅ **`pino-invierno`** — «¿Por qué el pino sigue verde?» · ¿Por qué el pino no pierde las hojas en invierno? 🌲❄️ · #Navidad #Árboles
+- ✅ **`anilla-lata`** — «¿Para qué es este agujero?» · ¿Para qué sirve el agujero de la anilla de la lata? 🥫🤔 · #Inventos #Física
+- ✅ **`boli-tapa`** — «¿Por qué la tapa tiene un agujero?» · ¿Por qué la tapa del bolígrafo tiene un agujero? 🖊️🤔 · #Inventos #DatosCuriosos
+- ✅ **`jean-bolsillo`** — «¿Para qué sirve este bolsillito?» · ¿Para qué sirve el bolsillo pequeño de los jeans? 👖⌚ · #Ropa #Historia
+- ✅ **`tenis-ojal`** — «¿Para qué es el último agujero?» · ¿Para qué sirve el último agujero de tus tenis? 👟🤔 · #Tenis #Trucos
+- ✅ **`frasco-tapa`** — «¿Por qué no abre este frasco?» · ¿Por qué la tapa del frasco no abre? 🫙💪 · #Trucos #Física
+- ✅ **`iman-nevera`** — «¿Por qué pega por un solo lado?» · ¿Por qué los imanes de la nevera solo pegan por un lado? 🧲❄️ · #Imanes #Física
+- ✅ **`silla-gas`** — «¿Cómo sube tu silla sola?» · ¿Cómo sube y baja tu silla de oficina? 🪑💨 · #Física #Inventos
+- ✅ **`oxigeno-5s`** — «¿Y si el oxígeno desapareciera?» · ¿Qué pasaría si el oxígeno desapareciera 5 segundos? 🌍💨 · #QuéPasaríaSi #Oxígeno
+- ✅ **`agua-mar-beber`** — «¿Y si bebes agua de mar?» · ¿Qué pasa si bebes agua de mar? 🌊🧂 · #QuéPasaríaSi #Cuerpo
+- ✅ **`caida-10km`** — «¿Cómo sobrevivió a diez kilómetros?» · ¿Cómo sobrevivió a una caída de 10 km sin paracaídas? ✈️❄️ · #Récord #Física
+- ✅ **`huevo-flota`** — «¿Por qué este huevo flota?» · ¿Por qué los huevos viejos flotan? 🥚💧 · #Cocina #Trucos
+- ✅ **`aceite-salta`** — «¿Por qué el aceite explota con agua?» · ¿Por qué el aceite caliente salta con una gota de agua? 🍳💥 · #Cocina #Seguridad
+- ✅ **`maiz-pelos`** — «¿Para qué son estos pelos?» · ¿Para qué sirven los pelos del maíz? 🌽🤔 · #Maíz #Plantas
+- ✅ **`platano-curvo`** — «¿Por qué el plátano es curvo?» · ¿Por qué los plátanos son curvos? 🍌🤔 · #Frutas #Plantas
+- ✅ **`fresa-falsa`** — «¿La fresa es una fruta?» · ¿La fresa es una fruta? 🍓🤯 · #Frutas #Botánica
+- ✅ **`queso-agujeros`** — «¿Por qué este queso tiene agujeros?» · ¿Por qué el queso suizo tiene agujeros? 🧀🕳️ · #Queso #Cocina
+- ✅ **`chocolate-perro`** — «¿Por qué el chocolate es veneno?» · ¿Por qué el chocolate es veneno para los perros? 🍫🐶 · #Perros #Mascotas
+- ✅ **`ajo-azul`** — «¿Por qué el ajo se pone azul?» · ¿Por qué el ajo se pone azul o verde? 🧄💙 · #Cocina #Química
+- ✅ **`hielo-cruje`** — «¿Por qué cruje este hielo?» · ¿Por qué cruje el hielo en tu bebida? 🧊🔊 · #Hielo #Sonido
+- ✅ **`comer-nadar`** — «¿De verdad hay que esperar?» · ¿Hay que esperar una hora después de comer para nadar? 🏊🍔 · #Mitos #Salud
+- ✅ **`pelo-mojado`** — «¿Por qué se oscurece tu pelo?» · ¿Por qué el pelo mojado se ve más oscuro? 💇💧 · #Pelo #Ciencia
+- ✅ **`elefante-raton`** — «¿Un elefante teme a un ratón?» · ¿Los elefantes le tienen miedo a los ratones? 🐘🐭 · #Elefantes #Mitos
+- ✅ **`lemmings`** — «¿Se lanzan al mar por gusto?» · ¿Los lemmings se suicidan en masa? 🐹🌊 · #Mitos #Animales
+- ✅ **`perro-sudor`** — «¿Por qué tu perro jadea?» · ¿Por qué los perros jadean en vez de sudar? 🐶👅 · #Perros #Mascotas
+- ✅ **`pato-eco`** — «¿El cuac no hace eco?» · ¿Es verdad que el cuac de un pato no hace eco? 🦆🔊 · #Mitos #Sonido
+- ✅ **`abejorro-vuela`** — «¿Cómo vuela este abejorro?» · ¿La ciencia dice que el abejorro no debería volar? 🐝✈️ · #Insectos #Física
+- ✅ **`lengua-enrollar`** — «¿Puedes enrollar la lengua?» · ¿Enrollar la lengua depende de un gen? 👅🧬 · #Genética #Mitos
+- ✅ **`orejas-crecen`** — «¿Tus orejas siguen creciendo?» · ¿Las orejas nunca dejan de crecer? 👂📏 · #Cuerpo #Curiosidades
+- ✅ **`napoleon-bajo`** — «¿Napoleón era bajito?» · ¿Napoleón era realmente bajito? 🎩📏 · #Historia #Mitos
+- ✅ **`vikingos-cuernos`** — «¿Los vikingos usaban cuernos?» · ¿Los vikingos llevaban cascos con cuernos? ⚔️🐂 · #Vikingos #Historia
+- ✅ **`einstein-reprobo`** — «¿Einstein reprobó matemáticas?» · ¿Einstein reprobó matemáticas? 🧠📐 · #Einstein #Mitos
+- ✅ **`tierra-plana-colon`** — «¿Creían que la Tierra era plana?» · ¿En la época de Colón creían que la Tierra era plana? 🌍⛵ · #Historia #Mitos
+- ✅ **`efecto-mandela`** — «¿Seguro que lo recuerdas así?» · ¿Qué es el efecto Mandela? 🧠🎬 · #Memoria #Curiosidades
+- ✅ **`gallina-mike`** — «¿Cómo vivió sin cabeza?» · ¿Cómo vivió una gallina 18 meses sin cabeza? 🐔😱 · #Historia #Animales
+- ✅ **`guerra-emus`** — «¿Un ejército perdió contra aves?» · ¿Cómo perdió Australia la Guerra de los Emús? 🐦🔫 · #Historia #Animales
+- ✅ **`plaga-baile`** — «¿Bailaron hasta morir?» · ¿Qué fue la plaga del baile de 1518? 💃😵 · #Historia #Misterios
+- ✅ **`melaza-boston`** — «¿Cómo pudo matar la melaza?» · ¿Cómo una ola de melaza destruyó parte de Boston? 🍯🌊 · #Historia #Física
+- ✅ **`dias-perdidos`** — «¿Dónde quedaron estos diez días?» · ¿Por qué desaparecieron 10 días del calendario en 1582? 📅🤯 · #Historia #Calendario
+- ✅ **`palomas-misiles`** — «¿Palomas guiando misiles?» · ¿Palomas que guiaban misiles? 🐦🚀 · #Historia #Animales
+- ✅ **`oir-temperatura`** — «¿Puedes oír la temperatura?» · ¿Puedes oír si el agua está fría o caliente? 👂💧 · #Sonido #Curiosidades
+- ⏳ **`sacudida-sueno`** — «¿Por qué sientes que te caes?» · ¿Por qué sientes que te caes al dormirte? 😴⬇️ · #Sueño #Cerebro
+- ⏳ **`escalofrio-pis`** — «¿Por qué tiemblas al orinar?» · ¿Por qué te da un escalofrío al orinar? 🚽🥶 · #Cuerpo #Curiosidades

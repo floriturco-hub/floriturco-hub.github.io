@@ -207,12 +207,12 @@ _El espejo que invierte izquierda y derecha retuvo 41 %. Las ilusiones invitan a
 - ✅ **`vestido-azul`** — «¿Azul o blanco?» · *Al final verás:* qué tiene que ver tu horario de sueño · Depende de qué luz asume tu cerebro; los madrugadores lo ven más blanco y dorado. · 🏴 Escocia
 - ✅ **`luna-enorme`** — «¿Por qué la Luna sale enorme?» · *Al final verás:* la prueba con una moneda · Mide lo mismo arriba y en el horizonte: es una ilusión. · 🌍
 - ✅ **`negro-vantablack`** — «¿Este es el negro más negro?» · *Al final verás:* el artista que lo prohibió a los demás · Absorbe el 99,9 % de la luz; Anish Kapoor tiene su exclusiva artística. · 🇬🇧 Reino Unido
-- **`oir-temperatura`** — «¿Puedes oír si quema?» · *Al final verás:* haz la prueba · El agua caliente suena distinto al servirse. · 🌍
+- ✅ **`oir-temperatura`** — «¿Puedes oír si quema?» · *Al final verás:* haz la prueba · El agua caliente suena distinto al servirse. · 🌍
 - **`tono-jovenes`** — «¿Escuchas este pitido?» · *Al final verás:* a qué edad dejas de oírlo · Con los años perdemos los agudos; en Reino Unido se usó para ahuyentar adolescentes. Comprobar que el tono sobrevive la compresión de YouTube. · 🇬🇧 Reino Unido
 - ✅ **`pared-mueve`** — «¿Por qué la pared se mueve?» · *Al final verás:* mira la espiral 30 segundos · Efecto de movimiento posterior, descrito en la cascada de Foyers (Escocia, 1834). · 🏴 Escocia
 - ✅ **`azul-antiguo`** — «¿Los antiguos veían el azul?» · *Al final verás:* el único pueblo que tenía palabra · Homero llamaba al mar «color vino»; los egipcios sí tenían azul. · 🇬🇷 Grecia · 🇪🇬 Egipto
 - ✅ **`pareidolia`** — «¿Por qué ves caras en todo?» · *Al final verás:* tu cerebro ve caras antes que palabras · Una zona del cerebro se especializa en detectar caras. · 🌍
-- **`efecto-mandela`** — «¿Pikachu tiene la cola negra?» · *Al final verás:* por qué recuerdas mal lo mismo que otros · Falsos recuerdos compartidos. · 🌍
+- ✅ **`efecto-mandela`** — «¿Pikachu tiene la cola negra?» · *Al final verás:* por qué recuerdas mal lo mismo que otros · Falsos recuerdos compartidos. · 🌍
 
 ### F. Mecanismos ocultos, sin chips (31)
 
@@ -396,7 +396,7 @@ _Investigaciones reales y absurdas a primera vista; ya traen el gancho hecho._
 - ✅ ⭐ **`wombat-cubos`** — «¿Por qué hace caca cuadrada?» · *Al final verás:* para qué los apila · Su intestino tiene zonas rígidas y blandas que moldean cubos (Ig Nobel 2019). · 🇦🇺 Australia
 - ✅ ⭐ **`vacas-cebra`** — «¿Por qué pintan vacas de cebra?» · *Al final verás:* cuántas picaduras se ahorran · Las rayas confunden a las moscas (Japón, Ig Nobel 2025). · 🇯🇵 Japón
 - ✅ **`trucha-muerta`** — «¿Un pez muerto nada contracorriente?» · *Al final verás:* cómo lo consigue · Los remolinos del agua lo empujan (Ig Nobel 2024). · 🇺🇸 EE. UU.
-- **`palomas-misiles`** — «¿Palomas que guiaban misiles?» · *Al final verás:* por qué no las usaron · Proyecto del psicólogo B. F. Skinner en la Segunda Guerra Mundial (Ig Nobel 2024). · 🇺🇸 EE. UU.
+- ✅ **`palomas-misiles`** — «¿Palomas que guiaban misiles?» · *Al final verás:* por qué no las usaron · Proyecto del psicólogo B. F. Skinner en la Segunda Guerra Mundial (Ig Nobel 2024). · 🇺🇸 EE. UU.
 - ✅ **`patitos-fila`** — «¿Por qué van en fila?» · *Al final verás:* el último trabaja menos · Surfean la ola que deja su madre (Ig Nobel 2022). · 🇬🇧 Reino Unido
 - ✅ **`cuchara-sal`** — «¿Una cuchara que sala?» · *Al final verás:* para quién la inventaron · Una corriente débil intensifica el sabor salado; Kirin, Japón, 2024. · 🇯🇵 Japón
 - ✅ **`lamer-rocas`** — «¿Por qué lamen las rocas?» · *Al final verás:* lo que ven los geólogos · Mojarlas resalta los minerales (Ig Nobel 2023). · 🇬🇧 Reino Unido
