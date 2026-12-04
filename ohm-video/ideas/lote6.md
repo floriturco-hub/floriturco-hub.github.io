@@ -1,6 +1,6 @@
 # Lote 6 (pedido del 2026-12-04: «realiza todos los que puedas con la API de ElevenLabs»)
 
-85 Shorts nuevos con todo el saldo que quedaba en ElevenLabs: 76 primero y 9 más con lo que sobró (de `gato-amasa` a `chicle-sabor`). Ideas en `ideas/banco-vol11.md`. Al terminar, ElevenLabs marcaba 39.735 de 40.000 créditos usados (el saldo se renueva el 2026-12-30). **Los publica el usuario a mano:** no los programes ni los publiques con Make ni con Metricool.
+85 Shorts nuevos con todo el saldo que quedaba en ElevenLabs: 76 primero y 9 más con lo que sobró (de `gato-amasa` a `chicle-sabor`). Ideas en `ideas/banco-vol11.md`. Al terminar, ElevenLabs marcaba 39.947 de 40.000 créditos usados (quedan 53; el saldo se renueva el 2026-12-30). **Los publica el usuario a mano:** no los programes ni los publiques con Make ni con Metricool.
 
 Narración con `eleven_v4`, voz Pablo, `atempo=1.1` (marcas de tiempo de ElevenLabs con `herramientas/tts2.sh`, sin Whisper). `Short calidad="alta"`, `SIN_LOGO`. Guiones de ≤690 caracteres.
 
