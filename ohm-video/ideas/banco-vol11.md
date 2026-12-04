@@ -1,0 +1,90 @@
+# Banco de ideas vol. 11 (lote 6, 2026-12-04)
+
+Ideas del lote 6 (pedido del 2026-12-04: «realiza todos los que puedas con la API de ElevenLabs»): cuerpo humano, mitos, historia rara, animales, espacio, plantas, tecnología y ciencia cotidiana.
+Comprobadas contra el repo para no repetir (Drive no se pudo consultar: la cuenta de Google está inhabilitada). Todas hechas (✅).
+
+- ✅ **`menique-golpe`** — «¿Por qué duele tanto el meñique?» · ¿Por qué duele TANTO golpearse el meñique del pie? 🦶💥 · #CuerpoHumano #Dolor
+- ✅ **`agujetas`** — «¿Por qué duele al día siguiente?» · ¿Por qué las agujetas duelen al día siguiente? 💪😫 · #Ejercicio #CuerpoHumano
+- ✅ **`estornudo-sol`** — «¿Por qué el sol te hace estornudar?» · ¿Por qué algunas personas estornudan al mirar el sol? ☀️🤧 · #Estornudo #Genética
+- ✅ **`laganas`** — «¿De dónde salen las lagañas?» · ¿Qué son las lagañas y por qué salen al dormir? 👁️😴 · #Ojos #CuerpoHumano
+- ✅ **`hoyuelos`** — «¿Por qué salen estos hoyuelos?» · ¿Por qué a algunas personas les salen hoyuelos al sonreír? 😊 · #Sonrisa #CuerpoHumano
+- ✅ **`ojeras`** — «¿Por qué salen ojeras?» · ¿Por qué salen ojeras aunque duermas bien? 👀🌑 · #Ojeras #Piel
+- ✅ **`cactus-espinas`** — «¿Para qué tiene espinas el cactus?» · ¿Para qué tiene espinas el cactus? 🌵🔍 · #Cactus #Plantas
+- ✅ **`olvidar-suenos`** — «¿Por qué olvidas tus sueños?» · ¿Por qué olvidas tus sueños a los pocos minutos? 💭😴 · #Sueños #Cerebro
+- ✅ **`paralisis-sueno`** — «¿Despiertas y no puedes moverte?» · ¿Qué es la parálisis del sueño? 😱🛏️ · #Sueño #Cerebro
+- ✅ **`moco-frio`** — «¿Por qué moquea con el frío?» · ¿Por qué se te moquea la nariz con el frío? 🥶👃 · #Frío #CuerpoHumano
+- ✅ **`fiebre`** — «¿Por qué te da fiebre?» · ¿Por qué te da fiebre cuando te enfermas? 🤒🌡️ · #Fiebre #Salud
+- ✅ **`mariposas-estomago`** — «¿Mariposas en el estómago?» · ¿Por qué sientes mariposas en el estómago? 🦋💓 · #Nervios #CuerpoHumano
+- ✅ **`modorra-comer`** — «¿Por qué da sueño después de comer?» · ¿Por qué te da sueño después de comer? 🍝😴 · #Sueño #Comida
+- ✅ **`flamenco-pata`** — «¿Por qué se paran en una pata?» · ¿Por qué los flamencos se paran en una sola pata? 🦩 · #Flamencos #Animales
+- ✅ **`pez-payaso`** — «¿Este pez cambia de sexo?» · ¿El pez payaso cambia de sexo? 🐠🔄 · #PezPayaso #Océano
+- ✅ **`caballito-mar`** — «¿Aquí el papá se embaraza?» · ¿En los caballitos de mar el papá se embaraza? 🐴🌊 · #CaballitoDeMar #Océano
+- ✅ **`loro-habla`** — «¿Cómo habla un loro sin labios?» · ¿Cómo puede hablar un loro sin labios? 🦜🗣️ · #Loros #Animales
+- ✅ **`gato-bigotes`** — «¿Para qué sirven estos bigotes?» · ¿Para qué sirven los bigotes de los gatos? 🐱 · #Gatos #Mascotas
+- ✅ **`gato-leche`** — «¿La leche es buena para gatos?» · ¿Los gatos pueden tomar leche? 🐱🥛 · #Gatos #Mascotas
+- ✅ **`perro-pasto`** — «¿Por qué tu perro come pasto?» · ¿Por qué los perros comen pasto? 🐶🌱 · #Perros #Mascotas
+- ✅ **`perro-nariz`** — «¿Por qué su nariz está húmeda?» · ¿Por qué los perros tienen la nariz húmeda? 🐶👃 · #Perros #Mascotas
+- ✅ **`vaca-estomagos`** — «¿La vaca tiene cuatro estómagos?» · ¿La vaca tiene cuatro estómagos? 🐄🌿 · #Vacas #Animales
+- ✅ **`hormiga-fuerza`** — «¿Cómo levanta tanto una hormiga?» · ¿Cómo puede una hormiga levantar 50 veces su peso? 🐜💪 · #Hormigas #Animales
+- ✅ **`miel-eterna`** — «¿La miel nunca se echa a perder?» · ¿Por qué la miel nunca se echa a perder? 🍯🐝 · #Miel #Abejas
+- ✅ **`buho-cabeza`** — «¿Cómo gira tanto la cabeza?» · ¿Cómo gira el búho la cabeza 270 grados? 🦉🔄 · #Búhos #Animales
+- ✅ **`camaleon-color`** — «¿Cómo cambia de color el camaleón?» · ¿Cómo cambia de color el camaleón? 🦎🌈 · #Camaleón #Animales
+- ✅ **`serpiente-lengua`** — «¿Por qué saca la lengua?» · ¿Por qué las serpientes sacan la lengua? 🐍👅 · #Serpientes #Animales
+- ✅ **`panda-bambu`** — «¿Por qué el panda solo come bambú?» · ¿Por qué el panda solo come bambú si es carnívoro? 🐼🎋 · #Panda #Animales
+- ✅ **`koala-duerme`** — «¿Por qué el koala duerme tanto?» · ¿Por qué los koalas duermen 20 horas al día? 🐨😴 · #Koala #Animales
+- ✅ **`estrella-mar`** — «¿Cómo vive sin cerebro?» · ¿Cómo vive una estrella de mar sin cerebro ni sangre? ⭐🌊 · #EstrellaDeMar #Océano
+- ✅ **`lombriz-lluvia`** — «¿Por qué salen con la lluvia?» · ¿Por qué salen las lombrices cuando llueve? 🪱🌧️ · #Lombrices #Animales
+- ✅ **`delfin-nombre`** — «¿Los delfines tienen nombre?» · ¿Los delfines se llaman por su nombre? 🐬📛 · #Delfines #Océano
+- ✅ **`tiburon-dientes`** — «¿Cuántos dientes pierde un tiburón?» · ¿Cuántos dientes pierde un tiburón en su vida? 🦈🦷 · #Tiburones #Océano
+- ✅ **`marte-rojo`** — «¿Por qué Marte es rojo?» · ¿Por qué Marte es rojo? 🔴🪐 · #Marte #Espacio
+- ✅ **`olor-espacio`** — «¿A qué huele el espacio?» · ¿A qué huele el espacio? 🚀👃 · #Espacio #Astronautas
+- ✅ **`sol-blanco`** — «¿De qué color es el Sol?» · ¿De qué color es realmente el Sol? ☀️⚪ · #Sol #Espacio
+- ✅ **`pluton-planeta`** — «¿Por qué Plutón ya no es planeta?» · ¿Por qué Plutón dejó de ser un planeta? 🪐💔 · #Plutón #Espacio
+- ✅ **`estrella-polar`** — «¿Por qué esta estrella no se mueve?» · ¿Por qué la estrella Polar no se mueve? ⭐🧭 · #Estrellas #Espacio
+- ✅ **`cometa-cola`** — «¿Hacia dónde apunta su cola?» · ¿Por qué la cola de un cometa apunta lejos del Sol? ☄️☀️ · #Cometas #Espacio
+- ✅ **`luna-dia`** — «¿Por qué se ve la Luna de día?» · ¿Por qué a veces se ve la Luna de día? 🌙☀️ · #Luna #Espacio
+- ✅ **`voyager-disco`** — «¿Qué mensaje llevan las Voyager?» · ¿Qué mensaje llevan las sondas Voyager para los extraterrestres? 🛰️💿 · #Voyager #NASA
+- ✅ **`huella-luna`** — «¿Cuánto durará esta huella?» · ¿Cuánto durarán las huellas de los astronautas en la Luna? 👣🌕 · #Luna #Apolo
+- ✅ **`jupiter-mancha`** — «¿Qué es la mancha de Júpiter?» · ¿Qué es la mancha roja de Júpiter? 🪐🌪️ · #Júpiter #Espacio
+- ✅ **`titan-lagos`** — «¿Lagos que no son de agua?» · ¿Lagos de metano en una luna de Saturno? 🌙🌊 · #Titán #Espacio
+- ✅ **`ramses-pasaporte`** — «¿Una momia con pasaporte?» · ¿La momia que viajó con pasaporte? 🏺🛂 · #Egipto #Historia
+- ✅ **`semana-siete`** — «¿Por qué la semana tiene siete días?» · ¿Por qué la semana tiene 7 días? 📅🌙 · #Historia #Calendario
+- ✅ **`zanahoria-naranja`** — «¿Siempre fueron naranjas?» · ¿Las zanahorias siempre fueron naranjas? 🥕💜 · #Zanahoria #Historia
+- ✅ **`ketchup-medicina`** — «¿El ketchup era una medicina?» · ¿El ketchup se vendía como medicina? 🍅💊 · #Ketchup #Historia
+- ✅ **`medalla-oro`** — «¿De qué está hecha una medalla de oro?» · ¿Las medallas de oro son de oro? 🥇🤔 · #Olímpicos #Historia
+- ✅ **`maraton-42`** — «¿Por qué el maratón mide 42 kilómetros?» · ¿Por qué el maratón mide 42,195 km? 🏃‍♂️🏅 · #Maratón #Historia
+- ✅ **`tulipan-burbuja`** — «¿Un tulipán que valía una casa?» · ¿Un tulipán que costaba lo mismo que una casa? 🌷💰 · #Tulipanes #Historia
+- ✅ **`lapiz-plomo`** — «¿Los lápices tienen plomo?» · ¿Los lápices tienen plomo? ✏️⚫ · #Lápiz
+- ✅ **`pan-tostado`** — «¿Por qué el pan tostado sabe tan bien?» · ¿Por qué el pan tostado sabe tan bien? 🍞🔥 · #Cocina
+- ✅ **`palomitas-explotan`** — «¿Por qué explotan las palomitas?» · ¿Por qué explotan las palomitas? 🍿💥 · #Palomitas
+- ✅ **`jabon-limpia`** — «¿Cómo limpia el jabón?» · ¿Cómo limpia realmente el jabón? 🧼🦠 · #Jabón
+- ✅ **`rocio-manana`** — «¿De dónde sale el rocío?» · ¿De dónde sale el rocío de la mañana? 🌿💧 · #Rocío
+- ✅ **`nevera-enfria`** — «¿Cómo enfría una nevera?» · ¿Cómo enfría realmente una nevera? 🧊❄️ · #Nevera
+- ✅ **`unas-manchas`** — «¿Estas manchas son falta de calcio?» · ¿Las manchas blancas en las uñas son falta de calcio? 💅🤔 · #Uñas #Salud
+- ✅ **`sal-hielo`** — «¿Por qué echan sal al hielo?» · ¿Por qué echan sal al hielo de las calles? 🧂❄️ · #Sal
+- ✅ **`burbuja-colores`** — «¿De dónde salen estos colores?» · ¿Por qué las burbujas tienen colores? 🫧🌈 · #Burbujas
+- ✅ **`atardecer-rojo`** — «¿Por qué el atardecer es rojo?» · ¿Por qué el atardecer es rojo? 🌅🔴 · #Atardecer
+- ✅ **`nubes-blancas`** — «¿Por qué las nubes son blancas?» · ¿Por qué las nubes son blancas y se ponen grises? ☁️🌧️ · #Nubes
+- ✅ **`trueno-ruge`** — «¿Qué es el ruido del trueno?» · ¿Qué es realmente el ruido del trueno? ⚡🔊 · #Truenos
+- ✅ **`mareas-luna`** — «¿Cómo mueve la Luna el mar?» · ¿Cómo mueve la Luna los océanos? 🌕🌊 · #Mareas #Luna
+- ✅ **`brujula-norte`** — «¿Por qué la brújula apunta al norte?» · ¿Por qué la brújula siempre apunta al norte? 🧭🌍 · #Brújula
+- ✅ **`platano-clon`** — «¿Todos los plátanos son clones?» · ¿Todos los plátanos son clones? 🍌🧬 · #Plátano
+- ✅ **`bateria-frio`** — «¿Por qué el frío mata la batería?» · ¿Por qué el frío descarga la batería del celular? 🥶🔋 · #Batería #Tecnología
+- ✅ **`bluetooth-nombre`** — «¿Bluetooth significa diente azul?» · ¿Por qué se llama Bluetooth? 🦷💙 · #Bluetooth #Tecnología
+- ✅ **`pantalla-tactil`** — «¿Cómo sabe dónde tocas?» · ¿Cómo sabe la pantalla dónde la tocas? 📱👆 · #Tecnología #Celular
+- ✅ **`cancelacion-ruido`** — «¿Cómo borran el ruido?» · ¿Cómo funcionan los audífonos con cancelación de ruido? 🎧🔇 · #Audífonos #Tecnología
+- ✅ **`avion-blanco`** — «¿Por qué los aviones son blancos?» · ¿Por qué casi todos los aviones son blancos? ✈️⚪ · #Aviones
+- ✅ **`bici-equilibrio`** — «¿Por qué la bici no se cae?» · ¿Por qué una bicicleta en movimiento no se cae? 🚲⚖️ · #Bicicleta
+- ✅ **`llanta-negra`** — «¿Por qué las llantas son negras?» · ¿Por qué las llantas son negras? 🛞⚫ · #Llantas
+- ✅ **`arbol-anillos`** — «¿Cómo saber la edad de un árbol?» · ¿Cómo saber la edad de un árbol? 🌳🔍 · #Árboles #Naturaleza
+- ✅ **`flor-cadaver`** — «¿Por qué esta flor huele a muerto?» · ¿Por qué la flor cadáver huele a carne podrida? 🌺🤢 · #Plantas #Naturaleza
+- ✅ **`mani-legumbre`** — «¿El maní es un fruto seco?» · ¿El maní es un fruto seco? 🥜🤔 · #Maní
+- ✅ **`gato-amasa`** — «¿Por qué tu gato te amasa?» · ¿Por qué tu gato te amasa? 🐱🍞 · #Gatos #Animales
+- ✅ **`perro-vueltas`** — «¿Por qué da vueltas antes de acostarse?» · ¿Por qué tu perro da vueltas antes de acostarse? 🐶🌀 · #Perros #Animales
+- ✅ **`pan-levadura`** — «¿Por qué el pan se infla?» · ¿Por qué el pan se infla? 🍞🫧 · #Pan #Cocina
+- ✅ **`pulpo-tinta`** — «¿Para qué echa tinta el pulpo?» · ¿Para qué echa tinta el pulpo? 🐙⚫ · #Pulpo #Animales
+- ✅ **`tetera-silba`** — «¿Por qué silba la tetera?» · ¿Por qué silba la tetera? 🫖🎵 · #Tetera
+- ✅ **`pelo-brazos`** — «¿Por qué este pelo no crece más?» · ¿Por qué el pelo de los brazos no crece largo? 💪🧔 · #Pelo #CuerpoHumano
+- ✅ **`yema-amarilla`** — «¿Por qué la yema es amarilla?» · ¿Por qué la yema del huevo es amarilla? 🥚🟡 · #Huevos #Cocina
+- ✅ **`piscina-ojos`** — «¿Por qué la piscina te irrita los ojos?» · ¿Por qué la piscina te pone rojos los ojos? 🏊👁️ · #Piscina #Química
+- ✅ **`chicle-sabor`** — «¿Por qué el chicle pierde el sabor?» · ¿Por qué el chicle pierde el sabor? 🍬😐 · #Chicle #Sabor
