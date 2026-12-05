@@ -21,6 +21,7 @@ except urllib.error.HTTPError as e: print(c,'ERROR',e.code,e.read()[:300]); sys.
 open(f'{T}/tts.mp3','wb').write(base64.b64decode(d['audio_base64']))
 json.dump(d['alignment'],open(f'{T}/al.json','w'))
 PY
+cp $TMP/tts.mp3 guion/$c/narracion.mp3  # respaldo original (el WAV no va al repo desde el lote 7)
 ffmpeg -y -loglevel error -i $TMP/tts.mp3 -af "atempo=1.1" -ar 44100 public/audio/$c/narracion.wav
 python3 herramientas/al2json.py $TMP/al.json guion/$c/narracion.json 1.1
 echo "$c $(ffprobe -v error -show_entries format=duration -of csv=p=0 public/audio/$c/narracion.wav) s"
