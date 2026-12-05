@@ -43,6 +43,15 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { HashtagOrigen, DURACION_HASHTAGORIGEN_S } from "./hashtagorigen/HashtagOrigen";
+import { EmojiOrigen, DURACION_EMOJIORIGEN_S } from "./emojiorigen/EmojiOrigen";
+import { WifiNombre, DURACION_WIFINOMBRE_S } from "./wifinombre/WifiNombre";
+import { TermometroMercurio, DURACION_TERMOMETROMERCURIO_S } from "./termometromercurio/TermometroMercurio";
+import { BugPolilla, DURACION_BUGPOLILLA_S } from "./bugpolilla/BugPolilla";
+import { SpamNombre, DURACION_SPAMNOMBRE_S } from "./spamnombre/SpamNombre";
+import { SubmarinoLastre, DURACION_SUBMARINOLASTRE_S } from "./submarinolastre/SubmarinoLastre";
+import { AmazonasPulmon, DURACION_AMAZONASPULMON_S } from "./amazonaspulmon/AmazonasPulmon";
+import { ArbolMatusalen, DURACION_ARBOLVIEJO_S } from "./arbolviejo/ArbolMatusalen";
 import { SangreLitros, DURACION_SANGRELITROS_S } from "./sangrelitros/SangreLitros";
 import { MuelaJuicio, DURACION_MUELAJUICIO_S } from "./muelajuicio/MuelaJuicio";
 import { DaltonismoX, DURACION_DALTONISMO_S } from "./daltonismo/DaltonismoX";
@@ -8964,6 +8973,78 @@ export const RemotionRoot: React.FC = () => {
         id="SangreLitros"
         component={SangreLitros}
         durationInFrames={Math.round(DURACION_SANGRELITROS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ArbolMatusalen"
+        component={ArbolMatusalen}
+        durationInFrames={Math.round(DURACION_ARBOLVIEJO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AmazonasPulmon"
+        component={AmazonasPulmon}
+        durationInFrames={Math.round(DURACION_AMAZONASPULMON_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SubmarinoLastre"
+        component={SubmarinoLastre}
+        durationInFrames={Math.round(DURACION_SUBMARINOLASTRE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SpamNombre"
+        component={SpamNombre}
+        durationInFrames={Math.round(DURACION_SPAMNOMBRE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BugPolilla"
+        component={BugPolilla}
+        durationInFrames={Math.round(DURACION_BUGPOLILLA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TermometroMercurio"
+        component={TermometroMercurio}
+        durationInFrames={Math.round(DURACION_TERMOMETROMERCURIO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="WifiNombre"
+        component={WifiNombre}
+        durationInFrames={Math.round(DURACION_WIFINOMBRE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EmojiOrigen"
+        component={EmojiOrigen}
+        durationInFrames={Math.round(DURACION_EMOJIORIGEN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HashtagOrigen"
+        component={HashtagOrigen}
+        durationInFrames={Math.round(DURACION_HASHTAGORIGEN_S * 30)}
         fps={30}
         width={1080}
         height={1920}
