@@ -43,6 +43,24 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { TiburonElectrico, DURACION_TIBURONELECTRICO_S } from "./tiburonelectrico/TiburonElectrico";
+import { CaballoVomito, DURACION_CABALLOVOMITO_S } from "./caballovomito/CaballoVomito";
+import { VampiroComparte, DURACION_VAMPIROCOMPARTE_S } from "./vampirocomparte/VampiroComparte";
+import { UnasPies, DURACION_UNASPIES_S } from "./unaspies/UnasPies";
+import { PeloFuerte, DURACION_PELOFUERTE_S } from "./pelofuerte/PeloFuerte";
+import { VasosSangre, DURACION_VASOSSANGRE_S } from "./vasossangre/VasosSangre";
+import { RayoSube, DURACION_RAYOSUBE_S } from "./rayosube/RayoSube";
+import { ArrobaOrigen, DURACION_ARROBAORIGEN_S } from "./arrobaorigen/ArrobaOrigen";
+import { EstrellaDiamante, DURACION_ESTRELLADIAMANTE_S } from "./estrelladiamante/EstrellaDiamante";
+import { SolSonido, DURACION_SOLSONIDO_S } from "./solsonido/SolSonido";
+import { MarteFobos, DURACION_MARTEFOBOS_S } from "./martefobos/MarteFobos";
+import { LapizHexagonal, DURACION_LAPIZHEXAGONAL_S } from "./lapizhexagonal/LapizHexagonal";
+import { HieloMarino, DURACION_HIELOMARINO_S } from "./hielomarino/HieloMarino";
+import { LimonBateria, DURACION_LIMONBATERIA_S } from "./limonbateria/LimonBateria";
+import { PulmonCancha, DURACION_PULMONCANCHA_S } from "./pulmoncancha/PulmonCancha";
+import { ElefanteOrejas, DURACION_ELEFANTEOREJAS_S } from "./elefanteorejas/ElefanteOrejas";
+import { JirafaLengua, DURACION_JIRAFALENGUA_S } from "./jirafalengua/JirafaLengua";
+import { LenguaHuella, DURACION_LENGUAHUELLA_S } from "./lenguahuella/LenguaHuella";
 import { RataRisa, DURACION_RATARISA_S } from "./ratarisa/RataRisa";
 import { LeonRugido, DURACION_LEONRUGIDO_S } from "./leonrugido/LeonRugido";
 import { PerroSuena, DURACION_PERROSUENA_S } from "./perrosuena/PerroSuena";
@@ -8073,6 +8091,150 @@ export const RemotionRoot: React.FC = () => {
         id="RataRisa"
         component={RataRisa}
         durationInFrames={Math.round(DURACION_RATARISA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LenguaHuella"
+        component={LenguaHuella}
+        durationInFrames={Math.round(DURACION_LENGUAHUELLA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="JirafaLengua"
+        component={JirafaLengua}
+        durationInFrames={Math.round(DURACION_JIRAFALENGUA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ElefanteOrejas"
+        component={ElefanteOrejas}
+        durationInFrames={Math.round(DURACION_ELEFANTEOREJAS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PulmonCancha"
+        component={PulmonCancha}
+        durationInFrames={Math.round(DURACION_PULMONCANCHA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LimonBateria"
+        component={LimonBateria}
+        durationInFrames={Math.round(DURACION_LIMONBATERIA_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HieloMarino"
+        component={HieloMarino}
+        durationInFrames={Math.round(DURACION_HIELOMARINO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LapizHexagonal"
+        component={LapizHexagonal}
+        durationInFrames={Math.round(DURACION_LAPIZHEXAGONAL_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MarteFobos"
+        component={MarteFobos}
+        durationInFrames={Math.round(DURACION_MARTEFOBOS_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SolSonido"
+        component={SolSonido}
+        durationInFrames={Math.round(DURACION_SOLSONIDO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EstrellaDiamante"
+        component={EstrellaDiamante}
+        durationInFrames={Math.round(DURACION_ESTRELLADIAMANTE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ArrobaOrigen"
+        component={ArrobaOrigen}
+        durationInFrames={Math.round(DURACION_ARROBAORIGEN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RayoSube"
+        component={RayoSube}
+        durationInFrames={Math.round(DURACION_RAYOSUBE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VasosSangre"
+        component={VasosSangre}
+        durationInFrames={Math.round(DURACION_VASOSSANGRE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PeloFuerte"
+        component={PeloFuerte}
+        durationInFrames={Math.round(DURACION_PELOFUERTE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="UnasPies"
+        component={UnasPies}
+        durationInFrames={Math.round(DURACION_UNASPIES_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VampiroComparte"
+        component={VampiroComparte}
+        durationInFrames={Math.round(DURACION_VAMPIROCOMPARTE_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CaballoVomito"
+        component={CaballoVomito}
+        durationInFrames={Math.round(DURACION_CABALLOVOMITO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TiburonElectrico"
+        component={TiburonElectrico}
+        durationInFrames={Math.round(DURACION_TIBURONELECTRICO_S * 30)}
         fps={30}
         width={1080}
         height={1920}
