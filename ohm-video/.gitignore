@@ -13,3 +13,7 @@ out/*-raw.mp4
 # Recortes derivados para intros y miniaturas de las recopilaciones
 public/rec/
 __pycache__/
+
+# Lote 7 en adelante: los MP4 y WAV nuevos no van al repo (se entregan por ZIP); los ya versionados siguen versionados
+/*.mp4
+public/audio/*/narracion.wav
