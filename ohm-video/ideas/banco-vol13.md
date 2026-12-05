@@ -1,0 +1,100 @@
+# Banco de ideas vol. 13 (lote 8, 2026-12-05)
+
+Ideas del lote 8 (pedido del 2026-12-05: «Realiza 90 videos, igual el formato ZIP»): cuerpo humano, animales, espacio, historia y mitos, naturaleza, tecnología, comida y química de lo cotidiano.
+Comprobadas contra los nombres y los guiones del repo (Drive no se pudo consultar: la cuenta de Google está inhabilitada). Todas hechas (✅).
+
+- ✅ **`dientes-leche`** — «¿Por qué mudamos los dientes?» · ¿Por qué se caen los dientes de leche? 🦷🧒 · #CuerpoHumano #Dientes
+- ✅ **`corazon-electrico`** — «¿Tu corazón late por sí solo?» · ¿Tu corazón late por sí solo? ❤️⚡ · #CuerpoHumano #Corazón
+- ✅ **`piel-organo`** — «¿Cuál es tu órgano más grande?» · ¿Cuál es tu órgano más grande? 🧍 · #CuerpoHumano #Piel
+- ✅ **`lagrimas-tipos`** — «¿Todas tus lágrimas son iguales?» · ¿Todas tus lágrimas son iguales? 😢🔬 · #CuerpoHumano #Ojos
+- ✅ **`adn-largo`** — «¿Cuánto mide tu ADN estirado?» · ¿Cuánto mide tu ADN estirado? 🧬☀️ · #CuerpoHumano #ADN
+- ✅ **`pupila-interes`** — «¿Tus ojos delatan lo que te gusta?» · ¿Tus ojos delatan lo que te gusta? 👁️💘 · #CuerpoHumano #Ojos
+- ✅ **`estomago-postre`** — «¿Por qué siempre cabe el postre?» · ¿Por qué siempre cabe el postre? 🍰🤰 · #CuerpoHumano #Comida
+- ✅ **`risa-contagio`** — «¿Por qué la risa se contagia?» · ¿Por qué la risa se contagia? 😂 · #CuerpoHumano #Cerebro
+- ✅ **`manos-frias`** — «¿Por qué tienes manos heladas?» · ¿Por qué siempre tienes las manos frías? 🖐️🧊 · #CuerpoHumano #Frío
+- ✅ **`sentidos-mas`** — «¿Solo tienes cinco sentidos?» · ¿Solo tienes cinco sentidos? 🖐️👃 · #CuerpoHumano #Sentidos
+- ✅ **`pulpo-color`** — «¿Cómo se camufla un pulpo daltónico?» · ¿Cómo se camufla un pulpo daltónico? 🐙🎨 · #Animales #Pulpos
+- ✅ **`calamar-gigante`** — «¿Quién tiene los ojos más grandes?» · ¿Quién tiene los ojos más grandes? 🦑👁️ · #Animales #Océano
+- ✅ **`rinoceronte-cuerno`** — «¿De qué está hecho este cuerno?» · ¿De qué está hecho el cuerno del rinoceronte? 🦏 · #Animales #Rinocerontes
+- ✅ **`aguila-vista`** — «¿Qué tan lejos ve un águila?» · ¿Qué tan lejos ve un águila? 🦅🔭 · #Animales #Aves
+- ✅ **`halcon-picada`** — «¿Cuál es el animal más rápido?» · ¿Cuál es el animal más rápido? 🦅💨 · #Animales #Aves
+- ✅ **`pinguino-piedra`** — «¿Por qué los pingüinos regalan piedras?» · ¿Por qué los pingüinos regalan piedras? 🐧🪨 · #Animales #Pingüinos
+- ✅ **`tiburon-ballena`** — «¿Qué come el pez más grande?» · ¿Qué come el pez más grande? 🦈🦐 · #Animales #Tiburones
+- ✅ **`morsa-colmillos`** — «¿Para qué la morsa tiene colmillos?» · ¿Para qué sirven los colmillos de la morsa? 🦭 · #Animales #Océano
+- ✅ **`mariquita-puntos`** — «¿Sus puntos revelan su edad?» · ¿Los puntos de la mariquita dicen su edad? 🐞 · #Insectos #Mitos
+- ✅ **`libelula-caza`** — «¿Cuál es el cazador más eficaz?» · ¿Cuál es el cazador más eficaz? 🪰🎯 · #Animales #Insectos
+- ✅ **`arana-seda`** — «¿Es más fuerte que el acero?» · ¿La seda de araña es más fuerte que el acero? 🕷️ · #Animales #Arañas
+- ✅ **`polilla-luz`** — «¿Por qué las polillas buscan la luz?» · ¿Por qué las polillas vuelan hacia la luz? 🦋💡 · #Animales #Insectos
+- ✅ **`gato-maulla`** — «¿Los gatos maúllan para los humanos?» · ¿Los gatos maúllan para los humanos? 🐱💬 · #Animales #Gatos
+- ✅ **`cabra-desmayo`** — «¿Por qué estas cabras se desmayan?» · ¿Por qué estas cabras se desmayan? 🐐😱 · #Animales #Cabras
+- ✅ **`oveja-lana`** — «¿Qué pasa si nunca la esquilas?» · ¿Qué pasa si una oveja nunca se esquila? 🐑✂️ · #Animales #Ovejas
+- ✅ **`jirafa-duerme`** — «¿Cuánto duerme una jirafa?» · ¿Cuánto duerme una jirafa? 🦒💤 · #Animales #Jirafas
+- ✅ **`elefante-duelo`** — «¿Los elefantes lloran a sus muertos?» · ¿Los elefantes lloran a sus muertos? 🐘🖤 · #Animales #Elefantes
+- ✅ **`tortuga-jonathan`** — «¿Cuál es el animal terrestre más viejo?» · ¿Cuál es el animal terrestre más viejo? 🐢🎂 · #Animales #Tortugas
+- ✅ **`coral-animal`** — «¿Qué es realmente el coral?» · ¿El coral es una planta o una roca? 🪸 · #Animales #Océano
+- ✅ **`esponja-animal`** — «¿Esta esponja está viva?» · ¿Una esponja de mar es un animal? 🧽 · #Animales #Océano
+- ✅ **`pez-volador`** — «¿Un pez puede volar?» · ¿Un pez puede volar? 🐟🪽 · #Animales #Océano
+- ✅ **`perro-miedo`** — «¿Los perros huelen tu miedo?» · ¿Los perros huelen tu miedo? 🐶😰 · #Animales #Perros
+- ✅ **`raton-queso`** — «¿A los ratones les encanta el queso?» · ¿A los ratones les encanta el queso? 🐭🧀 · #Animales #Mitos
+- ✅ **`sirena-manati`** — «¿Colón vio sirenas de verdad?» · ¿Colón vio sirenas de verdad? 🧜‍♀️ · #Historia #Animales
+- ✅ **`ciclope-elefante`** — «¿De dónde salió el cíclope?» · ¿De dónde salió el mito del cíclope? 👁️🐘 · #Mitos #Historia
+- ✅ **`pirata-parche`** — «¿Por qué los piratas usaban parche?» · ¿Por qué los piratas usaban parche? 🏴‍☠️ · #Historia #Piratas
+- ✅ **`luna-sismos`** — «¿La Luna tiene terremotos?» · ¿La Luna tiene terremotos? 🌑📈 · #Espacio #Luna
+- ✅ **`sol-tamano`** — «¿Qué tan grande es el Sol?» · ¿Qué tan grande es el Sol? ☀️🌍 · #Espacio #Sol
+- ✅ **`saturno-hexagono`** — «¿Por qué Saturno tiene un hexágono?» · ¿Por qué Saturno tiene un hexágono? 🪐 · #Espacio #Saturno
+- ✅ **`neptuno-vientos`** — «¿Dónde soplan los vientos más rápidos?» · ¿Dónde soplan los vientos más rápidos? 🔵💨 · #Espacio #Planetas
+- ✅ **`via-lactea`** — «¿Por qué se llama Vía Láctea?» · ¿Por qué se llama Vía Láctea? 🌌🥛 · #Espacio #Galaxias
+- ✅ **`andromeda-choque`** — «¿Nuestra galaxia va a chocar?» · ¿Nuestra galaxia va a chocar? 🌌💥 · #Espacio #Galaxias
+- ✅ **`agua-origen`** — «¿De dónde vienen los océanos?» · ¿De dónde salió el agua de la Tierra? 💧☄️ · #Espacio #Agua
+- ✅ **`arcoiris-lunar`** — «¿Existen arcoíris de noche?» · ¿Existen arcoíris de noche? 🌙🌈 · #Naturaleza #Arcoíris
+- ✅ **`rayo-bola`** — «¿Existen rayos con forma de bola?» · ¿Existen los rayos en forma de bola? ⚡⚪ · #Naturaleza #Rayos
+- ✅ **`nieve-roja`** — «¿Por qué esta nieve es roja?» · ¿Por qué esta nieve es roja? 🏔️🍉 · #Naturaleza #Montañas
+- ✅ **`arena-verde`** — «¿Existe una playa de arena verde?» · ¿Existe una playa de arena verde? 🏝️💚 · #Naturaleza #Playas
+- ✅ **`tsunami-velocidad`** — «¿Qué tan rápido viaja un tsunami?» · ¿Qué tan rápido viaja un tsunami? 🌊✈️ · #Naturaleza #Océano
+- ✅ **`olimpo-volcan`** — «¿Dónde está el volcán más grande?» · ¿Dónde está el volcán más grande? 🌋🔴 · #Espacio #Marte
+- ✅ **`mauna-kea`** — «¿El Everest es la montaña más alta?» · ¿El Everest es la montaña más alta? 🏔️ · #Naturaleza #Montañas
+- ✅ **`fosa-marianas`** — «¿Qué hay en lo más profundo?» · ¿Qué hay en lo más profundo del mar? 🌊⬇️ · #Naturaleza #Océano
+- ✅ **`fitoplancton-oxigeno`** — «¿De dónde sale el oxígeno que respiras?» · ¿De dónde sale el oxígeno que respiras? 🌊🫧 · #Naturaleza #Océano
+- ✅ **`antartida-desierto`** — «¿Cuál es el desierto más grande?» · ¿Cuál es el desierto más grande del mundo? 🧊🏜️ · #Naturaleza #Antártida
+- ✅ **`rio-curvas`** — «¿Por qué los ríos hacen curvas?» · ¿Por qué los ríos hacen curvas? 🏞️〰️ · #Naturaleza #Ríos
+- ✅ **`microondas-inventor`** — «¿Cómo se inventó el microondas?» · ¿Cómo se inventó el microondas? 📡🍫 · #Tecnología #Inventos
+- ✅ **`penicilina-moho`** — «¿Un moho salvó millones de vidas?» · ¿Un moho salvó millones de vidas? 🍄💊 · #Historia #Medicina
+- ✅ **`espejo-plata`** — «¿Cómo se fabrica un espejo?» · ¿Cómo se fabrica un espejo? 🪞 · #Tecnología #Química
+- ✅ **`avion-sustentacion`** — «¿Cómo vuela un avión tan pesado?» · ¿Cómo vuela un avión tan pesado? ✈️ · #Aviones
+- ✅ **`pompas-colores`** — «¿De dónde salen estos colores?» · ¿Por qué las pompas de jabón tienen colores? 🫧🌈 · #Luz
+- ✅ **`richter-escala`** — «¿Un grado más es el doble?» · ¿Un terremoto de 8 es el doble que uno de 4? 🌍📈 · #Naturaleza #Terremotos
+- ✅ **`medieval-banarse`** — «¿En la Edad Media nadie se bañaba?» · ¿En la Edad Media nadie se bañaba? 🏰🛁 · #Historia #Mitos
+- ✅ **`piramides-obreros`** — «¿Esclavos construyeron las pirámides?» · ¿Esclavos construyeron las pirámides? 🔺👷 · #Historia #Egipto
+- ✅ **`pompeya`** — «¿Por qué Pompeya quedó intacta?» · ¿Por qué Pompeya quedó congelada en el tiempo? 🌋 · #Historia #Volcanes
+- ✅ **`hindenburg`** — «¿Qué pasó con los dirigibles?» · ¿Por qué ya no hay dirigibles de pasajeros? 🎈🔥 · #Historia #Aviación
+- ✅ **`chernobil`** — «¿Qué pasó con Chernóbil sin humanos?» · ¿Qué pasó con Chernóbil sin humanos? ☢️🐺 · #Historia #Naturaleza
+- ✅ **`apolo-computadora`** — «¿Con qué computadora llegamos a la Luna?» · ¿Llegamos a la Luna con menos que un celular? 🚀💾 · #Tecnología #Espacio
+- ✅ **`enigma-maquina`** — «¿Cómo se descifró la máquina Enigma?» · ¿Cómo se descifró la máquina Enigma? 🔐 · #Historia #Tecnología
+- ✅ **`billete-china`** — «¿Quién inventó los billetes?» · ¿Quién inventó los billetes? 💴 · #Historia #Dinero
+- ✅ **`sangrias-medicas`** — «¿Por qué los médicos sacaban sangre?» · ¿Por qué los médicos sacaban sangre? 🩸 · #Historia #Medicina
+- ✅ **`papa-peru`** — «¿De dónde salió la papa?» · ¿De dónde salió la papa? 🥔🏔️ · #Comida #Historia
+- ✅ **`cafe-cabras`** — «¿Unas cabras descubrieron el café?» · ¿Unas cabras descubrieron el café? ☕🐐 · #Comida #Café
+- ✅ **`cebolla-dulce`** — «¿Por qué la cebolla se vuelve dulce?» · ¿Por qué la cebolla se vuelve dulce? 🧅🍯 · #Química #Cocina
+- ✅ **`frio-quema`** — «¿Por qué el hielo quema?» · ¿Por qué el hielo quema? 🥶🔥 · #CuerpoHumano #Frío
+- ✅ **`adolescentes-sueno`** — «¿Por qué los adolescentes trasnochan?» · ¿Por qué los adolescentes trasnochan? 😴🧑 · #CuerpoHumano #Sueño
+- ✅ **`siesta`** — «¿Por qué da sueño después de comer?» · ¿Por qué da sueño después de comer? 😴🍝 · #CuerpoHumano #Sueño
+- ✅ **`pestanas`** — «¿Por qué tus pestañas miden eso?» · ¿Por qué tus pestañas miden eso? 👁️💨 · #CuerpoHumano #Ojos
+- ✅ **`cejas`** — «¿Para qué sirven las cejas?» · ¿Para qué sirven las cejas? 🤨💧 · #CuerpoHumano #Cara
+- ✅ **`coxis-cola`** — «¿Los humanos tuvieron cola?» · ¿Los humanos tuvieron cola? 🦴🐒 · #CuerpoHumano #Evolución
+- ✅ **`daltonismo`** — «¿Por qué hay más hombres daltónicos?» · ¿Por qué hay más hombres daltónicos? 🔴🟢 · #CuerpoHumano #Ojos
+- ✅ **`muela-juicio`** — «¿Por qué no caben estas muelas?» · ¿Por qué no caben las muelas del juicio? 🦷🤕 · #CuerpoHumano #Dientes
+- ✅ **`sangre-litros`** — «¿Cuánta sangre tienes dentro?» · ¿Cuánta sangre tienes dentro? 🩸❤️ · #CuerpoHumano #Sangre
+- ✅ **`arbol-viejo`** — «¿Cuál es el árbol más viejo?» · ¿Cuál es el árbol más viejo? 🌲⏳ · #Naturaleza #Árboles
+- ✅ **`amazonas-pulmon`** — «¿El Amazonas nos da el oxígeno?» · ¿El Amazonas nos da el oxígeno? 🌳🫁 · #Naturaleza #Amazonas
+- ✅ **`submarino-lastre`** — «¿Cómo se hunde un submarino?» · ¿Cómo se hunde un submarino? 🚢🌊 · #Submarinos
+- ✅ **`spam-nombre`** — «¿Por qué se llama spam?» · ¿Por qué se llama spam? 📧🥫 · #Tecnología #Internet
+- ✅ **`bug-polilla`** — «¿Por qué un error se llama bug?» · ¿Por qué un error se llama bug? 🐛💻 · #Tecnología #Programación
+- ✅ **`termometro-mercurio`** — «¿Cómo medía la fiebre el mercurio?» · ¿Cómo medía la fiebre el mercurio? 🌡️ · #Química #Medicina
+- ✅ **`wifi-nombre`** — «¿Qué significa Wi-Fi?» · ¿Qué significa Wi-Fi? 📶🤔 · #Tecnología #Internet
+- ✅ **`emoji-origen`** — «¿De dónde salieron los emojis?» · ¿De dónde salieron los emojis? 😀📱 · #Tecnología #Emojis
+- ✅ **`hashtag-origen`** — «¿Quién inventó el hashtag?» · ¿Quién inventó el hashtag? #️⃣💬 · #️⃣💬 # #Tecnología #RedesSociales
+
+## Descartadas por repetir un video anterior (antes de narrar)
+
+- `huesos-renuevan` (ya existía `src/huesos`; se cambió por `dientes-leche` antes de narrar)
+- `telescopio-pasado` (repetía `estrella-muerta` y `luz-sol-viaje`; se cambió por `agua-origen` antes de narrar)
