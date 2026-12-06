@@ -166,4 +166,4 @@ Comprobadas contra los nombres y los guiones del repo (Drive no se pudo consulta
 
 ## Pendiente (sin narrar por falta de saldo)
 
-- ⬜ **`stop-octagono`** — «¿Por qué el pare tiene ocho lados?» · guion en `ideas/lote7.md` · #Historia #Tráfico
+- ✅ **`stop-octagono`** (narrado en el lote 8, 2026-12-06) — «¿Por qué el pare tiene ocho lados?» · guion en `ideas/lote7.md` · #Historia #Tráfico

@@ -93,6 +93,8 @@ Comprobadas contra los nombres y los guiones del repo (Drive no se pudo consulta
 - ✅ **`wifi-nombre`** — «¿Qué significa Wi-Fi?» · ¿Qué significa Wi-Fi? 📶🤔 · #Tecnología #Internet
 - ✅ **`emoji-origen`** — «¿De dónde salieron los emojis?» · ¿De dónde salieron los emojis? 😀📱 · #Tecnología #Emojis
 - ✅ **`hashtag-origen`** — «¿Quién inventó el hashtag?» · ¿Quién inventó el hashtag? #️⃣💬 · #️⃣💬 # #Tecnología #RedesSociales
+- ✅ **`stop-octagono`** — «¿Por qué el pare tiene ocho lados?» · ¿Por qué el pare tiene ocho lados? 🛑 · #Historia #Tráfico
+- ✅ **`semaforo-colores`** — «¿Por qué el verde significa avanzar?» · ¿Por qué el verde significa avanzar? 🚦 · #Historia #Tráfico
 
 ## Descartadas por repetir un video anterior (antes de narrar)
 

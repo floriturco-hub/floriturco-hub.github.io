@@ -1,6 +1,6 @@
-# Lote 8 (pedido del 2026-12-05: «Realiza 90 videos, igual el formato ZIP»)
+# Lote 8 (pedido del 2026-12-05: «Realiza 90 videos, igual el formato ZIP»; +2 el 2026-12-06: «Genera 2 videos más»)
 
-90 Shorts nuevos con un saldo nuevo de ElevenLabs (40.000 créditos; al empezar marcaba 0 usados). Ideas en `ideas/banco-vol13.md`. **Los publica el usuario a mano:** no los programes ni los publiques con Make ni con Metricool.
+92 Shorts nuevos con un saldo nuevo de ElevenLabs (40.000 créditos; al empezar marcaba 0 usados). Ideas en `ideas/banco-vol13.md`. **Los publica el usuario a mano:** no los programes ni los publiques con Make ni con Metricool.
 
 Narración con `eleven_v4`, voz Pablo, `atempo=1.1` (`herramientas/tts2.sh`, marcas de tiempo de ElevenLabs). `Short calidad="alta"`, `SIN_LOGO`, plantilla `src/components/Plantilla6.tsx`. Guiones de ≤690 caracteres (~270 créditos cada uno).
 
@@ -8,7 +8,7 @@ Narración con `eleven_v4`, voz Pablo, `atempo=1.1` (`herramientas/tts2.sh`, mar
 
 **Drive: pendiente** (cuenta de Google inhabilitada). Lista en `ideas/pendientes-drive.md`.
 
-**ZIP:** enviado por la conversación en partes de ~300 MB (`FrecuenciaCero-lote8-parte<k>.zip`), con la misma estructura que el ZIP anterior: `FrecuenciaCero/<n>.<nombre>/<nombre>.mp4` + `<nombre>.txt`, numerado del 698 al 787 en orden de creación (sigue a `ideas/zip-orden.md`).
+**ZIP:** enviado por la conversación en partes de ~300 MB (`FrecuenciaCero-lote8-parte<k>.zip`), con la misma estructura que el ZIP anterior: `FrecuenciaCero/<n>.<nombre>/<nombre>.mp4` + `<nombre>.txt`, numerado del 698 al 787 en orden de creación (sigue a `ideas/zip-orden.md`). El 788 (`stop-octagono`, guion pendiente del lote 7) y el 789 (`semaforo-colores`) se entregaron sueltos (MP4 + TXT), sin ZIP, a petición del usuario.
 
 Descartados antes de narrar (repetían un video anterior; no gastaron créditos): `huesos-renuevan` (ya existía `src/huesos`; se cambió por `dientes-leche` antes de narrar); `telescopio-pasado` (repetía `estrella-muerta` y `luz-sol-viaje`; se cambió por `agua-origen` antes de narrar).
 
@@ -106,3 +106,5 @@ Pasan de 40 s: `raton-queso` (40.5 s), `arcoiris-lunar` (40.9 s), `olimpo-volcan
 | 785 | `wifinombre` | `wifi-nombre` | `WifiNombre` | 38.4 s |
 | 786 | `emojiorigen` | `emoji-origen` | `EmojiOrigen` | 37.7 s |
 | 787 | `hashtagorigen` | `hashtag-origen` | `HashtagOrigen` | 37.9 s |
+| 788 | `stopoctagono` | `stop-octagono` | `StopOctagono` | 36.8 s |
+| 789 | `semaforocolores` | `semaforo-colores` | `SemaforoColores` | 38.8 s |

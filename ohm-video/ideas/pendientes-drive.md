@@ -405,3 +405,5 @@ Sin MP4 en el repo (se entregaron por ZIP; ver `ideas/lote8.md`).
 88. `wifi-nombre`
 89. `emoji-origen`
 90. `hashtag-origen`
+91. `stop-octagono`
+92. `semaforo-colores`

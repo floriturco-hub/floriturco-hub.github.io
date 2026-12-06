@@ -43,6 +43,8 @@ import {
 } from "./eyectable/AsientoEyectable";
 import { DURACION_INSTANTE_S, LuzInstante } from "./instante/LuzInstante";
 import { LeyDeOhm } from "./LeyDeOhm";
+import { SemaforoColores, DURACION_SEMAFOROCOLORES_S } from "./semaforocolores/SemaforoColores";
+import { StopOctagono, DURACION_STOPOCTAGONO_S } from "./stopoctagono/StopOctagono";
 import { HashtagOrigen, DURACION_HASHTAGORIGEN_S } from "./hashtagorigen/HashtagOrigen";
 import { EmojiOrigen, DURACION_EMOJIORIGEN_S } from "./emojiorigen/EmojiOrigen";
 import { WifiNombre, DURACION_WIFINOMBRE_S } from "./wifinombre/WifiNombre";
@@ -9045,6 +9047,22 @@ export const RemotionRoot: React.FC = () => {
         id="HashtagOrigen"
         component={HashtagOrigen}
         durationInFrames={Math.round(DURACION_HASHTAGORIGEN_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="StopOctagono"
+        component={StopOctagono}
+        durationInFrames={Math.round(DURACION_STOPOCTAGONO_S * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SemaforoColores"
+        component={SemaforoColores}
+        durationInFrames={Math.round(DURACION_SEMAFOROCOLORES_S * 30)}
         fps={30}
         width={1080}
         height={1920}
