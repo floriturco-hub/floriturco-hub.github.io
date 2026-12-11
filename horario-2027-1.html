@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f4fa3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Simulador de horario 2027-1 · Ing. Mecánica USTA</title>
+<style>
+:root{
+  --bg:#f4f5f7;--card:#fff;--text:#1b1f24;--muted:#6b7280;--line:#e2e5e9;
+  --accent:#1f4fa3;--on-accent:#fff;--danger:#c62828;--danger-soft:#fdecec;--ok:#2e7d32;--ok-soft:#e8f5e9;
+  --H:46px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#111418;--card:#1a1e24;--text:#e8eaed;--muted:#9aa3ad;--line:#2b3139;
+    --accent:#8fb3ff;--on-accent:#0b1730;--danger:#ff7070;--danger-soft:#3a1d1f;--ok:#7fd88a;--ok-soft:#1b2e1e;}
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text);
+  font:15px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}
+.col{--c:hsl(var(--h),60%,42%);--cbg:hsl(var(--h),75%,92%);--ctx:hsl(var(--h),55%,20%)}
+@media (prefers-color-scheme:dark){.col{--c:hsl(var(--h),65%,62%);--cbg:hsl(var(--h),30%,22%);--ctx:hsl(var(--h),70%,90%)}}
+
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);
+  padding:calc(10px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) 10px calc(14px + env(safe-area-inset-left))}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:17px;margin:0;font-weight:650}
+.sub{font-size:12px;color:var(--muted)}
+.btn-clear{border:1px solid var(--line);background:transparent;border-radius:8px;padding:6px 10px;font-size:13px}
+.stats{font-size:13px;color:var(--muted);margin-top:6px}
+.stats .bad{color:var(--danger);font-weight:650}
+.stats .good{color:var(--ok);font-weight:600}
+.seg{display:flex;margin-top:10px;background:var(--bg);border-radius:10px;padding:3px}
+.seg button{flex:1;border:0;background:transparent;padding:8px;border-radius:8px;font-weight:600;font-size:14px;color:var(--muted)}
+.seg button.on{background:var(--card);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.14)}
+.pill{display:inline-block;min-width:20px;padding:0 6px;border-radius:10px;background:var(--accent);color:var(--on-accent);font-size:12px;line-height:20px;margin-left:4px;text-align:center}
+.pill.bad{background:var(--danger);color:#fff}
+
+main{padding:12px calc(14px + env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left));max-width:1200px;margin:0 auto}
+.pane{display:none}.pane.on{display:block}
+
+.chips{display:flex;gap:6px;overflow-x:auto;margin:0 -14px;padding:0 14px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 13px;font-size:13px;white-space:nowrap}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+.toggle{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin:4px 2px 2px;user-select:none}
+.toggle input{width:18px;height:18px;accent-color:var(--accent);margin:0}
+
+.sec{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:16px 2px 6px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.card-h{display:flex;gap:9px;align-items:flex-start}
+.dot{width:10px;height:10px;border-radius:50%;margin-top:5px;flex:0 0 auto;background:var(--c)}
+.name{font-weight:600;font-size:14.5px}
+.meta{font-size:12px;color:var(--muted);margin-top:1px}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:6px;border:1px solid var(--line);margin-left:4px;vertical-align:1px}
+.groups{display:grid;gap:6px;margin-top:8px}
+.grp{text-align:left;border:1px solid var(--line);background:transparent;border-radius:10px;padding:8px 10px;width:100%}
+.g-top{display:flex;justify-content:space-between;gap:8px;font-size:13px}
+.g-top span{color:var(--muted);font-size:12px}
+.g-s{font-size:13px;color:var(--muted);margin-top:2px}
+.g-n{font-size:12px;color:var(--muted);font-style:italic;margin-top:2px}
+.grp.sel .g-n{color:var(--ctx)}
+.g-w{font-size:12px;color:var(--danger);margin-top:3px;font-weight:600}
+.grp.sel{border-color:var(--c);background:var(--cbg);box-shadow:inset 0 0 0 1px var(--c);color:var(--ctx)}
+.grp.sel .g-s,.grp.sel .g-top span{color:var(--ctx)}
+.grp.clash:not(.sel){border-color:var(--danger);border-style:dashed}
+.grp.sel.clash{box-shadow:inset 0 0 0 2px var(--danger)}
+.allhidden{font-size:12.5px;color:var(--muted);margin-top:6px;font-style:italic}
+.empty{color:var(--muted);text-align:center;padding:30px 10px;font-size:14px}
+
+.alert{border-radius:10px;padding:9px 11px;font-size:13px;margin-bottom:10px}
+.alert.bad{background:var(--danger-soft);color:var(--danger)}
+.alert.ok{background:var(--ok-soft);color:var(--ok)}
+.alert ul{margin:4px 0 0;padding-left:18px}
+
+.gwrap{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.grow{display:grid;grid-template-columns:36px repeat(5,minmax(0,1fr))}
+.ghead{border-bottom:1px solid var(--line)}
+.ghead div{font-size:12px;font-weight:650;text-align:center;padding:7px 0;color:var(--muted)}
+.tcol div{height:var(--H);font-size:10px;color:var(--muted);text-align:right;padding:2px 4px 0 0;white-space:nowrap}
+.dcol{position:relative;border-left:1px solid var(--line);
+  background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--H) - 1px),var(--line) calc(var(--H) - 1px),var(--line) var(--H))}
+.blk{position:absolute;border-radius:6px;padding:3px 4px;font-size:10px;line-height:1.2;overflow:hidden;
+  background:var(--cbg);border-left:3px solid var(--c);color:var(--ctx);-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}
+.blk.narrow{padding:2px 1px 2px 2px;font-size:9px;letter-spacing:-.2px}
+.blk.narrow b,.blk.narrow span{display:block;white-space:nowrap;overflow:hidden;text-overflow:clip;font-size:9px}
+.blk b{display:block;font-size:10.5px;margin-bottom:1px}
+.blk.clash{box-shadow:inset 0 0 0 2px var(--danger);
+  background-image:repeating-linear-gradient(45deg,transparent 0 6px,rgba(220,40,40,.16) 6px 12px)}
+
+.selhead{display:flex;justify-content:space-between;align-items:baseline;margin:16px 2px 6px}
+.selhead .sec{margin:0}
+.srow{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px}
+.srow .info{flex:1;min-width:0}
+.srow .n{font-size:14px;font-weight:600}
+.srow .d{font-size:12px;color:var(--muted)}
+.srow .x{border:0;background:transparent;font-size:20px;line-height:1;color:var(--muted);padding:4px 6px}
+.srow.clash{border-color:var(--danger)}
+
+#toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);
+  background:#222;color:#fff;padding:9px 14px;border-radius:10px;font-size:13.5px;opacity:0;pointer-events:none;
+  transition:opacity .2s,transform .2s;max-width:92vw;text-align:center;z-index:50}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toast.bad{background:var(--danger);color:#fff}
+
+@media (min-width:900px){
+  .seg{display:none}
+  main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:start}
+  .pane{display:block!important}
+  #grid-pane{position:sticky;top:96px}
+  :root{--H:44px}
+  .blk{font-size:11px}.blk b{font-size:11.5px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div>
+      <h1>Simulador de horario 2027-1</h1>
+      <div class="sub">Ingeniería Mecánica · USTA Villavicencio</div>
+    </div>
+    <button class="btn-clear" id="clear">Limpiar</button>
+  </div>
+  <div class="stats" id="stats"></div>
+  <nav class="seg">
+    <button data-tab="list-pane" class="on">Materias</button>
+    <button data-tab="grid-pane">Horario<span id="badge"></span></button>
+  </nav>
+</header>
+
+<main>
+  <section id="list-pane" class="pane on">
+    <div class="chips" id="chips"></div>
+    <label class="toggle"><input type="checkbox" id="noclash"> Ocultar grupos que cruzan con mi horario</label>
+    <div id="courses"></div>
+  </section>
+
+  <section id="grid-pane" class="pane">
+    <div id="clashes"></div>
+    <div class="gwrap">
+      <div class="grow ghead" id="ghead"></div>
+      <div class="grow" id="gbody"></div>
+    </div>
+    <div id="selected"></div>
+  </section>
+</main>
+<div id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+var DAYS=["Lun","Mar","Mie","Jue","Vie"];
+var DL={Lun:"Lun",Mar:"Mar",Mie:"Mié",Jue:"Jue",Vie:"Vie"};
+
+/* Datos: Horario de grupos por programa, periodo 20271 (MATRPR, 11/12/2026 11:33 para Mecánica; 11:45 para Humanidades). Habilidades Blandas: captura de matrícula.
+   cat: s = semestre, o = optativas/electivas, h = humanidades (solo las pedidas y con cupo > 0). */
+var RAW=[
+ {id:"99021",ab:"ExpG",n:"Expresión Gráfica",sh:"Expr. Gráfica",cat:"s",lv:1,gr:[["IME1A",30,"Mar 7-10, Jue 8-10"],["IME1B",30,"Mar 12-14, Mie 9-12"]]},
+ {id:"99022",ab:"Intro",n:"Introducción a la Ingeniería Mecánica",sh:"Intro. Ing. Mec.",cat:"s",lv:1,gr:[["IME1A",30,"Lun 10-12, Vie 8-11"],["IME1B",30,"Lun 6-8, Mie 6-9"]]},
+ {id:"30350",ab:"CMat",n:"Ciencia de los Materiales",sh:"Ciencia Mat.",cat:"s",lv:2,gr:[["IME2A",30,"Jue 6-8, Vie 6-9"]]},
+ {id:"30353",ab:"Dibujo",n:"Dibujo de Máquinas",sh:"Dibujo Máq.",cat:"s",lv:2,gr:[["IME2A",30,"Lun 14-16, Mie 14-17"]]},
+ {id:"96929",ab:"Lógica",n:"Lógica Computacional",sh:"Lógica Comp.",cat:"s",lv:2,gr:[["IME2A",30,"Jue 14-16, Vie 12-14"]]},
+ {id:"30351",ab:"IMat",n:"Ingeniería de los Materiales",sh:"Ing. Materiales",cat:"s",lv:3,gr:[["IME3A",30,"Mar 6-8, Vie 9-12"],["IME3B",30,"Lun 10-12, Vie 9-12"]]},
+ {id:"30376",ab:"Termo",n:"Termodinámica",sh:"Termodinámica",cat:"s",lv:3,gr:[["IME3A",30,"Lun 6-8, Mie 6-9"],["IME3B",30,"Lun 6-8, Mie 6-9"],["IME3C",30,"Lun 6-8, Mie 6-9"]]},
+ {id:"33555",ab:"Estát",n:"Estática",sh:"Estática",cat:"s",lv:3,gr:[["MEC3A",20,"Lun 8-10, Vie 6-9"],["MEC3B",20,"Lun 8-10, Vie 6-9"],["MEC3C",20,"Lun 8-10, Vie 6-9"]]},
+ {id:"30120",ab:"Fluid",n:"Mecánica de Fluidos",sh:"Mec. Fluidos",cat:"s",lv:4,gr:[["IME4A",30,"Lun 14-16, Mie 14-17"],["IME4B",29,"Lun 14-16, Mie 14-17"],["IME4C",29,"Lun 14-16, Mie 14-17"]]},
+ {id:"30124",ab:"Mf I",n:"Procesos de Manufactura I",sh:"Manufactura I",cat:"s",lv:4,gr:[["IME4A",29,"Jue 12-14, Vie 12-15"]]},
+ {id:"30355",ab:"Dinám",n:"Dinámica",sh:"Dinámica",cat:"s",lv:4,gr:[["IME4A",29,"Mar 14-16, Jue 8-11"]]},
+ {id:"33636",ab:"Resist",n:"Resistencia de Materiales",sh:"Resistencia",cat:"s",lv:4,gr:[["IME4A",29,"Lun 12-14, Jue 14-17"]]},
+ {id:"30127",ab:"TCal",n:"Transferencia de Calor",sh:"Transf. Calor",cat:"s",lv:5,gr:[["IME5A",30,"Mar 8-10, Vie 8-11"]]},
+ {id:"30129",ab:"Mf II",n:"Procesos de Manufactura II",sh:"Manufactura II",cat:"s",lv:5,gr:[["IME5A",30,"Mie 6-9, Vie 6-8"],["IME5B",30,"Mie 10-13, Jue 10-12"]]},
+ {id:"30358",ab:"InsME",n:"Instalación de Máquinas Eléctricas",sh:"Inst. Máq. Eléc.",cat:"s",lv:5,gr:[["IME5A",30,"Mar 6-8, Jue 6-9"],["IME5B",30,"Mar 6-8, Jue 6-9"]]},
+ {id:"30359",ab:"Mecan",n:"Mecanismos",sh:"Mecanismos",cat:"s",lv:5,gr:[["IME5A",30,"Lun 8-11, Mie 10-12"],["IME5B",30,"Mie 16-18, Vie 8-11"]]},
+ {id:"30365",ab:"Electr",n:"Electrónica Industrial",sh:"Electrónica Ind.",cat:"s",lv:6,gr:[["IME6A",29,"Lun 14-16, Jue 14-17"],["IME6B",30,"Lun 14-16, Jue 14-17"]]},
+ {id:"33637",ab:"DM I",n:"Diseño de Máquinas I",sh:"Diseño Máq. I",cat:"s",lv:6,gr:[["MEC6A",20,"Lun 16-18, Vie 12-15"]]},
+ {id:"33639",ab:"Turbo",n:"Turbomáquinas",sh:"Turbomáquinas",cat:"s",lv:6,gr:[["IME6A",30,"Lun 12-14, Jue 11-14"],["IME6B",30,"Mar 12-14, Vie 14-17"]]},
+ {id:"30361",ab:"GMant",n:"Gestión del Mantenimiento",sh:"Gest. Mant.",cat:"s",lv:7,gr:[["IME7A",30,"Jue 9-12"]]},
+ {id:"30369",ab:"InsAu",n:"Instrumentación y Automatización",sh:"Instrum. y Autom.",cat:"s",lv:7,gr:[["IME7A",30,"Lun 8-11, Vie 11-13"]]},
+ {id:"30370",ab:"PI",n:"Proyecto Integrador",sh:"Proy. Integrador",cat:"s",lv:7,gr:[["IME7A",30,"Mie 9-11, Vie 14-18","El jueves 2–4 pm ya no va: el PDF lo deja con fecha 05/02/2027 a 05/02/2027"]]},
+ {id:"33638",ab:"DM II",n:"Diseño de Máquinas II",sh:"Diseño Máq. II",cat:"s",lv:7,gr:[["IME7A",30,"Mar 8-10, Vie 8-11"]]},
+ {id:"33640",ab:"MTérm",n:"Máquinas Térmicas",sh:"Máq. Térmicas",cat:"s",lv:7,gr:[["IME7A",29,"Mar 6-8, Jue 6-9"]]},
+ {id:"30423",ab:"OpG",n:"Opción de Grado",sh:"Opción Grado",cat:"s",lv:8,gr:[["IME8A",30,"Mar 16-18, Mie 12-14"]]},
+ {id:"33641",ab:"PM",n:"Project Management",sh:"Project Mgmt.",cat:"s",lv:8,gr:[["IME8A",29,"Mar 12-15, Mie 14-16"]]},
+ {id:"49081",ab:"END",n:"Ensayos No Destructivos",sh:"Ensayos ND",cat:"o",lv:6,t:"Optativa",gr:[["IME6A",30,"Mar 12-14, Mie 12-15"]]},
+ {id:"49082",ab:"EnRen",n:"Energías Renovables",sh:"En. Renovables",cat:"o",lv:7,t:"Optativa",gr:[["IME6A",30,"Mie 9-11, Vie 9-12"]]},
+ {id:"49288",ab:"EMet",n:"Diseño de Estructuras Metálicas",sh:"Estruct. Metál.",cat:"o",lv:8,t:"Optativa",gr:[["IME7A",30,"Lun 6-8, Mie 6-9"]]},
+ {id:"49289",ab:"Taller",n:"Taller de Fabricación",sh:"Taller Fabric.",cat:"o",lv:8,t:"Electiva",eq:"equivale a Optativa IV",gr:[["IME8A",30,"Lun 12-14, Jue 12-14"]]},
+ {id:"48924",ab:"HabB",n:"Habilidades Blandas para el Emprendimiento",sh:"Hab. Blandas",cat:"o",lv:8,t:"COC",eq:"equivale a Optativa IV",gr:[["IC10A",8,"Mie 12-14, Jue 12-14","Horario tomado del calendario de matrícula; hora de fin estimada"]]},
+ {id:"47935",ab:"CyT",n:"Cátedra La Ciencia, la Tecnología y la Bioética (Alberto Magno)",sh:"Cát. Ciencia y Tec.",cat:"h",gr:[["COP7A",1,"Lun 6-8, Mie 6-8"]]},
+ {id:"95309",ab:"Mapeo",n:"Lecturas, Mapeo y Cartografías Urbanas en Clave de Liberación (Gustavo Gutiérrez)",sh:"Cát. Mapeo Urbano",cat:"h",gr:[["IAM",14,"Mar 10-12, Jue 10-12"],["MEC",5,"Mie 10-12, Vie 10-12"]]},
+ {id:"48898",ab:"Ética",n:"Ética y Formación Ciudadana",sh:"Ética y F. Ciud.",cat:"h",gr:[["IAM7A",23,"Jue 6-8"],["IME8B",30,"Vie 14-16"]]},
+ {id:"48940",ab:"Fit",n:"Fitness, Actividad Física, Lúdica y Recreación",sh:"Fitness",cat:"h",gr:[["IC10B",21,"Mar 10-12, Jue 10-12"]]}
+];
+
+function parseS(str){
+  return str.split(",").map(function(x){
+    var p=x.trim().split(" "),r=p[1].split("-");
+    return {d:p[0],a:+r[0],b:+r[1]};
+  });
+}
+var COURSES=RAW.map(function(c,i){
+  return {id:c.id,ab:c.ab,n:c.n,sh:c.sh,cat:c.cat,lv:c.lv,t:c.t,eq:c.eq,h:Math.round((i*137.508+200)%360),
+    gr:c.gr.map(function(g){return {g:g[0],cupo:g[1],s:parseS(g[2]),nt:g[3]||""};})};
+});
+var BY={};COURSES.forEach(function(c){BY[c.id]=c;});
+
+var KEY="usta-mec-horario-20271";
+var sel={};
+try{var saved=JSON.parse(localStorage.getItem(KEY)||"{}");
+  Object.keys(saved).forEach(function(k){if(BY[k]&&grp(k,saved[k]))sel[k]=saved[k];});}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(sel));}catch(e){}}
+
+var filter="all",hideClash=false;
+
+function grp(cid,g){var c=BY[cid];if(!c)return null;for(var i=0;i<c.gr.length;i++)if(c.gr[i].g===g)return c.gr[i];return null;}
+function h12(h){return ((h+11)%12)+1;}
+function ap(h){return h<12?"am":"pm";}
+function rng(a,b){return ap(a)===ap(b)?h12(a)+"–"+h12(b)+" "+ap(b):h12(a)+" "+ap(a)+"–"+h12(b)+" "+ap(b);}
+function sTxt(s){return s.map(function(x){return DL[x.d]+" "+rng(x.a,x.b);}).join(" · ");}
+function hrs(s){return s.reduce(function(t,x){return t+(x.b-x.a);},0);}
+
+/* Cruces de un grupo contra lo ya elegido (otras materias) */
+function clashesFor(cid,g){
+  var G=grp(cid,g),out=[];
+  Object.keys(sel).forEach(function(k){
+    if(k===cid)return;
+    var O=grp(k,sel[k]);
+    G.s.forEach(function(x){O.s.forEach(function(y){
+      if(x.d===y.d&&x.a<y.b&&y.a<x.b)out.push({cid:k,g:sel[k],d:x.d,a:Math.max(x.a,y.a),b:Math.min(x.b,y.b)});
+    });});
+  });
+  return out;
+}
+function allClashes(){
+  var ks=Object.keys(sel),out=[];
+  for(var i=0;i<ks.length;i++)for(var j=i+1;j<ks.length;j++){
+    var A=grp(ks[i],sel[ks[i]]),B=grp(ks[j],sel[ks[j]]);
+    A.s.forEach(function(x){B.s.forEach(function(y){
+      if(x.d===y.d&&x.a<y.b&&y.a<x.b)out.push({c1:ks[i],c2:ks[j],d:x.d,a:Math.max(x.a,y.a),b:Math.min(x.b,y.b)});
+    });});
+  }
+  return out;
+}
+function uniqNames(list){var seen={},o=[];list.forEach(function(x){if(!seen[x.cid]){seen[x.cid]=1;o.push(BY[x.cid].sh);}});return o;}
+
+/* ---------- Filtros ---------- */
+var CHIPS=[["all","Todas"],[1,"1°"],[2,"2°"],[3,"3°"],[4,"4°"],[5,"5°"],[6,"6°"],[7,"7°"],[8,"8°"],["o","Optativas"],["h","Humanidades"],["mine","Elegidas"]];
+function renderChips(){
+  var el=document.getElementById("chips");
+  el.innerHTML=CHIPS.map(function(c){
+    return '<button class="chip'+(String(filter)===String(c[0])?" on":"")+'" data-f="'+c[0]+'">'+c[1]+'</button>';
+  }).join("");
+}
+function sectionsFor(f){
+  var secs=[];
+  function add(title,list){if(list.length)secs.push([title,list]);}
+  if(f==="all"||f==="mine"){
+    var pool=COURSES.filter(function(c){return f==="all"||sel[c.id];});
+    for(var l=1;l<=8;l++)add(l+"° semestre",pool.filter(function(c){return c.cat==="s"&&c.lv===l;}));
+    add("Optativas y electivas",pool.filter(function(c){return c.cat==="o";}));
+    add("Humanidades",pool.filter(function(c){return c.cat==="h";}));
+  }else if(f==="o")add("Optativas y electivas",COURSES.filter(function(c){return c.cat==="o";}));
+  else if(f==="h")add("Humanidades",COURSES.filter(function(c){return c.cat==="h";}));
+  else add(f+"° semestre",COURSES.filter(function(c){return c.cat==="s"&&c.lv===+f;}));
+  return secs;
+}
+
+/* ---------- Lista de materias ---------- */
+function renderCourses(){
+  var el=document.getElementById("courses"),secs=sectionsFor(filter),html="";
+  if(!secs.length){el.innerHTML='<div class="empty">'+(filter==="mine"?"Aún no has elegido materias.":"Sin materias.")+'</div>';return;}
+  secs.forEach(function(s){
+    html+='<div class="sec">'+s[0]+'</div>';
+    s[1].forEach(function(c){
+      var meta=c.id+(c.cat==="o"?' · '+(c.eq||'sugerida '+c.lv+'° sem.')+'<span class="tag">'+c.t+'</span>':c.cat==="h"?' · Humanidades':'');
+      var gh="",shown=0;
+      c.gr.forEach(function(G){
+        var isSel=sel[c.id]===G.g,cl=clashesFor(c.id,G.g);
+        if(hideClash&&cl.length&&!isSel)return;
+        shown++;
+        var names=uniqNames(cl);
+        gh+='<button class="grp'+(isSel?" sel":"")+(cl.length?" clash":"")+'" data-c="'+c.id+'" data-g="'+G.g+'">'+
+          '<div class="g-top"><b>'+(isSel?"✓ ":"")+G.g+'</b><span>Cupo '+G.cupo+' · '+hrs(G.s)+' h</span></div>'+
+          '<div class="g-s">'+sTxt(G.s)+'</div>'+(G.nt?'<div class="g-n">'+G.nt+'</div>':'')+
+          (names.length?'<div class="g-w">'+(isSel?"⚠ Cruza con ":"Cruzaría con ")+names.join(", ")+'</div>':'')+
+          '</button>';
+      });
+      html+='<div class="card col" style="--h:'+c.h+'"><div class="card-h"><span class="dot"></span><div>'+
+        '<div class="name">'+c.n+'</div><div class="meta">'+meta+'</div></div></div>'+
+        (shown?'<div class="groups">'+gh+'</div>':'<div class="allhidden">Todos sus grupos cruzan con tu horario actual.</div>')+
+        '</div>';
+    });
+  });
+  el.innerHTML=html;
+}
+
+/* ---------- Cuadrícula ---------- */
+function renderGrid(clashes){
+  var start=6,end=18;
+  Object.keys(sel).forEach(function(k){grp(k,sel[k]).s.forEach(function(x){start=Math.min(start,x.a);end=Math.max(end,x.b);});});
+  document.getElementById("ghead").innerHTML="<div></div>"+DAYS.map(function(d){return "<div>"+DL[d]+"</div>";}).join("");
+  var clashSet={};clashes.forEach(function(c){clashSet[c.c1]=1;clashSet[c.c2]=1;});
+  var t='<div class="tcol">';for(var h=start;h<end;h++)t+="<div>"+h12(h)+" "+ap(h)+"</div>";t+="</div>";
+  var cols="";
+  DAYS.forEach(function(d){
+    var items=[];
+    Object.keys(sel).forEach(function(k){grp(k,sel[k]).s.forEach(function(x){if(x.d===d)items.push({cid:k,g:sel[k],a:x.a,b:x.b});});});
+    items.sort(function(p,q){return p.a-q.a||q.b-p.b;});
+    /* carriles para bloques superpuestos */
+    var clusters=[],cur=null,curEnd=-1;
+    items.forEach(function(it){
+      if(!cur||it.a>=curEnd){cur=[];clusters.push(cur);curEnd=it.b;}else curEnd=Math.max(curEnd,it.b);
+      cur.push(it);
+    });
+    var blocks="";
+    clusters.forEach(function(cl){
+      var laneEnd=[];
+      cl.forEach(function(it){
+        var L=0;while(L<laneEnd.length&&laneEnd[L]>it.a)L++;
+        laneEnd[L]=it.b;it.lane=L;
+      });
+      var n=laneEnd.length;
+      cl.forEach(function(it){
+        var c=BY[it.cid],top=(it.a-start),hgt=(it.b-it.a),w=100/n;
+        var ov=n>1&&clashSet[it.cid];
+        blocks+='<div class="blk col'+(ov?" clash":"")+(n>1?" narrow":"")+'" title="'+c.n+' · '+it.g+' · '+rng(it.a,it.b)+'" style="--h:'+c.h+';top:calc(var(--H)*'+top+' + 1px);height:calc(var(--H)*'+hgt+' - 2px);left:calc('+(w*it.lane)+'% + 2px);width:calc('+w+'% - 4px)">'+
+          (n>1?'<b>'+c.ab+'</b><span>'+it.g+'</span>':'<b>'+c.sh+'</b>'+it.g+'<br>'+rng(it.a,it.b))+'</div>';
+      });
+    });
+    cols+='<div class="dcol" style="height:calc(var(--H)*'+(end-start)+')">'+blocks+'</div>';
+  });
+  document.getElementById("gbody").innerHTML=t+cols;
+}
+
+function renderClashBox(clashes){
+  var el=document.getElementById("clashes"),n=Object.keys(sel).length;
+  if(!n){el.innerHTML='<div class="alert ok" style="background:var(--card);color:var(--muted);border:1px solid var(--line)">Aún no has elegido materias. En <b>Materias</b>, toca un grupo para agregarlo.</div>';return;}
+  if(!clashes.length){el.innerHTML='<div class="alert ok">✓ Sin cruces de horario.</div>';return;}
+  el.innerHTML='<div class="alert bad"><b>⚠ '+clashes.length+' cruce'+(clashes.length>1?"s":"")+' de horario</b><ul>'+
+    clashes.map(function(c){return "<li>"+BY[c.c1].sh+" ("+sel[c.c1]+") y "+BY[c.c2].sh+" ("+sel[c.c2]+"): "+DL[c.d]+" "+rng(c.a,c.b)+"</li>";}).join("")+
+    "</ul></div>";
+}
+
+function renderSelected(clashes){
+  var el=document.getElementById("selected"),ks=Object.keys(sel);
+  if(!ks.length){el.innerHTML="";return;}
+  var clashSet={};clashes.forEach(function(c){clashSet[c.c1]=1;clashSet[c.c2]=1;});
+  ks.sort(function(a,b){var A=BY[a],B=BY[b];var oa=A.cat==="s"?A.lv:A.cat==="o"?9:10,ob=B.cat==="s"?B.lv:B.cat==="o"?9:10;return oa-ob;});
+  var tot=0;
+  var rows=ks.map(function(k){
+    var c=BY[k],G=grp(k,sel[k]);tot+=hrs(G.s);
+    return '<div class="srow col'+(clashSet[k]?" clash":"")+'" style="--h:'+c.h+'"><span class="dot" style="margin-top:0"></span><div class="info">'+
+      '<div class="n">'+c.n+'</div><div class="d">'+c.id+' · '+G.g+' · '+sTxt(G.s)+(G.nt?' · '+G.nt:'')+'</div></div>'+
+      '<button class="x" aria-label="Quitar" data-rm="'+k+'">×</button></div>';
+  }).join("");
+  el.innerHTML='<div class="selhead"><div class="sec">Materias elegidas</div><div class="sub">'+tot+' h/semana</div></div>'+rows;
+}
+
+function renderStats(clashes){
+  var n=Object.keys(sel).length,h=0;
+  Object.keys(sel).forEach(function(k){h+=hrs(grp(k,sel[k]).s);});
+  var cl=clashes.length;
+  document.getElementById("stats").innerHTML=n+" materia"+(n===1?"":"s")+" · "+h+" h/semana · "+
+    (n?(cl?'<span class="bad">⚠ '+cl+" cruce"+(cl>1?"s":"")+"</span>":'<span class="good">sin cruces</span>'):"elige grupos para empezar");
+  document.getElementById("badge").innerHTML=n?'<span class="pill'+(cl?" bad":"")+'">'+(cl?"⚠ ":"")+n+"</span>":"";
+}
+
+function render(){
+  var cl=allClashes();
+  renderChips();renderCourses();renderGrid(cl);renderClashBox(cl);renderSelected(cl);renderStats(cl);
+}
+
+/* ---------- Interacción ---------- */
+var tt,ct;
+function toast(msg,bad){
+  var t=document.getElementById("toast");t.textContent=msg;t.className="show"+(bad?" bad":"");
+  clearTimeout(tt);tt=setTimeout(function(){t.className=bad?"bad":"";},2200);
+}
+
+document.addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  if(b.dataset.f!==undefined){filter=b.dataset.f;render();return;}
+  if(b.dataset.tab){
+    document.querySelectorAll(".seg button").forEach(function(x){x.classList.toggle("on",x===b);});
+    document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("on",p.id===b.dataset.tab);});
+    window.scrollTo(0,0);return;
+  }
+  if(b.dataset.c){
+    var cid=b.dataset.c,g=b.dataset.g,c=BY[cid];
+    if(sel[cid]===g){delete sel[cid];save();render();toast("Quitada: "+c.sh+" ("+g+")");return;}
+    var cl=clashesFor(cid,g);
+    sel[cid]=g;save();render();
+    if(cl.length)toast("⚠ "+c.sh+" ("+g+") cruza con "+uniqNames(cl).join(", "),true);
+    else toast("Agregada: "+c.sh+" ("+g+")");
+    return;
+  }
+  if(b.dataset.rm){var k=b.dataset.rm;toast("Quitada: "+BY[k].sh+" ("+sel[k]+")");delete sel[k];save();render();return;}
+  if(b.id==="clear"){
+    if(!Object.keys(sel).length)return;
+    if(b.dataset.armed){clearTimeout(ct);b.dataset.armed="";b.textContent="Limpiar";sel={};save();render();toast("Horario limpio");return;}
+    b.dataset.armed="1";b.textContent="¿Borrar todo?";
+    ct=setTimeout(function(){b.dataset.armed="";b.textContent="Limpiar";},3000);
+  }
+});
+document.getElementById("noclash").addEventListener("change",function(e){hideClash=e.target.checked;renderCourses();});
+
+render();
+})();
+</script>
+</body>
+</html>
